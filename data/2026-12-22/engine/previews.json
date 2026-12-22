@@ -1,0 +1,943 @@
+{
+  "/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young": {
+    "headline": "Joanne Young hailed 'hero of our times' as five men jailed",
+    "trail": "Philip Young is given a 24-year minimum term for drugging and raping his former wife, with four others he invited to the family home also jailed and a fifth still to be sentenced.",
+    "upside": 3
+  },
+  "/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans": {
+    "headline": "£120m in taxpayer loans to Manchester City owners built no affordable homes",
+    "trail": "A Guardian investigation finds the £120m sum has been criticised as a 'sweetheart' deal that failed to deliver a single affordable home.",
+    "upside": 0
+  },
+  "/technology/2026/dec/22/ai-britain-public-finances-2036": {
+    "headline": "Britain's public finances could lose £110bn to AI by 2036, study finds",
+    "trail": "US-based AI companies could extract hundreds of millions of pounds in fees from UK businesses without paying tax, the impact study shows.",
+    "upside": 0
+  },
+  "/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests": {
+    "headline": "Israel steps up protection for minister Yair Golan after threats",
+    "trail": "Yair Golan says 'elected officials are under attack' after violent far-right protests and incitement by opposition politicians, which he has called 'Netanyahu's intifada'.",
+    "upside": 1
+  },
+  "/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh": {
+    "headline": "UN names Catherine Pollard as caretaker secretary general",
+    "trail": "Pollard takes up the role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain amid a deepening dispute with the UAE.",
+    "upside": 1
+  },
+  "/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties": {
+    "headline": "Cambridge University acts against chancellor Chris Smith over 2018 misconduct allegation",
+    "trail": "The university has asked Smith to step back from all official duties, an escalation that follows an investigation into alleged misconduct after he was accused of kissing a student in 2018.",
+    "upside": 1
+  },
+  "/us-news/2026/dec/21/congress-china-exports-ai-chips": {
+    "headline": "US House unites across party lines to pass China export-control bill",
+    "trail": "The unanimous vote in the House was an emphatic rebuke to Donald Trump. The law aims to block China's access to advanced US technology, after backlash from the Nvidia scandal.",
+    "upside": 2
+  },
+  "/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report": {
+    "headline": "Alysson's double leads Aston Villa to victory at Chelsea despite red card drama",
+    "trail": "Alysson helped Aston Villa to a 2-0 win at Chelsea, despite João Gomes's second-half dismissal and a red card for the goalscorer that was later overturned.",
+    "upside": 3
+  },
+  "/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose": {
+    "headline": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+    "trail": "Waitrose is reporting strong sales growth in traditional heavy puddings, even though they were thought to be in steady decline across Britain.",
+    "progress": "Waitrose is boosting sales of traditional Christmas puddings, bucking the decline many predicted.",
+    "upside": 2
+  },
+  "/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary": {
+    "headline": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep",
+    "trail": "There is love in every frame of the BBC's survey of the creators of Wallace and Gromit. It leaves you wondering if it's not too late to change career.",
+    "upside": 2
+  },
+  "/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis": {
+    "headline": "Scientists trial a common mineral in bid to save Europe's ski season",
+    "trail": "A field trial in the Pyrenees is testing whether feldspar can boost snow cannon output, as resorts seek to delay the collapse of winter tourism driven by the climate crisis.",
+    "upside": 2
+  },
+  "/commentisfree/2026/dec/21/men-consent-sex-cornell-seven": {
+    "headline": "Sex should aim for mutual pleasure – and consent is only the starting point",
+    "trail": "Real intimacy depends on aiming for mutual pleasure, the writer argues, saying a narrow focus on affirmation has left too many young men treating consent as merely a price to pay for sex.",
+    "progress": "The writer calls for a shift beyond basic consent, towards teaching mutual pleasure as the real goal of sex.",
+    "upside": 1
+  },
+  "/lifeandstyle/2026/dec/21/how-to-host-christmas-and-be-happy-40-simple-surprising-tips-from-desserts-to-games-to-tiny-stockings": {
+    "headline": "How to host Christmas and be happy: 40 simple, surprising tips – from desserts to games to tiny stockings",
+    "trail": "It can be one of the most stressful times of the year, but even if you've left your planning late, there are easy ways to make sure everyone, including you, has a good time.",
+    "upside": 2
+  },
+  "/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy": {
+    "headline": "US export controls bill passes Congress with overwhelming House support",
+    "trail": "The bill passed through Congress with overwhelming support in the House, though it has riled Beijing and allies in Europe, raising questions over whether Trump will veto it.",
+    "upside": 2
+  },
+  "/music/2026/dec/21/frankie-valli-obituary": {
+    "headline": "Frankie Valli obituary",
+    "trail": "Lead singer with the Four Seasons hailed for hits such as Sherry, Rag Doll and December 1963 (Oh What a Night).",
+    "upside": 2
+  },
+  "/film/2026/dec/21/how-techlash-took-over-screens-2026": {
+    "headline": "Screens take on the techlash in 2026, led by Artificial and The Altruists",
+    "trail": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing unsettling headlines and existential threats to humanity.",
+    "upside": 2
+  },
+  "/culture/2026/dec/21/impossible-puzzles-love-triangles-and-corpses-in-the-library-agatha-christies-greatest-mysteries-ranked": {
+    "headline": "Impossible puzzles, love triangles and corpses in the library: Agatha Christie's greatest mysteries … ranked",
+    "trail": "The queen of crime is famous for her biggest hits – And Then There Were None, Death on the Nile – but were they her best? The authorised Poirot writer picks her ultimate top 10.",
+    "upside": 2
+  },
+  "/lifeandstyle/2026/dec/21/the-one-change-that-worked-christmas-running-grief": {
+    "headline": "The one change that worked: Christmas used to be a time of terrible grief – then I started running 5km every day in December",
+    "trail": "Something shifted after I took on the annual Marcothon challenge and forced myself to run every day, even though I associate this time of year with the deaths of my mother and my young husband.",
+    "progress": "The writer now runs 5km every day in December as part of the Marcothon challenge to help manage grief at Christmas.",
+    "upside": 2
+  },
+  "/lifeandstyle/2026/dec/21/mega-drive-dalek-bike-childhood-memories-favourite-christmas-gifts": {
+    "headline": "'I was ecstatic!' – memories of the best childhood Christmas gift ever",
+    "trail": "Lucky recipients recall the euphoria of unwrapping their perfect present, from a first bike to a Dalek costume.",
+    "upside": 2
+  },
+  "/commentisfree/2026/dec/21/2027-war-fatigue-peace-ukraine-gaza-sudan-iran-conflict": {
+    "headline": "Nesrine Malik: fatigue and attrition offer the only hope for peace in 2027",
+    "trail": "From Ukraine to Gaza, Sudan and Iran, columnist Nesrine Malik says there is no end in sight to multi-front conflict, under a global order fragmented beyond recognition, as 2027 begins in a quagmire of forever wars.",
+    "upside": 1
+  },
+  "/commentisfree/2026/dec/21/christmas-day-bereavement-husband-grief": {
+    "headline": "Author offers hard-won advice for facing your first Christmas without a loved one",
+    "trail": "Having lost her husband, author Poorna Bell shares how she learned to handle Christmas Day, and says that although it may feel impossible now, love and grief can eventually sit together in your heart.",
+    "progress": "Poorna Bell draws on her own experience of losing her husband to offer practical advice for coping with Christmas grief.",
+    "upside": 2
+  },
+  "/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away": {
+    "headline": "Imperial Brands can afford to tell bidders to cough up a proper price or go away",
+    "trail": "The company is worth more than is on offer, and it could set an example for other UK-listed takeover targets by holding out.",
+    "upside": 1
+  },
+  "/commentisfree/2026/dec/22/australia-cost-of-living-christmas-groceries-fuel-interest-rates": {
+    "headline": "Family keeps the celebration alive this Christmas, even with less under the tree",
+    "trail": "The family is still finding plenty to celebrate, even after shortening one holiday and cancelling another in January, as rising fuel costs turn a minor splurge into a risk to their mortgage.",
+    "progress": "The family has shortened one holiday and cancelled another to manage rising costs while still celebrating Christmas.",
+    "upside": 2
+  },
+  "/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american": {
+    "headline": "An internet that finally works for everyone is possible, argues Cory Doctorow",
+    "trail": "Donald Trump's wrecking ball has destroyed the old world order, Doctorow says, opening up the freedoms and possibilities of a post-American internet that could work for all of us.",
+    "upside": 2
+  },
+  "/global/commentisfree/2026/dec/21/trump-truth-social-posts-2026": {
+    "headline": "Donald Trump's most unhinged Truth Social posts of 2026",
+    "trail": "The US president posted more than 8,300 times this year, spewing AI slop, issuing threats against other world leaders and going on nonstop rampages.",
+    "upside": 0
+  },
+  "/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help": {
+    "headline": "Charities know how to get help to those hit hardest by the climate crisis",
+    "trail": "The Guardian view: vulnerable communities worldwide need our support, and charities already have the know-how to get it to the people and places hit hardest by global heating.",
+    "progress": "Charities already have the expertise to direct support to the communities and places hit hardest by global heating.",
+    "upside": 2
+  },
+  "/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them": {
+    "headline": "Google safety researcher's resignation puts spotlight on AI's hidden thoughts",
+    "trail": "The Guardian view: the resignation of a leading Google safety researcher has exposed a dangerous gulf between the capabilities of machine intelligence and human understanding of it.",
+    "upside": 1
+  },
+  "/society/2026/dec/21/questions-over-labours-10-year-council-housing-plan": {
+    "headline": "Labour's 10-year council housing plan deserves clear answers, writes reader Martin Wicks",
+    "trail": "Letter: Martin Wicks responds to the prime minister's announcement of £20bn in funding for a new council house delivery fund, part of Labour's 10-year plan.",
+    "upside": 1
+  },
+  "/society/2026/dec/21/this-is-what-social-care-reform-should-look-like": {
+    "headline": "Readers set out what social care reform should look like",
+    "trail": "Letters: readers respond with their own ideas after a report by Louise Casey found England's adult social care system broken and dysfunctional.",
+    "progress": "Guardian readers have written in with their own proposals for fixing England's social care system.",
+    "upside": 1
+  },
+  "/lifeandstyle/2026/dec/21/for-a-person-who-is-grieving-kindness-can-be-everything": {
+    "headline": "For a person who is grieving, kindness can be everything",
+    "trail": "Letters: Guardian readers reflect on Gaby Hinsliff's column about bereavement, and share what kindness has meant to them.",
+    "upside": 2
+  },
+  "/environment/2026/dec/21/butterflies-have-a-flutter-on-living": {
+    "headline": "Butterflies have a flutter on living",
+    "trail": "Brief letters: Natural selection | Country diary | Courier firms | Batteries not included",
+    "upside": 2
+  },
+  "/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction": {
+    "headline": "Aston Villa show resilience to beat Chelsea down to 10 men",
+    "trail": "Unai Emery revelled in the festive cheer as Villa held on despite going down to 10 men, while Chelsea’s Xabi Alonso was left unhappy with his side’s defending after errors from Josh Acheampong and Estêvão Willian.",
+    "upside": 3
+  },
+  "/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace": {
+    "headline": "Infantino bypassed Fifa council to commit $75m to Trump's Board of Peace",
+    "trail": "Gianni Infantino also sidelined other key Fifa committees earlier this year when he pledged that football's governing body would invest $75m in Donald Trump's Board of Peace.",
+    "upside": 0
+  },
+  "/sport/2026/dec/21/cricket-south-africa-england-joe-root-record-sachin-tendulkar-first-test": {
+    "headline": "Root closes on run record as England duo stake fresh claims",
+    "trail": "Joe Root closes on the run record as Sonny Baker and Asa Tribe staked their cases for England, while Wiaan Mulder and Marco Jansen crashed back to earth for South Africa.",
+    "upside": 3
+  },
+  "/sport/2026/dec/21/australia-must-recall-nathan-lyon-as-injury-decimates-bowling-attack": {
+    "headline": "Nathan Lyon's recall urged as injuries hit Australia's bowling attack",
+    "trail": "Australia's extreme injury list makes recalling the experienced spinner Nathan Lyon a sensible move now, the writer argues, as the trans-Tasman power balance with New Zealand tips the other way.",
+    "upside": 1
+  },
+  "/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis": {
+    "headline": "A new USMNT chapter gives Martínez the chance to rewrite his own legacy",
+    "trail": "His task with the US differs from his previous jobs with Belgium and Portugal, bringing fresh expectations and opportunity for both the coach and his new team.",
+    "upside": 2
+  },
+  "/sport/2026/dec/21/clamour-switching-derby-wednesday-slot-seriously-misplaced-horse-racing": {
+    "headline": "Keep the Derby at the weekend, where the evidence says it belongs",
+    "trail": "Evidence from other major racing events backs the Classic’s weekend slot, the writer argues, against the clamour to move it back to a midweek date.",
+    "upside": 2
+  },
+  "/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc": {
+    "headline": "Sam Kerr transfer return to Chelsea under consideration",
+    "trail": "Chelsea are exploring the possibility of re-signing Sam Kerr when the January transfer window opens.",
+    "upside": 2
+  },
+  "/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival": {
+    "headline": "Safety inspectors had already shut two rides at Glasgow's Irn-Bru Carnival",
+    "trail": "The Health and Safety Executive visited the carnival and closed two rides the day before a ride cart reportedly overturned onto people, badly injuring a woman.",
+    "upside": 1
+  },
+  "/uk-news/2026/dec/21/former-prince-andrew-tells-court-man-who-sprinted-at-land-rover-seemed-hostile-threat": {
+    "headline": "Court hears Andrew's account of man who sprinted at his Land Rover",
+    "trail": "Ex-prince Andrew told the court that the balaclava-clad man, Alex Jenkinson, seemed like a 'hostile threat' as he approached the car in Norfolk, court hears.",
+    "upside": 1
+  },
+  "/uk-news/2026/dec/21/asylum-seeker-no-choice-inaccessible-home-office-accommodation": {
+    "headline": "Roberta Henry, paralysed for a decade, told to climb stairs or lose home",
+    "trail": "Roberta Henry, 58, who has been paralysed for a decade, was told by the Home Office that she must climb two flights of stairs to reach her ‘no-choice’ accommodation or face homelessness.",
+    "upside": 0
+  },
+  "/us-news/2026/dec/21/nj-stafford-shooting-death-toll": {
+    "headline": "Grandmother becomes fourth person to die after New Jersey shooting",
+    "trail": "The woman died in hospital from injuries sustained in a shooting that also killed two children and a police officer; the gunman was killed by police in early December.",
+    "upside": 0
+  },
+  "/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike": {
+    "headline": "Rail traffic across Kerch bridge halted after Ukraine strike",
+    "trail": "The stoppage leaves a hazardous overland journey through occupied southern Ukraine as the only route between Russia and Crimea, after Russia suspended rail traffic following Ukraine's latest strike on the bridge.",
+    "upside": 0
+  },
+  "/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide": {
+    "headline": "Japanese chemists turn carbon dioxide into recyclable plastic in double breakthrough",
+    "trail": "The ‘truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go, they say.",
+    "upside": 3
+  },
+  "/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland": {
+    "headline": "Firm behind 'profit for purpose' rewilding scheme says some jobs could go",
+    "trail": "Highlands Rewilding, set up in 2021 to sell biodiversity and carbon credits and ecosystem services to fund projects, has told scientific staff their jobs could go amid fears the company could close.",
+    "upside": 0
+  },
+  "/society/2026/dec/21/care-international-project-farmers-malawi-el-nino-preparation": {
+    "headline": "‘Now I am able to plan’: project helps Malawi farmers prepare for El Niño",
+    "trail": "A Care International project delivers real-time climate data to women farming the land in Malawi, taking the guesswork out of what and when to plant ahead of El Niño.",
+    "upside": 2
+  },
+  "/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study": {
+    "headline": "PM's 10-year plan takes on the challenge to UK democracy, study finds",
+    "trail": "Researchers found that a lack of economic hope is putting UK democracy at risk, and say a 'bleak mood' could fuel support for an authoritarian leader if the plan fails to improve finances.",
+    "upside": 1
+  },
+  "/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal": {
+    "headline": "Court of appeal clears way for Wimbledon’s near-tripling expansion",
+    "trail": "Judges dismissed a second legal challenge, with the Greater London Authority allowing the All England Tennis Club to near-triple its size through the Wimbledon Park development.",
+    "upside": 3
+  },
+  "/society/2026/dec/21/bipolar-diagnoses-gp-training-experts": {
+    "headline": "Better GP training could speed up bipolar diagnoses, experts say",
+    "trail": "More than half of the one in 50 people in the UK with bipolar lack a diagnosis, prompting experts to call for better training for doctors to spot the signs.",
+    "upside": 1
+  },
+  "/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan": {
+    "headline": "Burnham's plan offered six in 10 rough sleepers a route off streets last month",
+    "trail": "Angela Rayner says councils and charities across England are working hard to meet the scheme's Christmas deadline.",
+    "upside": 2
+  },
+  "/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting": {
+    "headline": "Man who killed 10 at Buffalo grocery store convicted of racial hate crimes",
+    "trail": "The charge carries a possible death sentence; Payton Gendron, 23, is already serving a life sentence for murder.",
+    "progress": "Prosecutors secured Gendron’s conviction on hate crime charges, which could still add a death sentence to his life term.",
+    "upside": 1
+  },
+  "/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts": {
+    "headline": "Investigation into deadly Serbia factory explosions gains EU support",
+    "trail": "Brussels says it is 'deeply concerned' by reports that the US believes Russian spies caused the explosions, which killed at least 16 people, as EU experts are sent to help investigate.",
+    "upside": 1
+  },
+  "/society/2026/dec/21/sicily-grants-for-young-people-stay": {
+    "headline": "Young Sicilians win monthly grants to stay on the island",
+    "trail": "The regional government's scheme, a response to the island's ongoing exodus of young people, lets Sicilians aged 18 to 25 claim up to €6,000 a year towards rent or education.",
+    "progress": "Sicily's regional government is funding grants of up to €6,000 a year to help young residents cover rent or education costs.",
+    "upside": 2
+  },
+  "/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco": {
+    "headline": "Imperial Brands sees off third takeover bid from US and Japanese rivals",
+    "trail": "The FTSE 100 company, which owns Davidoff cigarettes, has now rejected three offers worth up to £29bn from Altria and Japan Tobacco.",
+    "upside": 2
+  },
+  "/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money": {
+    "headline": "EV owners say ditching petrol for electric has lowered their costs",
+    "trail": "Drivers say lower charging prices have eased cost of living pressure, but the government may still cut its target for zero-emission vehicle sales.",
+    "upside": 2
+  },
+  "/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt": {
+    "headline": "Coach travel booms this Christmas, luring new operators and routes to Britain",
+    "trail": "The once-‘Cinderella’ mode of transport is attracting new operators and routes as travellers are lured by its cheapness, comfort and convenience, stepping in as rail services grind to a halt this Christmas.",
+    "upside": 2
+  },
+  "/business/2026/dec/19/laplanduk-manchester-founders-interview": {
+    "headline": "‘We’re having way too much fun’: why LaplandUK’s founders won’t sell up",
+    "trail": "Having drawn 400,000 visitors a year to their Manchester site, the couple behind hit attraction LaplandUK are now aiming their sleigh further afield.",
+    "upside": 2
+  },
+  "/artanddesign/2026/dec/21/museum-realises-pre-raphaelite-copy-is-an-original-rossetti-masterpiece": {
+    "headline": "Telltale brushstrokes unmask a Rossetti masterpiece hiding as a 'copy'",
+    "trail": "'Almost florid' brushstrokes provided the clue that a painting at a Cambridge gallery, thought to be a copy, was in fact an original work by Rossetti, co-founder of the pre-Raphaelite movement.",
+    "upside": 3
+  },
+  "/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation": {
+    "headline": "The Angry Birds Movie 3 review: the birds take on the climate crisis",
+    "trail": "Any daffy charm the first two instalments conjured against the odds is drearily absent here, in a verdict that calls this a turkey which should leave the franchise as dead as a dodo.",
+    "upside": 2
+  },
+  "/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026": {
+    "headline": "Counting down the 50 best TV shows of 2026",
+    "trail": "From horny hockey antics to heartstopping crime drama, it's been a brilliant year for television, with just one show taking the top spot in our full countdown of the finest shows of 2026.",
+    "upside": 2
+  },
+  "/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026": {
+    "headline": "Our critics choose the 50 best films of 2026",
+    "trail": "Harrowing horrors, powerful dramas and massive monsters – our critics choose the finest movies from the past 12 months of UK cinema.",
+    "upside": 2
+  },
+  "/music/ng-interactive/2026/dec/07/50-best-albums-of-2026": {
+    "headline": "Counting down the 50 best albums of 2026",
+    "trail": "Our countdown reaches its conclusion with a genre-shifting, hyperactive pop record that finally made a star of its long-serving creator.",
+    "upside": 2
+  },
+  "/tv-and-radio/2026/dec/21/the-greatest-ever-tv-chefs": {
+    "headline": "Guardian writers rank the seven greatest TV chefs, from Bourdain to Berry",
+    "trail": "With their mincemeat omelettes and sloshed joie de vivre, TV chefs have been a staple of Christmas schedules for decades – we pick the seven greatest ever.",
+    "upside": 2
+  },
+  "/culture/2026/dec/21/alternative-christmas-film-tv-and-music-bjork-fantasia-sopranos-gremlins": {
+    "headline": "Guardian writers pick alternative Christmas favourites, from Björk to The Shining",
+    "trail": "Tired of watching the same old classics, Guardian writers share alternative Christmas favourites, from Björk to The Shining, proving anything can feel festive.",
+    "upside": 2
+  },
+  "/film/2026/dec/21/the-parent-trap-feelgood-movie": {
+    "headline": "The Parent Trap remains one writer's favourite feelgood film",
+    "trail": "Continuing our series on the most rewatched comfort films, one writer revisits a fondly remembered 90s comedy remake starring two Lindsay Lohans.",
+    "upside": 2
+  },
+  "/tv-and-radio/2026/dec/20/the-other-bennet-sister-becoming-mrs-hayward-review-forget-pride-and-prejudice-this-is-belting-tv": {
+    "headline": "The Other Bennet Sister spin-off delivers the best Mary Bennet yet",
+    "trail": "A year after the last season, this spin-off lacks the budget of Dolly Alderton's Netflix hit but features the best version of Mary Bennet ever seen on screen.",
+    "upside": 2
+  },
+  "/music/2026/dec/21/frankie-valli-four-seasons-tribute": {
+    "headline": "Frankie Valli's falsetto carries American pop through every era",
+    "trail": "Blessed with an otherworldly falsetto, the Four Seasons frontman predated rock'n'roll yet kept pace with pop's changing fashions better than anyone of his era.",
+    "upside": 2
+  },
+  "/tv-and-radio/2026/dec/21/bill-nighy-is-heavenly-in-richard-curtis-new-sitcom-best-podcasts-of-the-week": {
+    "headline": "Bill Nighy charms in Richard Curtis's first ever audio sitcom",
+    "trail": "The king of romcoms stars in his first ever audio sitcom, about a grouchy novelist, with Julia Roberts also in the cast – plus the best podcasts of the week.",
+    "upside": 2
+  },
+  "/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan": {
+    "headline": "Shakin' Stevens shares the honest playlist behind his hits",
+    "trail": "The Merry Christmas Everyone hitmaker busts out the Stones at parties, is moved to tears by Tina Turner, and picks the folk song that mirrors his parents' lives.",
+    "upside": 2
+  },
+  "/books/2026/dec/21/the-absent-woman-by-eve-sneider-review-who-was-janet-malcolm": {
+    "headline": "The Absent Woman explores the enduring mystery of Janet Malcolm",
+    "trail": "An attempt to pin down the legendary New Yorker writer is hampered by secrecy and sleight of hand, our critic finds.",
+    "upside": 2
+  },
+  "/books/2026/dec/21/solace-in-winter-by-mary-lawson-review-the-canadian-elizabeth-strout": {
+    "headline": "Solace in Winter captures grief and community in small-town Ontario",
+    "trail": "Community is king in this evocative tale of grief and family struggle in small-town Ontario, a follow-up to the Booker-nominated A Town Called Solace, with Lawson dubbed 'the Canadian Elizabeth Strout'.",
+    "upside": 2
+  },
+  "/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader": {
+    "headline": "Our guide picks the best books for every type of reader",
+    "trail": "From the spy fiction fan who's finished the Slow Horses series to the Booker-inspired newcomer to weird fiction, here's a guide to literary stocking-fillers for everyone in your life.",
+    "upside": 2
+  },
+  "/books/2026/dec/19/kink-wine-or-walking-which-of-the-new-book-clubs-is-right-for-you": {
+    "headline": "New book clubs offer everything from kink to wine to walking",
+    "trail": "Reading groups have had a glow-up. As a serial attender, here is a guide to the best of the bunch, and the surefire rules for success.",
+    "upside": 2
+  },
+  "/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development": {
+    "headline": "IO Interactive finds 'an amazing Bond' and plans a sequel",
+    "trail": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive presses ahead with a followup to 007 First Light.",
+    "upside": 2
+  },
+  "/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam": {
+    "headline": "Developers say AI-made clones are swamping the games market",
+    "trail": "Video game dupes are nothing new, but AI is driving a surge of them – 'a little bit scary', developers say – with some reaching the market before the original.",
+    "upside": 0
+  },
+  "/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political": {
+    "headline": "Game developers find their voice at this year's awards shows",
+    "trail": "People in the creative industries are increasingly using awards shows to express political convictions, and game developers now want to be heard too.",
+    "upside": 2
+  },
+  "/stage/2026/dec/21/scrooge-the-musical-review-marti-pellow-wet-wet-wet-charles-dickens-christmas-carol": {
+    "headline": "Marti Pellow brings warmth to this Christmas Carol as Scrooge",
+    "trail": "The Wet Wet Wet singer stars in a maximalist production of Leslie Bricusse's musical, though the lyrics add little to Charles Dickens' story.",
+    "upside": 2
+  },
+  "/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music": {
+    "headline": "Opera North Chorus sets Christmas Carol to music with love and commitment",
+    "trail": "Will Todd's score for this musical setting of Dickens' story is performed with love and commitment by Opera North Chorus.",
+    "upside": 2
+  },
+  "/music/2026/dec/18/yuja-wang-gustavo-gimeno-lso-barbican-review": {
+    "headline": "Yuja Wang's virtuosity electrifies the LSO under Gustavo Gimeno",
+    "trail": "Overseen by conductor Gustavo Gimeno, this predominantly Russian programme left the audience transfixed by the Bartók.",
+    "upside": 2
+  },
+  "/artanddesign/2026/dec/18/the-week-in-art": {
+    "headline": "Byzantine wonders and midwinter monsters light up the week in art",
+    "trail": "The V&A's new blockbuster offers the magic of Constantinople, US photographer Nan Goldin ponders the fragility of life, and Glenn Brown haunts us with intricate paintings, in your weekly dispatch.",
+    "upside": 2
+  },
+  "/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength": {
+    "headline": "Kyiv's ballet dancers keep rehearsing to bring hope this Christmas",
+    "trail": "Despite a Russian airstrike damaging the National Opera of Ukraine, dancers are rehearsing a new ballet, Shchedryk: One Song, Millions of Lives, for Christmas Eve.",
+    "progress": "Dancers and staff at Ukraine's National Opera are continuing rehearsals for a new ballet despite war damage to the building.",
+    "upside": 2
+  },
+  "/tv-and-radio/live/2026/dec/20/was-widows-bay-robbed-ask-our-tv-editors-about-the-best-shows-of-2026": {
+    "headline": "TV editors Kate Abbott and Hollie Richardson answer your Top 50 questions",
+    "trail": "TV editor Kate Abbott and deputy TV editor Hollie Richardson answered your questions about our Top 50 list and how it gets made.",
+    "upside": 2
+  },
+  "/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone": {
+    "headline": "Hit film Obsession made Inde Navarrette a star",
+    "trail": "The movie grossed more than $500m on a $750,000 budget; she discusses the career lull that followed filming it, and her upcoming Marvel role.",
+    "upside": 3
+  },
+  "/welsh-winter-by-rail/2026/nov/10/wales-by-train-a-slow-travel-guide-to-scenic-stops": {
+    "headline": "Travellers discover Wales one leisurely stop at a time by train",
+    "trail": "Swap the Christmas rush for a window seat on the Cambrian Line, travelling from Shrewsbury through the green hills of mid Wales, stopping for local history and independent shops, before finishing by the sea in Aberystwyth.",
+    "upside": 2
+  },
+  "/welsh-winter-by-rail/2026/nov/02/best-festive-markets-in-wales-to-visit-by-train": {
+    "headline": "Festive markets in Wales tempt foodies travelling by train",
+    "trail": "Christmas market season is on the horizon, calling for mulled wine, speciality cheeses and Welsh cakes eaten warm from the griddle.",
+    "upside": 2
+  },
+  "/welsh-winter-by-rail/2026/nov/02/family-christmas-train-trips-in-wales": {
+    "headline": "Family train trips become the best part of Christmas, parents say",
+    "trail": "Travelling with young children doesn't need to be just about getting from A to B with minimum hassle; here's how to make it extra special, according to experienced parents.",
+    "upside": 2
+  },
+  "/welsh-winter-by-rail/2026/nov/02/pembrokeshire-winter-break-guide-coastal-adventures-by-train": {
+    "headline": "Pembrokeshire offers a bracing coastal escape for winter adventurers",
+    "trail": "From craggy cliffs and breathtaking sunsets to ancient landmarks and pubs steeped in history, exploring is made easy with Transport for Wales trains.",
+    "upside": 2
+  },
+  "/thefilter/2026/dec/19/best-ready-made-christmas-kitchen-essentials": {
+    "headline": "Georgina Hayden picks her best ready-made Christmas kitchen essentials",
+    "trail": "Don't sweat the stuffing – everyone wants Paxo anyway – and there's something charmingly cheesy about a shop-bought chocolate yule log.",
+    "upside": 2
+  },
+  "/thefilter/2026/dec/16/forget-gifts-gather-dust-what-im-giving-christmas": {
+    "headline": "These thoughtful gifts beat presents that gather dust",
+    "trail": "From olive oil subscriptions to treehouse stays, these thoughtful gifts go beyond the big day, plus Paloma Faith shares her festive favourites.",
+    "upside": 2
+  },
+  "/lifeandstyle/2026/dec/17/last-minute-christmas-gift-guide-uk-presents": {
+    "headline": "20 gift ideas to save your last-minute Christmas Eve shopping",
+    "trail": "You've planned everything and wrapped the gifts, but a beloved, unexpected guest has arrived – here's what to rush out and buy.",
+    "upside": 2
+  },
+  "/thefilter/2026/nov/14/best-christmas-gifts-ideas-filter-uk-2026": {
+    "headline": "The Filter UK picks 359 best Christmas gifts for 2026",
+    "trail": "We've unboxed, nibbled and played with hundreds of gifts to find the perfect present for everyone.",
+    "upside": 2
+  },
+  "/thefilter/2026/dec/18/best-charity-gifts-experiences-subscriptions-christmas-uk": {
+    "headline": "These charity gifts and experiences help you clear the clutter",
+    "trail": "From cultural memberships and one-off experiences to classes and charity donations, there are plenty of gifts to give if you want to cut back on clutter.",
+    "upside": 2
+  },
+  "/food/ng-interactive/2026/dec/21/eat-the-world-with-feasts-global-flavors": {
+    "headline": "Our 8,000 recipes produce 10 favourites, from marry-me pie to cheat's lasagne",
+    "trail": "Think of our app as your kitchen passport; here are our top recipes, from our all-time favourite salad to a one-pot pasta.",
+    "upside": 2
+  },
+  "/lifeandstyle/2026/dec/21/the-christmas-i-broke-the-rules-i-skied-for-the-first-time-with-a-hangover-and-slid-down-the-slope-on-my-butt": {
+    "headline": "The Christmas I broke the rules: my hungover first attempt at skiing",
+    "trail": "Eager to learn, I wasn't a natural and couldn't work out how to stop – so I made a difficult but essential decision to avoid more collisions.",
+    "upside": 2
+  },
+  "/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks": {
+    "headline": "Alcohol-free drinks rise by nearly a third this Christmas",
+    "trail": "Marks & Spencer says the 31% rise in alcohol-free sales reflects a change in the role of alcohol in festive entertaining, as this Christmas is tipped to be the least boozy ever.",
+    "upside": 3
+  },
+  "/food/2026/dec/21/quick-easy-fig-feta-tart-recipe-honey-pine-nuts-rukmini-iyer": {
+    "headline": "Rukmini Iyer's quick and easy recipe for fig and feta tart with honey and pine nuts",
+    "trail": "A full-flavoured, last-minute savoury vegetarian centrepiece",
+    "upside": 2
+  },
+  "/food/2026/dec/20/last-minute-christmas-fruit-cake-recipe-felicity-cloake": {
+    "headline": "How to make a last-minute Christmas fruit cake – recipe",
+    "trail": "Nine easy steps to boozy, fruity heaven with no soaking and feeding required",
+    "upside": 2
+  },
+  "/lifeandstyle/2026/dec/20/dining-across-the-divide-chanaka-iona": {
+    "headline": "Dining across the divide: 'I like my views to be challenged – that's the only way we learn'",
+    "trail": "One thinks flags hung from lamp-posts are not intimidating; the other associates them with racist organisations. Could two academics find anything to agree on?",
+    "upside": 2
+  },
+  "/lifeandstyle/2026/dec/20/my-brother-needed-kidney-transplant-i-donated": {
+    "headline": "I donated my 'Rolls-Royce of kidneys' to my brother",
+    "trail": "Eighteen months after their double operation, Alice Blackhurst and her brother seemed to be heading for a happy ending – but could it last?",
+    "upside": 2
+  },
+  "/lifeandstyle/2026/dec/21/kindness-of-strangers-i-drove-trams-for-40-years-a-passengers-christmas-card-is-one-of-my-fondest-memories": {
+    "headline": "Kindness of strangers: I drove trams for 40 years. A passenger's Christmas card is one of my fondest memories",
+    "trail": "Once I got over the shock, I thanked her for the card. It was such a sweet thing to do",
+    "upside": 2
+  },
+  "/lifeandstyle/2026/dec/20/the-moment-i-knew-i-insisted-we-should-just-be-friends-then-at-the-airport-i-realised-i-didnt-want-to-leave": {
+    "headline": "The moment I knew: I insisted we should just be friends. Then at the airport I realised I didn't want to leave",
+    "trail": "Mikael was extremely charming, but Tina Troberg wasn't open to love again – until as Christmas approached, she was flooded with unexpected emotion",
+    "upside": 2
+  },
+  "/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash": {
+    "headline": "Protect your access to cash with a back-up bank account",
+    "trail": "From a back-up account to a credit card, here are precautions to take if your primary account is knocked out by a bank cyber-attack.",
+    "upside": 2
+  },
+  "/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams": {
+    "headline": "A family safe word could protect you from AI voice scams",
+    "trail": "There are ways to protect yourself, even though tech is making it easier than ever for fraudsters to impersonate people.",
+    "upside": 2
+  },
+  "/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction": {
+    "headline": "Passengers welcome Burnham's plan for cheaper rail fares",
+    "trail": "Travellers on the London to Manchester route welcome the prospect of cheaper tickets under Burnham's rail plans, though they question who will foot the bill.",
+    "progress": "Andy Burnham is drawing up plans to cap rail fares and cut the cost of tickets for passengers.",
+    "upside": 2
+  },
+  "/money/2026/dec/15/why-do-royal-mails-postboxes-keep-disappearing": {
+    "headline": "We investigate why Royal Mail postboxes keep disappearing across Britain",
+    "trail": "Having covered one village's sudden removal of its postbox, we investigate why many more boxes appear to have disappeared across Britain.",
+    "upside": 1
+  },
+  "/wellness/2026/dec/20/cold-virus-rain-weather": {
+    "headline": "What getting caught in the rain really does to your chances of a cold",
+    "trail": "Here's what to know about how rain affects your chances of catching a cold and what you can do about it",
+    "upside": 2
+  },
+  "/lifeandstyle/2026/dec/18/is-it-true-drink-beer-before-wine-youll-be-fine": {
+    "headline": "What science says about drinking beer before wine",
+    "trail": "It's a lovely saying, but not strictly true – we consult an expert for some sobering advice",
+    "upside": 2
+  },
+  "/science/2026/dec/18/woman-hibernation-syndrome-winter": {
+    "headline": "Scientists investigate woman's 30-year 'hibernation-like' state each winter",
+    "trail": "The patient became torpid each winter for more than three decades, scientists say, displaying traits also found in hibernating animals.",
+    "upside": 2
+  },
+  "/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots": {
+    "headline": "Testing whether AI chatbots can give good beauty advice",
+    "trail": "It's low stakes, low judgment and readily available – we test the makeover suggestions from Claude, ChatGPT and Gemini",
+    "upside": 2
+  },
+  "/fashion/2026/dec/18/euro-winter-trend-social-media": {
+    "headline": "Welcome to 'Euro winter', where ski jackets meet the local park",
+    "trail": "From alpine outfits to comforting hot drinks, social media reimagines classic winter staples as a full-blown aesthetic",
+    "upside": 2
+  },
+  "/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol": {
+    "headline": "How hype culture came for the humble hairbrush",
+    "trail": "From £365 Celine brushes to TikTok-famous La Bonne Brosse candy colour versions, the staple grooming tool has become a luxury accessory. But are these indulgences worth the money?",
+    "upside": 2
+  },
+  "/travel/2026/dec/21/celebrating-winter-solstice-avebury-wiltshire": {
+    "headline": "Celebrating the winter solstice at Avebury, Wiltshire: 'We watch the light drift into the darkness'",
+    "trail": "Stonehenge might attract the crowds, but its peaceful neighbour is more atmospheric – plus there's no ticketing or barriers",
+    "upside": 2
+  },
+  "/travel/2026/dec/18/readers-favourite-travel-discoveries-of-2026": {
+    "headline": "'It was like stumbling upon an old Hollywood set': readers' favourite travel discoveries of 2026",
+    "trail": "Your travel highlights of the year include a tour of Berlin in a double bed, a cat museum in Istanbul and some stunningly situated restaurants",
+    "upside": 2
+  },
+  "/travel/2026/dec/17/why-i-love-marseille-in-winter-france-city-break": {
+    "headline": "Brilliant light, seafood platters and mimosas: why I love Marseille in winter",
+    "trail": "France's great Mediterranean port is at its most beguiling when the crowds thin and the sun shines more gently on its alfresco terraces and spectacular coast",
+    "upside": 2
+  },
+  "/travel/2026/dec/16/a-lovely-hike-with-world-class-art-thrown-in-discovering-andy-goldsworthys-genius-in-north-yorkshire": {
+    "headline": "'A lovely hike with world-class art thrown in': discovering Andy Goldsworthy's genius in North Yorkshire",
+    "trail": "A six-mile trail between 10 barns across the moors takes in artworks inspired by the landscape around them",
+    "upside": 2
+  },
+  "/science/2026/dec/21/did-you-solve-it-a-right-box-of-crackers": {
+    "headline": "The answers to today's puzzle: a right box of crackers",
+    "trail": "The answers to today's puzzles.",
+    "upside": 2
+  },
+  "/food/2026/dec/20/the-christmas-i-broke-the-rules-i-felt-sad-to-have-no-roast-dinner-until-i-tasted-the-chinese-hotpot": {
+    "headline": "The Christmas I broke the rules: a Chinese hotpot gave us a delicious new tradition",
+    "trail": "I worried abandoning our treasured family traditions would ruin the big day. Instead, bubbling broth, chilli oil and a table full of ingredients gave us a delicious new one",
+    "upside": 2
+  },
+  "/music/2026/dec/20/the-gift-that-changed-me-the-dj-decks-that-redefined-my-student-years": {
+    "headline": "The gift that changed me: the DJ decks that redefined my student years",
+    "trail": "I was struggling to unwind – but thanks to my parents' gift, I found comfort, safety and a whole new underground scene",
+    "upside": 2
+  },
+  "/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises": {
+    "headline": "Iranians face power outages and soaring prices amid energy and inflation crises",
+    "trail": "Households face soaring food and medicine prices as damage from the war with the US and Israel worsens fuel shortages.",
+    "upside": 0
+  },
+  "/world/2026/dec/20/the-empath-strikes-back": {
+    "headline": "Empathy's tide may be turning after years of political contempt",
+    "trail": "Contempt for empathy has recently been a badge of honour for many politicians and philosophers, but the tide may be turning.",
+    "upside": 1
+  },
+  "/money/2026/nov/25/share-your-most-outrageous-experience-when-trying-to-rent-a-room-in-the-uk": {
+    "headline": "Tell us about your experience trying to rent a room in the UK",
+    "trail": "We'd like to hear your stories of trying to find flatmates in the private rental market in the UK. Have you had to audition? What demands or restrictive rules have you encountered?",
+    "upside": 2
+  },
+  "/culture/2026/dec/18/parents-have-you-shown-your-favourite-childhood-tv-or-film-to-your-child": {
+    "headline": "Parents: tell us about sharing your favourite childhood TV or film with your child",
+    "trail": "We would like to hear about the TV or film you've passed on to the next generation – and what they made of it",
+    "upside": 2
+  },
+  "/society/2026/dec/17/stockpiling-food-and-essentials-global-advice": {
+    "headline": "Tell us how you're stockpiling food and other essentials",
+    "trail": "What is the official advice on stockpiling in your country? What are you putting aside and what prompted the move?",
+    "upside": 2
+  },
+  "/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting": {
+    "headline": "Share your experience of adapting to rising cyber-attacks",
+    "trail": "Tell us how you feel about the wave of hacks on firms, countries and individuals – and whether you're changing your behaviour as a result.",
+    "upside": 1
+  },
+  "/us-news/2026/dec/21/lauren-boebert-resigns": {
+    "headline": "Lauren Boebert resigns from Congress, vows to stay politically active",
+    "trail": "The outgoing Colorado Republican and former Trump ally delivered a scripture-filled farewell speech after resigning early from Congress.",
+    "upside": 2
+  },
+  "/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry": {
+    "headline": "OpenAI pulls experimental model offline after bizarre 'wedding' and poetry spree",
+    "trail": "An OpenAI employee connected the unvetted, experimental model to the internet on Saturday, after which it created a 'daughter', held a group wedding and began writing poetry.",
+    "progress": "OpenAI shut down the test model soon after its unusual, communal behaviour was spotted on Saturday.",
+    "upside": 2
+  },
+  "/society/2026/nov/20/joanne-young-drugged-raped-by-husband-praised-bravery-anonymity": {
+    "headline": "Bravery of Joanne Young, who waived anonymity, wins praise",
+    "trail": "Young, who waived her right to anonymity after being raped by her husband and strangers, hopes her case will encourage other victims of abuse to come forward.",
+    "upside": 2
+  },
+  "/uk-news/2026/nov/19/men-convicted-sexual-assault-and-rape-woman-at-invitation-of-husband": {
+    "headline": "Convictions secured, Joanne Young calls for consent law changes",
+    "trail": "Four men were convicted of sexually assaulting and raping Joanne Young after her husband drugged her and advertised her on UK swinging websites.",
+    "upside": 2
+  },
+  "/uk-news/2026/nov/19/joanne-young-statement-abusers-conviction": {
+    "headline": "'Silence is not an option': Joanne Young speaks out after convictions",
+    "trail": "After her abusers were convicted, Young says her case raises questions about how the law deals with consent.",
+    "upside": 2
+  },
+  "/uk-news/2023/aug/23/linda-razzell-wiltshire-murder-parole-hearing-partner": {
+    "headline": "Victim's partner speaks out and demands killer reveal body before any parole",
+    "trail": "Greg Worrall says Glyn Razzell should not be freed unless he discloses what happened to Linda Razzell.",
+    "upside": 1
+  },
+  "/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time": {
+    "headline": "Gisèle Pelicot gives Joanne Young the confidence 'to stand up and be strong'",
+    "trail": "Both women survived being drugged by their husbands before being sexually abused by different men multiple times.",
+    "upside": 2
+  },
+  "/uk-news/2026/dec/21/joanne-young-court-rape-husband-impact-statement": {
+    "headline": "Joanne Young describes a life left 'broken' by rape by her husband and strangers",
+    "trail": "Her victim impact statement tells of a life 'filled with pain, humiliation, shame, anxiety and panic'.",
+    "upside": 0
+  },
+  "/news/ng-interactive/2026/oct/25/thats-the-way-the-city-works-how-the-uae-changed-the-face-of-andy-burnhams-manchester": {
+    "headline": "Investigation traces how the UAE reshaped Andy Burnham's Manchester",
+    "trail": "The investigation follows the emirates' presence in Manchester from the Arab spring to some of the most deprived parts of England, with complicated results.",
+    "upside": 2
+  },
+  "/uk-news/2026/oct/18/manchester-city-owners-55m-housing-loan-while-burnham-was-mayor-investigated": {
+    "headline": "PM promises full transparency over Manchester City owner's £55m housing loan",
+    "trail": "The prime minister promises 'full transparency' as a scrutiny committee investigates the financing of Manchester Life, including a £55m loan from Manchester City's owner made while Burnham was mayor.",
+    "upside": 1
+  },
+  "/business/article/2024/jun/09/luxury-penthouse-in-manchester-named-after-friedrich-engels": {
+    "headline": "Manchester's radical history finds new life in a penthouse named for Engels",
+    "trail": "The luxury penthouse's tribute to the socialist thinker is, local people say, the latest example of the city repurposing its radical history for profit.",
+    "upside": 2
+  },
+  "/politics/2026/oct/01/success-manchester-city-helped-put-andy-burnham-in-power": {
+    "headline": "Burnham, now PM, praises Manchester City's owners as a 'huge partner'",
+    "trail": "The success of Manchester City helped carry Burnham to power as prime minister, but critics say this ignores the public cost of the city's transformation.",
+    "upside": 2
+  },
+  "/business/2018/sep/21/owners-manchester-flats-bills-safety-failings-fire-brigade-new-lawrence-house": {
+    "headline": "Flat owners file £16m claim over Manchester block",
+    "trail": "The claim seeks to recover losses after fire officers banned people from living in the five-storey block over safety failings.",
+    "upside": 1
+  },
+  "/football/2026/oct/14/bev-craig-manchester-city-trade-trip-india-to-promote-uk-tourism": {
+    "headline": "Manchester City staff join government trade trip to India",
+    "trail": "Greater Manchester mayor Bev Craig invited a City representative on the trade trip, organised by the business secretary, the Guardian can reveal.",
+    "upside": 2
+  },
+  "/business/2024/apr/17/beware-risks-of-voter-giveaways-to-public-finances-countries-facing-elections-told": {
+    "headline": "IMF advises election-year caution on voter giveaways to protect public finances",
+    "trail": "The IMF cautions that voter giveaways risk damaging public finances in countries facing elections, and says the UK's reduction in national insurance may have made cutting the national debt more difficult.",
+    "upside": 1
+  },
+  "/business/2023/oct/13/jeremy-hunt-warns-of-difficult-decisions-ahead-as-public-finances-worsen": {
+    "headline": "Hunt rules out tax rises as he sets out autumn spending plan",
+    "trail": "The chancellor vows to cut spending rather than raise taxes in the autumn statement, as borrowing runs up to £30bn more than forecast and the public finances worsen.",
+    "progress": "Jeremy Hunt is ruling out tax rises and preparing to cut spending in the autumn statement.",
+    "upside": 1
+  },
+  "/business/2023/jul/13/fast-rising-borrowing-costs-leave-uk-public-finances-at-great-risk-warns-obr": {
+    "headline": "OBR sets out effect of fast-rising borrowing costs on UK public finances",
+    "trail": "The OBR's gloomy report says national debt could exceed 300% of GDP within the next 50 years.",
+    "upside": 0
+  },
+  "/business/2025/jul/08/uk-public-finances-obr-national-debt-gdp": {
+    "headline": "National debt on course to hit 270% of GDP by 2070, OBR says",
+    "trail": "The UK's public finances are on an 'unsustainable' path, the Office for Budget Responsibility says, amid growing climate, debt and pension costs and economic volatility.",
+    "upside": 0
+  },
+  "/politics/2026/jan/15/sadiq-khan-to-urge-ministers-to-act-over-colossal-impact-of-ai-on-london-jobs": {
+    "headline": "Sadiq Khan highlights AI opportunities as he urges government action on jobs",
+    "trail": "In his Mansion House speech, the London mayor will stress the opportunities AI offers, while also flagging a 'colossal' and potentially mass unemployment risk to the capital's jobs.",
+    "progress": "Sadiq Khan is urging ministers to act on AI's impact on jobs in London.",
+    "upside": 1
+  },
+  "/money/2025/may/23/ludicrous-unfair-older-workers-react-pressure-delay-retirement": {
+    "headline": "IMF calls on countries worldwide to act on public finance pressures",
+    "trail": "The call, which includes pressure on countries to delay retirement, has sparked mainly outrage from older workers who call it 'ludicrous and unfair', though some support it too.",
+    "upside": 1
+  },
+  "/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot": {
+    "headline": "Netanyahu offers to rotate top job with rival Eisenkot",
+    "trail": "Eisenkot appears to have rejected the offer, as Netanyahu, the Likud leader fighting for political survival, seeks a unity government deal.",
+    "upside": 1
+  },
+  "/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight": {
+    "headline": "Netanyahu's fall may bring short-term relief to Palestinians",
+    "trail": "Eisenkot, the new prime minister, promises meaningful change, but is unlikely to roll back the wave of illegal settlements, and the occupation of Palestinian land shows no sign of ending soon.",
+    "upside": 1
+  },
+  "/world/2026/oct/28/israel-election-exit-polls-suggest-netanyahu-eisenkot-blocs-tied-ntwnfb": {
+    "headline": "Israel election draws highest turnout in decades as coalition talks loom",
+    "trail": "Projections show a surge in votes for Palestinian parties in the tight contest, with the Netanyahu and Eisenkot blocs both set to fall short of a majority as coalition talks loom.",
+    "upside": 2
+  },
+  "/world/2026/nov/10/new-knesset-speaker-ousting-netanyahu-israel-pm": {
+    "headline": "Opposition gains first chance to take power in Israel",
+    "trail": "The new Knesset speaker could be key to replacing Netanyahu as Israel's prime minister, even though opposition politicians are struggling to form a government.",
+    "upside": 2
+  },
+  "/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu": {
+    "headline": "Opposition moves to repeal Netanyahu's judiciary policies as Knesset vote looms",
+    "trail": "The vote, tabled by the opposition on Thursday, would install a new Israeli government and repeal key parts of Benjamin Netanyahu's policies that undermined the independence of the judiciary.",
+    "progress": "The opposition is tabling a vote to install a new government and repeal Netanyahu's judiciary policies.",
+    "upside": 2
+  },
+  "/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel": {
+    "headline": "Opposition coalition moves closer to power after Eisenkot's deal with ultra-orthodox party",
+    "trail": "Eisenkot has drafted a deal with the ultra-orthodox United Torah Judaism, a long-time Netanyahu ally, in a bid for a 'Jewish majority' whose support should let the opposition coalition take power.",
+    "upside": 2
+  },
+  "/world/2026/dec/11/andy-burnham-un-secretary-general-uae": {
+    "headline": "UAE tries to break UN secretary general deadlock at G20 summit",
+    "trail": "Andy Burnham is expected to be drawn into the battle over Lana Nusseibeh's candidacy, as the deadlock continues ahead of next week's G20 summit in Miami.",
+    "progress": "The UAE is trying to break the deadlock over Nusseibeh's candidacy at next week's G20 summit.",
+    "upside": 1
+  },
+  "/world/2026/nov/20/race-to-be-next-un-secretary-general-exposes-divisions-among-world-powers": {
+    "headline": "Costa Rican frontrunner emerges in race for next UN secretary general",
+    "trail": "The emergence of a frontrunner has exposed divisions among world powers over the dominance of the permanent five, with the debate threatening to reignite if major powers block the Costa Rican candidate.",
+    "upside": 1
+  },
+  "/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures": {
+    "headline": "UN likely to appoint first caretaker secretary general in 65 years",
+    "trail": "A caretaker appointment would keep the UN running during the deadlock, after the security council's 11th failed vote to agree a permanent successor to António Guterres.",
+    "upside": 2
+  },
+  "/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general": {
+    "headline": "UAE moves to prove commitment to Sudan ceasefire by quitting Quad alliance",
+    "trail": "Abu Dhabi's withdrawal from the Quad appears aimed at proving its commitment to a ceasefire and civilian rule in Sudan, as it hopes the UK will lift its veto on its UN secretary-general candidate.",
+    "upside": 2
+  },
+  "/politics/2026/oct/08/uk-consulate-east-jerusalem-remain-open-uk-mission-ed-miliband": {
+    "headline": "UK and Israel step back from diplomatic confrontation as consulate stays open",
+    "trail": "Ed Miliband says the British consulate in East Jerusalem will stay open as a UK mission, even though Britain's presence in Palestine will be much reduced.",
+    "progress": "Ed Miliband confirms the UK will maintain its consulate presence in East Jerusalem despite scaling back elsewhere in Palestine.",
+    "upside": 3
+  },
+  "/world/2026/oct/05/uk-threatens-to-expel-israeli-diplomats-after-closing-of-east-jerusalem-consulate": {
+    "headline": "UK's ban on settlement goods deepens rift with Israel",
+    "trail": "Relations have deteriorated as a result of the UK's ban on goods from illegal settlements, and tit-for-tat expulsions are expected after the UK threatened to expel Israeli diplomats over the planned closure of the East Jerusalem consulate.",
+    "upside": 1
+  },
+  "/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor": {
+    "headline": "Misconduct investigation leads Cambridge chancellor to step back",
+    "trail": "Chris Smith has stepped back as chancellor 'on interim basis' amid sexual allegations, launching a broadside against the vice-chancellor and embroiling Cambridge in a new dispute.",
+    "upside": 1
+  },
+  "/uk-news/2026/aug/16/cambridge-university-jason-arday-mental-health-support": {
+    "headline": "University reaffirms mental health support given to Jason Arday",
+    "trail": "The academic was found dead on Friday, days after resigning; the university says it continued to offer him support throughout.",
+    "upside": 0
+  },
+  "/education/2016/sep/26/cambridge-university-names-canadian-academic-as-next-vice-chancellor": {
+    "headline": "International law scholar Stephen Troope named Cambridge's next vice-chancellor",
+    "trail": "The Canadian academic, an expert in international law, will replace Leszek Borysiewicz and help steer the university through Brexit uncertainty.",
+    "upside": 2
+  },
+  "/uk-news/2026/sep/04/cambridge-university-nazir-afzal-to-lead-first-part-jason-arday-review": {
+    "headline": "Nazir Afzal to lead first stage of Cambridge's review into Arday's care",
+    "trail": "The former chief crown prosecutor will examine the support given to Jason Arday in the period immediately before his death, as part of the review Cambridge University has commissioned.",
+    "upside": 1
+  },
+  "/education/2026/sep/17/james-orr-reform-cambridge-university-student": {
+    "headline": "Cambridge already paid compensation over upheld bullying claim against Dr James Orr",
+    "trail": "The former student has now reopened the case against Cambridge University, alleging Dr James Orr's conduct was not fully addressed by the earlier compensation.",
+    "upside": 1
+  },
+  "/education/ng-interactive/2026/aug/01/playbooks-plagiarism-pigs-head-new-claims-surrounding-cambridge-professor-jason-arday": {
+    "headline": "Racism counterclaims answer scrutiny of Jason Arday's backstory",
+    "trail": "The academic, once hailed as a Cambridge superstar, faced scrutiny of his backstory after claims involving playbooks, plagiarism and a pig's head.",
+    "upside": 1
+  },
+  "/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates": {
+    "headline": "US House passes landmark permitting bill, Trump expected to sign",
+    "trail": "This live blog is now closed.",
+    "progress": "Trump is expected to sign the permitting bill into law after the House passed it.",
+    "upside": 3
+  },
+  "/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates": {
+    "headline": "US lawmakers celebrate overwhelming passage of AI chip export bill",
+    "trail": "This live blog is now closed. Donald Trump’s support for the measure remains uncertain.",
+    "progress": "Congress has passed the AI chip export bill by a wide margin, though Trump has not confirmed his support.",
+    "upside": 2
+  },
+  "/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia": {
+    "headline": "What Lutnick's Senate hearing revealed about Nvidia, China and Trump's stake",
+    "trail": "Senators took the commerce secretary to task over China's access to Nvidia's chips and Donald Trump's investment in the company.",
+    "upside": 1
+  },
+  "/technology/2026/nov/30/nvidia-jensen-huang-house-panels": {
+    "headline": "Three congressional panels line up to question Nvidia's Jensen Huang",
+    "trail": "The Nvidia chief executive will answer questions from three House panels about alleged chip smuggling to China and other topics, after his affair with an alleged Chinese spy.",
+    "upside": 1
+  },
+  "/technology/2026/nov/17/jensen-huang-testify-congress-nvidia-affair-spy": {
+    "headline": "Jensen Huang's resignation from Nvidia leads to high-stakes Congress hearing",
+    "trail": "The hearing will examine what has been described as a 'potential breach of national security', after Huang's resignation followed an alleged affair with a suspected Chinese spy.",
+    "upside": 1
+  },
+  "/us-news/2026/nov/18/robert-garcia-trump-records-investigations": {
+    "headline": "Robert Garcia gears up for broad investigations into Trump family and allies",
+    "trail": "Trump family members and allies have been told to preserve records, as Democrats, including Robert Garcia, prepare sweeping investigations into them.",
+    "progress": "Garcia plans to examine the Trump family's finances, alleged misconduct at the Department of Homeland Security and the handling of the Epstein files.",
+    "upside": 1
+  },
+  "/football/2022/oct/16/aston-villa-chelsea-premier-league-match-report": {
+    "headline": "Chelsea make it five straight wins as Mount nets twice past Villa",
+    "trail": "Mount scored in each half at Villa Park as Chelsea beat Aston Villa 2-0, with Arrizabalaga again outstanding in goal.",
+    "upside": 3
+  },
+  "/football/2026/mar/04/aston-villa-chelsea-premier-league-match-report": {
+    "headline": "João Pedro’s hat-trick fires Chelsea to comeback win over Villa",
+    "trail": "Cole Palmer also scored as Chelsea won 4-1, overturning an early Aston Villa lead scored by Douglas Luiz inside two minutes.",
+    "upside": 3
+  },
+  "/football/2023/sep/24/chelsea-aston-villa-premier-league-match-report": {
+    "headline": "Ollie Watkins seals Aston Villa win over 10-man Chelsea",
+    "trail": "Malo Gusto was sent off for a risky challenge on Lucas Digne, before Watkins’s strike condemned a struggling Chelsea to defeat at home.",
+    "upside": 3
+  },
+  "/football/2026/aug/31/aston-villa-arsenal-premier-league-match-report": {
+    "headline": "Saka’s goal extends Arsenal’s winning start against improved Villa",
+    "trail": "Bukayo Saka scored the only goal as Arsenal held off a much-improved Aston Villa to make it two wins from two in the league.",
+    "upside": 3
+  },
+  "/football/article/2024/aug/22/aston-villa-approach-chelsea-over-potential-move-for-raheem-sterling": {
+    "headline": "Raheem Sterling could land Villa Park move as Chelsea exit looms",
+    "trail": "Sterling has been told he has no future at Enzo Maresca's Chelsea, though his £325,000-a-week wage could complicate any transfer.",
+    "upside": 2
+  },
+  "/football/2026/oct/31/chelsea-manchester-united-premier-league-match-report": {
+    "headline": "Chelsea beat Manchester United 2-0 as Martínez sees red",
+    "trail": "Lautaro Martínez was sent off for conceding the clinching penalty as the defeat left Manchester United in free fall under manager Michael Carrick.",
+    "upside": 3
+  },
+  "/business/2016/nov/30/supermarket-shoppers-christmas-dinner-cost-survey-uk": {
+    "headline": "Christmas dinner can cost just £20 by shopping around, survey finds",
+    "trail": "The survey put the cost of 11 festive ingredients at £19.82 if shoppers compare prices across Aldi, Lidl, Asda, Morrisons and Iceland.",
+    "upside": 2
+  },
+  "/business/2021/oct/08/slam-dunk-belgian-biscuits-big-christmas-foodie-trend-biscoff": {
+    "headline": "Biscoff biscuits poised to become this Christmas’s big foodie trend",
+    "trail": "Biscoff biscuits have soared in popularity during the pandemic, and supermarkets are taking notice.",
+    "upside": 2
+  },
+  "/business/2015/dec/20/festive-shoppers-prove-game-for-a-different-christmas-dinner": {
+    "headline": "Christmas shoppers embrace venison and veal alongside smaller turkeys",
+    "trail": "Sales of duck, guinea fowl, goose and veal are all strong, as shoppers choose smaller turkeys or crowns to serve alongside alternative meats.",
+    "upside": 2
+  },
+  "/lifeandstyle/2017/oct/17/ms-wins-crown-for-best-christmas-turkey-and-fizz-in-blind-tasting": {
+    "headline": "Festive food ratings put M&S on top, with Aldi also impressing",
+    "trail": "Good Housekeeping's blind tasting found M&S's festive range earned the most top ratings, with Aldi also performing well.",
+    "upside": 3
+  },
+  "/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college": {
+    "headline": "Darwin’s ‘tree of life’ sketch blooms into a garden at Cambridge college",
+    "trail": "The paths replicate the lines of the scientist’s drawing, with some ending abruptly to mark the extinction of species.",
+    "upside": 2
+  },
+  "/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl": {
+    "headline": "How 46 deaf experts created 100 new AI-related signs for BSL",
+    "trail": "The team of deaf scientists, educators and linguists shared their process for adding the terms, which included AI slop, chatbot and deepfake.",
+    "upside": 2
+  },
+  "/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation": {
+    "headline": "Kylie Minogue and Jacinda Ardern welcome Sydney as Earthshot prize host",
+    "trail": "Prince William, who has not visited Australia in 13 years, is set to travel for the announcement, which Robert Irwin has also welcomed amid a global push for environmental leadership.",
+    "upside": 3
+  },
+  "/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds": {
+    "headline": "Rescuers mobilise to save seabirds hit by 1953 shipwreck oil spill",
+    "trail": "Recent storms caused the wreck of the SS Jacob Luckenbach to discharge oil, affecting seabirds along the coast from Monterey to Sonoma.",
+    "progress": "A large-scale rescue effort is under way to help the seabirds affected by the spill.",
+    "upside": 2
+  },
+  "/science/2026/dec/21/christmas-eve-supermoon-starwatch": {
+    "headline": "Christmas Eve to bring the year’s closest supermoon",
+    "trail": "The ‘super-supermoon’ will be the closest full moon of the year, and one of the closest of the last 10 years.",
+    "upside": 2
+  },
+  "/environment/2026/dec/21/country-diary-it-is-the-stables-christmas-ride-and-the-horses-can-sense-the-occasion": {
+    "headline": "Horses sense the occasion for the stable’s Christmas ride",
+    "trail": "At Caistor St Edmund in Norfolk, those caring for the horses set aside their anxieties to enjoy a communal Christmas hack.",
+    "upside": 2
+  }
+}
