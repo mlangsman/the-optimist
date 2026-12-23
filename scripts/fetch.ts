@@ -71,9 +71,12 @@ function daysBefore(date: string, days: number): string {
   return d.toISOString().slice(0, 10);
 }
 
+// The Guardian's bot protection now blocks requests whose User-Agent claims
+// to be a browser (Chrome, Firefox, ...) but rejects a plain non-browser
+// UA; a browser-impersonating request 403s even with the matching
+// sec-ch-ua/sec-fetch headers attached, while curl's default UA passes.
 const BROWSER_HEADERS: Record<string, string> = {
-  'User-Agent':
-    'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36',
+  'User-Agent': 'curl/8.5.0',
   Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
   'Accept-Language': 'en-GB,en;q=0.9',
 };
