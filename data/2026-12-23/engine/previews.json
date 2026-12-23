@@ -5,32 +5,33 @@
     "upside": 2
   },
   "/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told": {
-    "headline": "Government presses ahead with tougher rules for water firms",
-    "trail": "The Treasury has told No 10 that liabilities for England and Wales's water sector could add £4bn to the government's balance sheet as ministers press ahead with tougher rules.",
-    "progress": "Ministers are moving ahead with tougher rules for water companies despite the cost warning.",
-    "upside": 1
+    "headline": "New water rules could add £4bn to the government's books, Treasury says",
+    "trail": "The Treasury has told No 10 that liabilities for England and Wales's water sector could add £4bn to the government's balance sheet.",
+    "progress": null,
+    "upside": 0
   },
   "/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases": {
     "headline": "Police renew appeal for information on seventh suspect in Young case",
     "trail": "Rape Crisis England & Wales says its hotlines have been inundated with calls after the Joanne Young case, as detectives press on with their investigation.",
-    "progress": "Police are renewing their appeal for information about a seventh suspect in the investigation.",
+    "progress": "Rape Crisis England & Wales says many more people are reaching out for support after the case.",
     "upside": 1
   },
   "/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church": {
-    "headline": "Reform UK films Christmas advert inside village church",
-    "trail": "Peterborough diocese objected to the filming, saying Reform UK's use of the church risks distracting from its 'Jesus-centred message at Christmas'.",
-    "upside": 1
+    "headline": "Diocese objects as Reform UK films Christmas advert in village church",
+    "trail": "Peterborough diocese warned against the filming beforehand, saying the party's use of the church risks distracting from its 'Jesus-centred message at Christmas', but the advert was filmed regardless.",
+    "upside": 1,
+    "progress": null
   },
   "/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children": {
     "headline": "UN envoy presses Israel to open more Gaza aid crossings",
-    "trail": "A 12-day-old boy has died in Gaza, the UN says, after Israel's new government continued to block aid; ministers have acknowledged the 'human tragedy', and the UN's envoy is now pushing for more crossings to open.",
-    "progress": "The UN's envoy is pressing Israel's government to open more Gaza crossings after acknowledging the 'human tragedy'.",
+    "trail": "The UN's envoy is pressing Israel's government to open more Gaza crossings, after a 12-day-old boy died in Gaza as aid remained blocked; ministers have called the situation a 'human tragedy'.",
+    "progress": null,
     "upside": 1
   },
   "/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear": {
-    "headline": "England and Wales police forces set for major shake-up",
+    "headline": "Burnham expected to soften plan to merge police forces",
     "trail": "A rescue plan that would have slashed 43 police forces in England and Wales to nine is expected to settle for a more moderate 20 or more, though senior chiefs are concerned the PM may soften it further.",
-    "progress": "Burnham is expected to settle on consolidating forces to around 20 or more rather than the original plan for nine.",
+    "progress": null,
     "upside": 2
   },
   "/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago": {
@@ -73,7 +74,7 @@
   "/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron": {
     "headline": "Drone factory plan offers jobs and a defence role in English village",
     "trail": "Supporters of the plan point to new jobs and a duty to help defend the country, while opponents worry about Kremlin retaliation and a blot on the landscape.",
-    "progress": "Supporters highlight the new jobs and defence role the factory would bring to the area.",
+    "progress": null,
     "upside": 1
   },
   "/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026": {
@@ -137,7 +138,7 @@
     "upside": 1
   },
   "/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism": {
-    "headline": "Javier Milei's recession lays bare the failures of free-market fundamentalism",
+    "headline": "Argentina needs a reckoning with free-market fundamentalism, not more of it",
     "trail": "The far-right president promised Argentina would be the freest country in the world. Three years on, its economic fortunes depend on decisions taken in Washington.",
     "upside": 0
   },
@@ -158,7 +159,7 @@
   },
   "/lifeandstyle/2026/dec/22/making-the-whine-flow-at-christmas": {
     "headline": "Keeping the whine flowing nicely this Christmas",
-    "trail": "Brief letters: party games that go wrong, turning over a new leaf, cans of confusion, Chappell Roan, and one long story.",
+    "trail": "Brief letters: party gambits, turning over a new leaf, in the can, Chappell Roan, and one long story.",
     "upside": 2
   },
   "/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties": {
@@ -231,9 +232,10 @@
     "upside": 2
   },
   "/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons": {
-    "headline": "UK living standards stagnated in third quarter, ONS says",
+    "headline": "Burnham presses on with his plan to ease the cost of living",
     "trail": "The figures underline the extent of the challenge facing Andy Burnham in tackling the cost of living crisis.",
-    "upside": 0
+    "upside": 1,
+    "progress": null
   },
   "/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry": {
     "headline": "Afghanistan killings inquiry can press on after soldier's evidence challenge fails",
@@ -242,7 +244,7 @@
     "upside": 2
   },
   "/us-news/2026/dec/22/trump-red-cross-headquarters-sale": {
-    "headline": "Red Cross seeks meeting with White House over HQ sale plan",
+    "headline": "Red Cross seeks meeting over HQ sale agreement",
     "trail": "Trump says a cut-price deal to sell the American Red Cross's headquarters will expand the White House, under an agreement for the government to sell the site to his post-presidential foundation.",
     "upside": 1
   },
@@ -252,19 +254,20 @@
     "upside": 1
   },
   "/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers": {
-    "headline": "Takeovers of UK-listed firms jump 58% as stock market shrinks, analysts say",
-    "trail": "Analysts say Britain could lose a 'meaningful' stock market if the trend of takeovers of London-listed firms worth at least $1bn, which rose 58 per cent this year to 19 deals, continues, Dealogic says.",
-    "upside": 0
+    "headline": "UK risks losing its 'meaningful' stock market, analysts say",
+    "trail": "The number of takeovers worth at least $1bn jumped 58 per cent this year, to 19 deals of London-listed firms, Dealogic says.",
+    "upside": 0,
+    "progress": null
   },
   "/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise": {
-    "headline": "Grid operator Neso may need more cash as costs rise",
+    "headline": "Grid operator Neso may need more cash as balancing costs rise",
     "trail": "Neso is facing price spikes from green-power bottlenecks, amid claims of cover-ups and poor governance.",
     "upside": 0
   },
   "/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk": {
     "headline": "Council seizes 1.3m squishy toys found to contain cancer-causing chemicals",
-    "trail": "Shoppers are urged to buy from high street retailers after the council found the toys contained cancer-causing chemicals and barred them in the UK.",
-    "progress": "The council has seized the toys and is urging shoppers to buy from high street retailers instead.",
+    "trail": "The council has barred the toys after finding they contain cancer-causing chemicals, and urges shoppers to buy from high street retailers instead.",
+    "progress": null,
     "upside": 2
   },
   "/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office": {
@@ -348,7 +351,7 @@
     "upside": 2
   },
   "/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development": {
-    "headline": "'We found an amazing Bond': sequel to hit game 007 First Light confirmed",
+    "headline": "'We found an amazing Bond': 007 First Light sequel takes shape",
     "trail": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a sequel.",
     "upside": 3
   },
@@ -389,7 +392,7 @@
   },
   "/welsh-winter-by-rail/2026/nov/02/best-festive-markets-in-wales-to-visit-by-train": {
     "headline": "A foodie's guide to festive markets in Wales and beyond, all reachable by train",
-    "trail": "Christmas market season is here, with mulled wine, speciality cheeses and Welsh cakes eaten warm from the griddle.",
+    "trail": "Christmas market season is on the horizon, with mulled wine, speciality cheeses and Welsh cakes eaten warm from the griddle.",
     "upside": 2
   },
   "/welsh-winter-by-rail/2026/nov/02/family-christmas-train-trips-in-wales": {
@@ -468,7 +471,7 @@
     "upside": 2
   },
   "/money/2026/dec/22/energy-firms-british-gas-eon": {
-    "headline": "Guardian Money names British Gas and E.ON's festive missteps",
+    "headline": "Guardian Money names British Gas and E.ON's festive failings",
     "trail": "Our consumer desk rounds up the companies' failings this winter, from disconnecting a vulnerable customer to pursuing a firm over a fraudster's debts.",
     "upside": 0
   },
@@ -546,9 +549,9 @@
     "upside": 2
   },
   "/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment": {
-    "headline": "How football clubs like Everton are tackling youth unemployment",
+    "headline": "How football clubs like Everton are tackling the Neets challenge",
     "trail": "Club charities offer targeted support for 16- to 24-year-olds, and are keen to do more if they receive funding.",
-    "progress": "Club charities offer targeted support to help 16- to 24-year-olds, and want to do more with extra funding.",
+    "progress": "Clubs like Everton already run targeted programmes for 16- to 24-year-olds not in education, employment or training.",
     "upside": 2
   },
   "/lifeandstyle/2026/dec/22/houseplant-hacks-does-the-viral-pothos-ring-actually-work": {
@@ -598,7 +601,7 @@
     "upside": 2
   },
   "/film/2025/sep/16/robert-redford-oscar-winning-actor-and-director-dies": {
-    "headline": "Hollywood remembers Robert Redford, giant of American cinema, dead at 89",
+    "headline": "Robert Redford, Oscar-winning giant of American cinema, dies at 89",
     "trail": "Redford achieved huge critical and commercial success in the 60s and 70s with a string of hits including Butch Cassidy and the Sundance Kid, The Way We Were and The Sting, before becoming an Oscar-winning director.",
     "upside": 2
   },
@@ -629,11 +632,11 @@
   },
   "/business/2024/sep/29/labour-water-industry-analysis-argue-against-nationalisation": {
     "headline": "Labour cites water industry report in letter against nationalisation",
-    "trail": "A Defra letter sent to anti-sewage groups, which critics call 'economically illiterate', cites a 2018 report commissioned by water companies.",
+    "trail": "A Defra letter sent to anti-sewage groups, dubbed 'economically illiterate', cites a 2018 report commissioned by water companies.",
     "upside": 0
   },
   "/business/2026/jun/16/thames-water-nationalisation-rescue-deal-ofwat": {
-    "headline": "Ministers weigh nationalising Thames Water over customer cost concerns",
+    "headline": "Thames Water nationalisation moves closer as ministers raise cost concerns",
     "trail": "The environment secretary has raised concerns that customers would face an 'undue burden' from the £10bn rescue plan.",
     "upside": 1
   },
@@ -670,26 +673,26 @@
     "upside": 2
   },
   "/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed": {
-    "headline": "Former Sheffield cult leader jailed 16 years for rape and sexual abuse",
+    "headline": "Former priest of Sheffield cult-like movement jailed 16 years for rape and abuse",
     "trail": "Chris Brain was sentenced to 16 years after using his position at the Nine O'Clock Service in the 1980s and 1990s to attack women.",
     "upside": 2
   },
   "/society/2026/nov/20/joanne-young-drugged-raped-by-husband-praised-bravery-anonymity": {
-    "headline": "Joanne Young's courage in waiving anonymity hailed as a boost for other survivors",
+    "headline": "Joanne Young hopes her courage will help other survivors come forward",
     "trail": "She says she hopes her decision to speak out about being raped by her husband and strangers will encourage more victims of abuse to come forward.",
-    "progress": "Her decision to speak out has been praised as a step that could help others come forward.",
+    "progress": null,
     "upside": 2
   },
   "/society/2026/nov/21/campaigners-back-call-for-scrutiny-of-consent-laws-by-joanne-young": {
     "headline": "Joanne Young's call to examine consent laws wins backing from campaigners",
-    "trail": "Legal experts say no law states third-party consent is a valid defence, and are calling for public debate and further education.",
+    "trail": "Experts say no law states third-party consent is a valid defence, and are calling for public debate and further education.",
     "progress": "Campaigners and experts are calling for public debate and further education on consent laws.",
     "upside": 1
   },
   "/uk-news/2024/mar/03/mother-of-emma-caldwell-calls-for-criminal-investigation-into-mishandling-of-case": {
-    "headline": "Emma Caldwell's mother calls for criminal probe into case mishandling",
-    "trail": "Margaret Caldwell and her family also want a public inquiry into failures by authorities, after a man was finally jailed for the 2005 killing.",
-    "upside": 1
+    "headline": "Man finally jailed for 2005 killing of Emma Caldwell",
+    "trail": "Margaret Caldwell and her family are also calling for a criminal investigation into how the case was mishandled, and a public inquiry into failures by the authorities.",
+    "upside": 2
   },
   "/world/2018/jan/18/englands-cathedrals-financial-crisis-running-costs-soar": {
     "headline": "Inquiry urges Church of England to seek state funds for its cathedrals",
@@ -720,7 +723,7 @@
   "/commentisfree/2025/sep/23/far-right-christian-nationalism-racism-church-uk": {
     "headline": "True Christians must reclaim the cross from the hard right, says Polly Toynbee",
     "trail": "Church leaders have finally spoken out against the rise of Christian nationalism, but the Guardian columnist says their response has been far too timid.",
-    "progress": "Toynbee argues true Christians need to respond more forcefully to reclaim the cross from the hard right.",
+    "progress": "Church leaders have finally spoken out against the rise of Christian nationalism, Toynbee notes.",
     "upside": 1
   },
   "/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears": {
@@ -740,7 +743,7 @@
     "upside": 0
   },
   "/world/2025/nov/25/rebuilding-human-made-abyss-gaza-un": {
-    "headline": "UN puts price tag on rebuilding Gaza's 'human-made abyss'",
+    "headline": "UN estimates $70bn needed to rebuild Gaza's 'human-made abyss'",
     "trail": "The report finds Israel's operations significantly undermined every pillar of survival and shrank the economy by 87 per cent, putting the cost of rebuilding at least $70bn.",
     "upside": 0
   },
@@ -755,29 +758,29 @@
     "upside": 0
   },
   "/uk-news/2024/nov/18/police-chief-calls-for-biggest-shake-up-of-england-and-wales-policing-since-1960s": {
-    "headline": "National Police Chiefs' Council urges once-in-a-generation overhaul of policing",
+    "headline": "National Police Chiefs' Council pushes for biggest overhaul since the 1960s",
     "trail": "The chair of the National Police Chiefs' Council says major changes are needed urgently to make the service fit for the modern age.",
     "upside": 1
   },
   "/uk-news/2026/jul/06/nepotism-bias-england-wales-police-leadership-report": {
-    "headline": "Inquiry co-chaired by David Blunkett sets out path to reform police leadership",
+    "headline": "Inquiry co-chaired by David Blunkett finds need for police leadership reform",
     "trail": "The inquiry found 'nepotism and bias' rife in England and Wales police leadership, with a loss of focus on fighting crime and low standards.",
     "upside": 1
   },
   "/uk-news/2026/nov/18/shabana-mahmood-fast-track-training-police-leadership": {
-    "headline": "Mahmood launches fast-track scheme to fix 'frankly inadequate' police leadership",
-    "trail": "After a damning report into standards at the top of forces in England and Wales, 200 people a year with superintendent potential are to be recruited.",
+    "headline": "Mahmood launches fast-track scheme to strengthen police leadership",
+    "trail": "After a damning report found leadership standards 'frankly inadequate', 200 people a year with superintendent potential are to be recruited.",
     "upside": 2
   },
   "/uk-news/2021/jan/11/police-in-england-and-wales-face-targets-in-return-for-20000-new-officers": {
     "headline": "Home Office seeks to tie 20,000 new police officers to crime-reduction targets",
-    "trail": "The Home Office is seeking cuts of up to 20 per cent to a range of crimes in return for the new officers, though police are wary of a return to a target-driven approach.",
+    "trail": "The Home Office is seeking cuts of up to 20 per cent to a range of crimes in return for the new officers, though police fear a return to a target-driven approach.",
     "upside": 2
   },
   "/uk-news/2026/may/19/police-extra-funds-hunt-grooming-gangs-england-wales-fall-short": {
     "headline": "Government increases grooming gangs funding nearly tenfold for police",
-    "trail": "Forces in England and Wales say the near-tenfold increase will still not cover the anticipated cost of dedicated teams investigating grooming gangs.",
-    "progress": "Ministers have raised funding for forces investigating grooming gangs by nearly tenfold.",
+    "trail": "Forces in England and Wales fear the near-tenfold increase will still fall short of the anticipated cost of dedicated teams investigating grooming gangs.",
+    "progress": null,
     "upside": 2
   },
   "/uk-news/2025/jul/06/police-chiefs-call-for-cuts-to-number-of-forces-in-england-and-wales": {
@@ -791,9 +794,9 @@
     "upside": 2
   },
   "/us-news/2026/oct/31/as-trump-fans-the-flames-of-a-world-on-fire-can-diplomacy-take-back-control": {
-    "headline": "Diplomacy gets a chance to take back control as countries reassess ties with Trump's America",
-    "trail": "Amid the upheaval, havoc and war caused by a capricious and amoral US president, countries are waking up to the dangers of being excluded and abused by America, and turning to diplomacy instead.",
-    "progress": "More countries are turning to diplomatic coordination to manage the unpredictability.",
+    "headline": "Diplomacy may get a chance as countries reassess ties with Trump's America",
+    "trail": "Amid the upheaval, havoc and war caused by a capricious and amoral US president, countries are waking up to the dangers of being excluded and abused by America.",
+    "progress": null,
     "upside": 1
   },
   "/world/2026/feb/10/iran-tells-us-not-to-let-netanyahu-thwart-nuclear-talks-before-trump-meeting": {
@@ -808,8 +811,8 @@
   },
   "/world/2026/may/25/iran-bomb-trump-deal-sparks-alarm-israel-netanyahu": {
     "headline": "Trump sets out his outline for a new Iran nuclear deal",
-    "trail": "If Iran gets a bomb it will be seen as 'Bibi's'; Netanyahu's joint war with the US began with talk of regime change in Tehran, but may leave him with few strategic gains.",
-    "progress": "Washington has put forward a deal outline aimed at resolving the standoff with Iran.",
+    "trail": "'If Iran gets a bomb it will be Bibi's'; Netanyahu's joint war with the US began with talk of regime change in Tehran, but may leave him with few strategic gains.",
+    "progress": null,
     "upside": 1
   },
   "/world/2026/sep/25/trump-tough-choices-iran-accelerated-deal-reopen-hormuz-midterm-elections": {
@@ -851,8 +854,8 @@
     "upside": 3
   },
   "/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis": {
-    "headline": "How a common mineral could help save Europe's ski resorts from climate crisis",
-    "trail": "Scientists are running a field trial in the Pyrenees to test whether feldspar can boost snow cannon output, aiming to delay the decline of winter tourism.",
+    "headline": "Scientists test common mineral's power to protect Europe's ski resorts",
+    "trail": "Scientists are running a field trial in the Pyrenees to test whether feldspar can boost snow cannon output, aiming to delay the collapse of winter tourism.",
     "upside": 2
   },
   "/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college": {

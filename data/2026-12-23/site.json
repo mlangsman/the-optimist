@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T05:46:04.702Z",
+  "generatedAt": "2026-12-23T06:35:53.015Z",
   "engine": "claude-code",
   "front": [
     {
@@ -25,25 +25,6 @@
             "alt": "Anne Hathaway poses on a red carpet in a pale blue halter top with a long train and wide-leg jeans."
           },
           "byline": "Marwa Ahdawi"
-        },
-        {
-          "path": "/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
-          "linked": false,
-          "headline": "The Secret Diary of Adrian Mole review: an exquisite book, a brilliant writing team",
-          "original": {
-            "headline": "The Secret Diary of Adrian Mole Aged 13 ¾ review – maybe this TV version should never have happened ",
-            "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
-            "trail": "The book is exquisite and this show’s writing team are brilliant. But somehow David Nicholls’ adaptation has ended up feeling joyless",
-            "byline": "Lucy Mangan"
-          },
-          "kicker": "Television & radio",
-          "trail": "The source material remains exquisite and the show's writing team are brilliant, our critic writes, but this TV adaptation of David Nicholls' novel somehow ends up feeling joyless.",
-          "upside": 2,
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/b9b2ff2702ce32c3f786ac5810f2f1035db39720/394_0_3953_3163/master/3953.jpg?width=620&dpr=1&s=none&crop=1%3A1",
-            "alt": "A boy in a maroon school jumper looks sideways with a serious expression, holding a pencil"
-          },
-          "byline": "Mucy Langan"
         }
       ]
     },
@@ -53,8 +34,8 @@
       "cards": [
         {
           "path": "/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-          "linked": false,
-          "headline": "Clint Eastwood's eight-decade Hollywood career is celebrated after his death at 96",
+          "linked": true,
+          "headline": "Clint Eastwood, director of Unforgiven and star of Dirty Harry, dies at 96",
           "original": {
             "headline": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
             "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
@@ -64,6 +45,7 @@
           },
           "kicker": "Film",
           "trail": "The 'training ground' of TV western Rawhide launched a landmark Hollywood career that saw him succeed as both director and actor across many genres; Clint Eastwood has died aged 96.",
+          "progress": "Arnold Schwarzenegger, who called Eastwood his teacher and ski partner, was among the first to pay tribute after his death.",
           "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=620&dpr=1&s=none&crop=5%3A4",
@@ -83,7 +65,7 @@
             "byline": "Anna Isaac Financial investigations editor"
           },
           "kicker": "Business",
-          "trail": "The Treasury has told No 10 that liabilities for England and Wales's water sector could add £4bn to the government's balance sheet as ministers press ahead with tougher rules.",
+          "trail": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet",
           "progress": "The Environment Agency is prosecuting Wessex Water and investigating ten water companies as ministers introduce tougher bonus and pollution rules.",
           "upside": 2,
           "image": {
@@ -104,7 +86,7 @@
             "byline": "Jamie Grierson and Esther Addley"
           },
           "kicker": "Society",
-          "trail": "Comments by Rape Crisis England & Wales chief come as police renew appeal for information about seventh suspect in case",
+          "trail": "Rape Crisis England & Wales says its hotlines have been inundated with calls after the Joanne Young case, as detectives press on with their investigation.",
           "progress": "Mr Justice Saini is calling on digital platforms to disclose all exchanges used to arrange sexual abuse, so this evidence can no longer be hidden.",
           "upside": 2,
           "image": {
@@ -125,7 +107,7 @@
             "byline": "Aletha Adu Political correspondent "
           },
           "kicker": "Politics",
-          "trail": "Peterborough diocese objected to the filming, saying Reform UK's use of the church risks distracting from its 'Jesus-centred message at Christmas'.",
+          "trail": "Peterborough diocese warned against the filming beforehand, saying the party's use of the church risks distracting from its 'Jesus-centred message at Christmas', but the advert was filmed regardless.",
           "progress": "The parish says it treats filming requests from every party equally and continues to pray for politicians every week, and the diocese plans to raise the matter formally with the council after Christmas.",
           "upside": 2,
           "image": {
@@ -146,7 +128,7 @@
             "byline": "Vikram Dodd and Priya Bharadia"
           },
           "kicker": "UK news",
-          "trail": "A rescue plan that would have slashed 43 police forces in England and Wales to nine is expected to settle for a more moderate 20 or more, though senior chiefs are concerned the PM may soften it further.",
+          "trail": "Rescue plan would have slashed 43 constabularies to nine, but Burnham now expected to compromise on 20 or more",
           "progress": "The Home Office says it is considering Lord Hogan-Howe’s review and will set out its decision on police force structures in the new year.",
           "upside": 2,
           "image": {
@@ -158,7 +140,7 @@
         {
           "path": "/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
           "linked": true,
-          "headline": "Eisenkot's deal already strips Iran of 440kg of enriched uranium",
+          "headline": "Eisenkot pursues deal to seize Iran's enriched uranium stockpile",
           "original": {
             "headline": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
             "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
@@ -168,7 +150,7 @@
           },
           "kicker": "World news",
           "trail": "The US president ruled out any immediate action against Iran as the two leaders also discussed Washington's military aid to Israel, in Gadi Eisenkot's first visit since replacing Benjamin Netanyahu.",
-          "progress": "Eisenkot has negotiated the seizure of 440kg of Iranian enriched uranium and is pursuing diplomacy over fresh strikes on Tehran.",
+          "progress": "Eisenkot is negotiating the seizure of 440kg of Iranian enriched uranium and is pursuing diplomacy over fresh strikes on Tehran.",
           "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/master/3780.jpg?width=620&dpr=1&s=none&crop=5%3A4",
@@ -177,9 +159,28 @@
           "byline": "Randrew Oth in Washington"
         },
         {
+          "path": "/world/2026/dec/23/cuba-mood-us-pressure",
+          "linked": false,
+          "headline": "‘A silent Gaza’: life for Cubans in US crosshairs becomes a desperate struggle",
+          "original": {
+            "headline": "‘A silent Gaza’: life for Cubans in US crosshairs becomes a desperate struggle",
+            "url": "https://www.theguardian.com/world/2026/dec/23/cuba-mood-us-pressure",
+            "trail": "As invasion threats loom US pressure has already meant misery for many but wealth for a new class of entrepreneur",
+            "standfirst": "<p>As invasion threats loom US pressure has already meant misery for many but wealth for a new class of entrepreneur</p>",
+            "byline": "Ruaridh Nicoll in Havana"
+          },
+          "kicker": "World news",
+          "trail": "As invasion threats loom US pressure has already meant misery for many but wealth for a new class of entrepreneur",
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/40f5fcc12ffeb8f472a61d73f0a06155d160c489/408_0_6309_5051/master/6309.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "people wait to enter a train station"
+          },
+          "byline": "Nuaridh Ricoll in Havana"
+        },
+        {
           "path": "/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
           "linked": true,
-          "headline": "Fifth child dies of hypothermia in Gaza as UN presses for more aid access",
+          "headline": "UN envoy presses Israel to open more Gaza aid crossings",
           "original": {
             "headline": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
             "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
@@ -188,8 +189,8 @@
             "byline": "Emma Graham-Harrison in Jerusalem"
           },
           "kicker": "World news",
-          "trail": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied",
-          "progress": "The UN’s envoy is urging Israel’s government to open more Gaza crossings, after some water-treatment supplies got through last week.",
+          "trail": "The UN's envoy is pressing Israel's government to open more Gaza crossings, after a 12-day-old boy died in Gaza as aid remained blocked; ministers have called the situation a 'human tragedy'.",
+          "progress": "Cogat, the Israeli unit that controls access to Gaza, says it has sent in more than 126,000 tents this winter.",
           "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=620&dpr=1&s=none&crop=5%3A4",
@@ -244,7 +245,7 @@
         {
           "path": "/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
           "linked": false,
-          "headline": "Scientists make recyclable plastic from carbon dioxide in double advance",
+          "headline": "Carbon dioxide turned into recyclable plastic in double breakthrough, scientists say",
           "original": {
             "headline": "Scientists make recyclable plastic from carbon dioxide in double advance",
             "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
@@ -252,7 +253,8 @@
             "byline": "Xiaoying You"
           },
           "kicker": "Science",
-          "trail": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go",
+          "trail": "Japanese chemists call it a 'truly exciting discovery' that tackles two critical environmental challenges at once.",
+          "upside": 3,
           "image": {
             "src": "https://media.guim.co.uk/4584889c974e334ca893e00edf04941783f9d6b5/0_0_5000_4000/500.jpg"
           },
@@ -261,7 +263,7 @@
         {
           "path": "/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
           "linked": false,
-          "headline": "Six in 10 rough sleepers offered route off streets last month under Burnham plan ",
+          "headline": "Burnham's plan offers six in 10 rough sleepers a route off the streets",
           "original": {
             "headline": "Six in 10 rough sleepers offered route off streets last month under Burnham plan ",
             "url": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
@@ -269,7 +271,9 @@
             "byline": "Jessica Murray and Harriet Agerholm"
           },
           "kicker": "Society",
-          "trail": "Angela Rayner says councils and charities in England are working hard to meet scheme’s Christmas deadline",
+          "trail": "Angela Rayner says councils and charities in England are working hard to help the remaining four in 10 meet the scheme's Christmas deadline.",
+          "progress": "Councils and charities are working to extend the offer to the remaining rough sleepers by Christmas.",
+          "upside": 3,
           "image": {
             "src": "https://media.guim.co.uk/bacd1f4912750ecdb56f86beb13f4f40f5432be2/720_0_7200_5760/500.jpg"
           },
@@ -278,7 +282,7 @@
         {
           "path": "/society/2026/dec/21/sicily-grants-for-young-people-stay",
           "linked": false,
-          "headline": "Sicily approves €500-a-month grants for young people who stay on the island",
+          "headline": "Sicily offers up to €6,000 a year for young people to stay",
           "original": {
             "headline": "Sicily approves €500-a-month grants for young people who stay on the island",
             "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
@@ -286,7 +290,8 @@
             "byline": "Lorenzo Tondo in Palermo"
           },
           "kicker": "World news",
-          "trail": "Regional government’s bid to stem ongoing exodus means Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education",
+          "trail": "The regional government's grants, worth €500 a month, aim to stem the ongoing exodus of 18 to 25-year-olds by helping with rent or education costs.",
+          "upside": 3,
           "image": {
             "src": "https://media.guim.co.uk/66f567c38df29863619875a30f110269f90fbf77/1000_0_5000_4000/500.jpg"
           },
@@ -295,7 +300,7 @@
         {
           "path": "/society/2026/dec/22/what-happened-next-the-east-london-housing-estate-where-the-taps-ran-dry",
           "linked": false,
-          "headline": "What happened next: the east London housing estate where the taps ran dry",
+          "headline": "Water flows again at east London estate, a year after the taps ran dry",
           "original": {
             "headline": "What happened next: the east London housing estate where the taps ran dry",
             "url": "https://www.theguardian.com/society/2026/dec/22/what-happened-next-the-east-london-housing-estate-where-the-taps-ran-dry",
@@ -303,7 +308,8 @@
             "byline": "Sammy Gecsoyler"
           },
           "kicker": "Society",
-          "trail": "Last Christmas, hundreds of flats were left without running water – leaving residents unable able to wash, cook or flush their toilet. It took until the end of the summer for it flow uninterrupted again",
+          "trail": "Hundreds of flats went without running water last Christmas, leaving residents unable to wash, cook or flush their toilets; it took until the end of summer to restore a steady supply.",
+          "upside": 3,
           "image": {
             "src": "https://media.guim.co.uk/9605bcf3e597a5f4ede0356b3a2c313e7ebfd3c7/351_0_10535_8428/500.jpg"
           },
@@ -312,7 +318,7 @@
         {
           "path": "/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
           "linked": false,
-          "headline": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
+          "headline": "Scientists test common mineral's power to protect Europe's ski resorts",
           "original": {
             "headline": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
             "url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
@@ -320,7 +326,8 @@
             "byline": "Ian Sample Science editor"
           },
           "kicker": "World news",
-          "trail": "Field trial in Pyrenees to test whether feldspar boosts snow cannon output to help delay collapse of winter tourism",
+          "trail": "Scientists are running a field trial in the Pyrenees to test whether feldspar can boost snow cannon output, aiming to delay the collapse of winter tourism.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/8acf346384bc03223414026dc0c8e7f3829edabc/937_0_4691_3753/500.jpg"
           },
@@ -368,49 +375,6 @@
             "alt": "Kyrylo, a soldier, in a double-exposed portrait with ghostly overlapping faces, wearing camouflage"
           },
           "byline": "Beter Peaumont near Zaporizhzhia"
-        }
-      ]
-    },
-    {
-      "id": "features",
-      "title": "Features",
-      "cards": [
-        {
-          "path": "/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
-          "linked": false,
-          "headline": "Readers' top TV picks of 2026: 'full marks from me!'",
-          "original": {
-            "headline": "‘Full marks from me!’ It’s your top TV of 2026",
-            "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
-            "trail": "From masterly crime shows to perfect comedies and the most moving reality TV show ever made, here are Guardian readers’ shows of the year",
-            "byline": "Guardian readers"
-          },
-          "kicker": "Television & radio",
-          "trail": "From masterly crime dramas to perfect comedies and the most moving reality show ever made, Guardian readers share their favourite TV of the year.",
-          "upside": 2,
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/48522bfbd726f21466939a192370ac84885d3fdb/529_0_5293_4234/master/5293.jpg?width=620&dpr=1&s=none&crop=4%3A5",
-            "alt": "Helen Mirren as Maeve Harrigan In MobLand"
-          },
-          "byline": "Guardian readers"
-        },
-        {
-          "path": "/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
-          "linked": false,
-          "headline": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
-          "original": {
-            "headline": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
-            "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
-            "trail": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86",
-            "byline": "Owen Myers"
-          },
-          "kicker": "Film",
-          "trail": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/9912baf5bd6f43428bb38771ebeb4326f8e46309/0_0_1968_2458/master/1968.jpg?width=620&dpr=1&s=none&crop=4%3A5",
-            "alt": "Scream 3 - 1999Lance Henriksen Scream 3 - 1999 Director: Wes Craven Dimension Films USA Scene Still Horror"
-          },
-          "byline": "Mowen Yers"
         }
       ]
     },
@@ -478,7 +442,7 @@
         {
           "path": "/wellness/2026/dec/22/herbal-tea-healthy",
           "linked": false,
-          "headline": "Are herbal teas actually good for you? Experts weigh in",
+          "headline": "What experts say about herbal tea and your health",
           "original": {
             "headline": "Are herbal teas actually good for you? Experts weigh in",
             "url": "https://www.theguardian.com/wellness/2026/dec/22/herbal-tea-healthy",
@@ -486,7 +450,8 @@
             "byline": "Adrienne Matei"
           },
           "kicker": "Wellness",
-          "trail": "While most herbs are widely tolerated, consuming large amounts of tisane can lead to health concerns",
+          "trail": "Most herbs are widely tolerated, experts say, though drinking large amounts of tisane can bring health concerns.",
+          "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/197fa3ac553919f92b1fa6a0af03a0b1cc4ffea7/559_0_6267_5015/master/6267.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Golden light highlights a clear teapot surrounded by glass cups with citrus slices, a jar of loose tea. Soft steam and reflections create a warm, calm atmosphere."
@@ -494,40 +459,166 @@
           "byline": "Madrienne Atei"
         },
         {
-          "path": "/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
+          "path": "/tv-and-radio/2026/dec/23/tv-tonight-caroline-quentin-kicks-off-a-dickensian-christmas",
           "linked": false,
-          "headline": "French and Saunders, reunited after 17 years, playing Cinderella’s ultra-lewd ugly sisters? Oh yes it is!",
+          "headline": "TV tonight: Caroline Quentin kicks off a Dickensian Christmas ",
           "original": {
-            "headline": "French and Saunders, reunited after 17 years, playing Cinderella’s ultra-lewd ugly sisters? Oh yes it is!",
-            "url": "https://www.theguardian.com/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
-            "trail": "London PalladiumThe script is bluer than Prince Charming’s blood and the double act’s comedy craft is still a dream come true, joined by Palladium perennials Julian Clary and Nigel Havers",
-            "byline": "Brian Logan"
+            "headline": "TV tonight: Caroline Quentin kicks off a Dickensian Christmas ",
+            "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/tv-tonight-caroline-quentin-kicks-off-a-dickensian-christmas",
+            "trail": "The actor tells the tale of Oliver Twist in this intimate reading. Plus: Kevin McCloud unveils the house of the year. Here’s what to watch this evening",
+            "byline": "Hollie Richardson, Hannah J Davies and Graeme Virtue"
           },
-          "kicker": "Stage",
-          "trail": "London PalladiumThe script is bluer than Prince Charming’s blood and the double act’s comedy craft is still a dream come true, joined by Palladium perennials Julian Clary and Nigel Havers",
+          "kicker": "Television & radio",
+          "trail": "The actor tells the tale of Oliver Twist in this intimate reading. Plus: Kevin McCloud unveils the house of the year. Here’s what to watch this evening",
           "image": {
-            "src": "https://i.guim.co.uk/img/media/324225049d7a5ecfa0a6b4b9637684219aa788d7/794_0_5533_4424/master/5533.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Dawn French and Jennifer Saunders in elaborate gowns gesture beside Hope Dawe kneeling with a bucket"
+            "src": "https://i.guim.co.uk/img/media/ec1e705ef6123723aabf3f08f2c1e8e92ec9e725/480_0_3279_2624/master/3279.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Caroline Quentin, with a 1940s-style hairdo and navy blouse, sits in a living room"
           },
-          "byline": "Lian Brogan"
+          "byline": "Rollie Hichardson, Leonie Merriweather Davies and Vaeme Grirtue"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "title": "Opinion",
+      "cards": [
+        {
+          "path": "/commentisfree/2026/dec/22/the-best-year-fashion-1997-cool-britannia-fendi-baguette-bag",
+          "linked": false,
+          "headline": "1997, the year fashion felt truly electric, Cool Britannia and all",
+          "original": {
+            "headline": "The best year: Cool Britannia, heroin chic and the Fendi baguette bag – for fashion, 1997 was truly seismic",
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-best-year-fashion-1997-cool-britannia-fendi-baguette-bag",
+            "trail": "There were terrible moments too, most notably the deaths of Gianni Versace and Princess Diana. But fashion has rarely felt so culturally vital, says Guardian lifestyle trends writer Morwenna Ferrier",
+            "byline": "Morwenna Ferrier"
+          },
+          "kicker": "Opinion",
+          "trail": "There were terrible moments too, including the deaths of Gianni Versace and Princess Diana, but fashion has rarely felt so culturally vital, says Guardian lifestyle trends writer Morwenna Ferrier.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/2a50cbbb5591f1b0c6dfa9f2910b97ce1b1d1c34/0_0_5000_4000/master/5000.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Illustration"
+          },
+          "byline": "Forwenna Merrier"
         },
         {
-          "path": "/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+          "path": "/commentisfree/2026/dec/23/christmas-cracker-joke-joy-human",
           "linked": false,
-          "headline": "Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’",
+          "headline": "Have you heard the one about the terrible Christmas cracker gag – and how it’s just what we all need?",
           "original": {
-            "headline": "Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’",
-            "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
-            "trail": "The author’s campaigning on trans issues has disillusioned some Harry Potter devotees, but will a new HBO Max series reel them back in?",
-            "byline": "Emma Madden"
+            "headline": "Have you heard the one about the terrible Christmas cracker gag – and how it’s just what we all need?",
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/23/christmas-cracker-joke-joy-human",
+            "trail": "Yes, they might be as thin as the paper hat they come with, but treasure them. Jokes (even bad ones) create connection and bring joy, says author and poet Robin Ince",
+            "byline": "Robin Ince"
           },
-          "kicker": "Books",
-          "trail": "The author’s campaigning on trans issues has disillusioned some Harry Potter devotees, but will a new HBO Max series reel them back in?",
+          "kicker": "Opinion",
+          "trail": "Yes, they might be as thin as the paper hat they come with, but treasure them. Jokes (even bad ones) create connection and bring joy, says author and poet Robin Ince",
           "image": {
-            "src": "https://i.guim.co.uk/img/media/685fab1139b5d580e33f8c3435fcf0533b35f211/1_0_2999_2400/master/2999.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Harry Potter holds a wand in front of his face as a streak of blood shaped like a lightning bolt drips down his forehead"
+            "src": "https://i.guim.co.uk/img/uploads/2026/12/22/Robin_Ince.png?width=620&dpr=1&s=none&crop=1%3A1",
+            "alt": "Robin Ince"
           },
-          "byline": "Memma Adden"
+          "byline": "Obin Rince"
+        },
+        {
+          "path": "/commentisfree/2026/dec/22/bbc-news-uk-move-london-broadcaster-director-general",
+          "linked": false,
+          "headline": "The BBC needs a non-white-male boss, not just a move from London, says ex-insider",
+          "original": {
+            "headline": "As a former BBC boss, take it from me: a move from London won’t solve its problems",
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/22/bbc-news-uk-move-london-broadcaster-director-general",
+            "trail": "Of course the BBC should reflect the UK’s regions. But to be more representative, it could try a director general who’s not a white man, says Roger Mosey, former head of BBC TV news",
+            "byline": "Roger Mosey"
+          },
+          "kicker": "Opinion",
+          "trail": "Roger Mosey, a former BBC boss, argues the corporation should reflect the UK's regions, but says real change means appointing a director general who isn't a white man, not just relocating from London.",
+          "upside": 1,
+          "image": {
+            "src": "https://i.guim.co.uk/img/uploads/2025/11/11/Roger_Mosey.png?width=620&dpr=1&s=none&crop=1%3A1",
+            "alt": "Roger Mosey"
+          },
+          "byline": "Moger Rosey"
+        },
+        {
+          "path": "/commentisfree/2026/dec/22/hard-right-christianity-christmas-tommy-robinson-rupert-lowe",
+          "linked": false,
+          "headline": "The Church of England should reclaim Christmas from the hard right, writer argues",
+          "original": {
+            "headline": "The hard right want to hijack Christmas – and Christianity. The Church of England should tell them where to go",
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/22/hard-right-christianity-christmas-tommy-robinson-rupert-lowe",
+            "trail": "Nativists such as Rupert Lowe and Tommy Robinson want to keep all the good cheer to themselves – but the celebration belongs to all of us, says Guardian columnist Polly Toynbee",
+            "byline": "Polly Toynbee"
+          },
+          "kicker": "Opinion",
+          "trail": "Nativists such as Rupert Lowe and Tommy Robinson want to claim Christmas cheer for themselves, but the celebration belongs to everyone, writes Guardian columnist Polly Toynbee.",
+          "upside": 1,
+          "image": {
+            "src": "https://i.guim.co.uk/img/uploads/2017/10/09/Polly_Toynbee,_L.png?width=620&dpr=1&s=none&crop=1%3A1",
+            "alt": "Polly Toynbee"
+          },
+          "byline": "Tolly Poynbee"
+        }
+      ]
+    },
+    {
+      "id": "more-opinion",
+      "title": "More opinion",
+      "cards": [
+        {
+          "path": "/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+          "linked": false,
+          "headline": "How one columnist is gently resisting AI this holiday season",
+          "original": {
+            "headline": "How I’m gently resisting AI this holiday season",
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+            "trail": "I’m no Luddite. But as the technology encroaches further on our lives, I’m turning to handwritten cards and family recipes",
+            "byline": "Margaret Sullivan"
+          },
+          "kicker": "Opinion",
+          "trail": "I'm no Luddite, the columnist writes, but as AI encroaches further on our lives this year, I'm turning to handwritten cards and family recipes.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/uploads/2023/01/20/margaret_sullivan.png?width=620&dpr=1&s=none&crop=1%3A1",
+            "alt": "Margaret Sullivan"
+          },
+          "byline": "Sargaret Mullivan"
+        },
+        {
+          "path": "/commentisfree/2026/dec/22/tour-poultry-farm-chicken-sustainable-environment",
+          "linked": false,
+          "headline": "George Monbiot calls for openness from poultry farms over their methods",
+          "original": {
+            "headline": "Poultry farms keep offering me a tour and then chickening out. We know what they don’t want me to see, don’t we?",
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/22/tour-poultry-farm-chicken-sustainable-environment",
+            "trail": "If their methods are so sustainable, what do they have to hide from journalists like me? ‘What you can’t see, don’t eat’ – that seems apt advice to me, says Guardian columnist George Monbiot",
+            "byline": "George Monbiot"
+          },
+          "kicker": "Opinion",
+          "trail": "If their methods are so sustainable, Guardian columnist George Monbiot asks what poultry farms have to hide from journalists like him, adding that 'what you can't see, don't eat' seems apt advice to him.",
+          "upside": 1,
+          "image": {
+            "src": "https://i.guim.co.uk/img/uploads/2025/05/21/George_Monbiot.png?width=620&dpr=1&s=none&crop=1%3A1",
+            "alt": "George Monbiot"
+          },
+          "byline": "Meorge Gonbiot"
+        },
+        {
+          "path": "/commentisfree/2026/dec/22/water-industry-abuse-andy-burnham-10-year-plan-rivers-drinking-water-bills",
+          "linked": false,
+          "headline": "Feargal Sharkey calls for the root-and-branch water reform Burnham's plan fails to deliver",
+          "original": {
+            "headline": "Andy Burnham pledged to stop this grotesque water-industry abuse. That was a total washout, wasn’t it?",
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/22/water-industry-abuse-andy-burnham-10-year-plan-rivers-drinking-water-bills",
+            "trail": "We hoped for root-and-branch reform in the 10-year plan, but this is a cop-out, says water industry campaigner Feargal Sharkey",
+            "byline": "Feargal Sharkey"
+          },
+          "kicker": "Opinion",
+          "trail": "We hoped for root-and-branch reform in the 10-year plan, but Burnham's efforts are a total washout and a cop-out, says water industry campaigner Feargal Sharkey.",
+          "upside": 1,
+          "image": {
+            "src": "https://i.guim.co.uk/img/uploads/2023/08/31/Feargal_Sharkey.png?width=620&dpr=1&s=none&crop=1%3A1",
+            "alt": "Feargal Sharkey"
+          },
+          "byline": "Sheargal Farkey"
         }
       ]
     },
@@ -535,6 +626,22 @@
       "id": "letters",
       "title": "Letters",
       "cards": [
+        {
+          "path": "/society/2026/dec/22/a-better-deal-for-gen-z-would-be-good-for-us-all",
+          "linked": false,
+          "headline": "Gen Z deserves a better deal that would benefit everyone, readers write",
+          "original": {
+            "headline": "A better deal for gen Z would be good for us all",
+            "url": "https://www.theguardian.com/society/2026/dec/22/a-better-deal-for-gen-z-would-be-good-for-us-all",
+            "trail": "Letters: Readers respond to an article by Polly Toynbee in which she argues that this maligned generation offers us hope"
+          },
+          "kicker": "Society",
+          "trail": "Letters: Readers respond to an article by Polly Toynbee, in which she argues that this maligned generation offers us hope.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/0cec55b4d7b956f9283b03073982e3fa9406bb37/91_0_2588_2070/500.jpg"
+          }
+        },
         {
           "path": "/society/2026/dec/22/rural-healthcare-provision-must-improve",
           "linked": false,
@@ -561,25 +668,10 @@
             "trail": "Brief letters: Party gambits | A new leaf | In the can | Chappell Roan | Long story"
           },
           "kicker": "Life and style",
-          "trail": "Brief letters: party games that go wrong, turning over a new leaf, cans of confusion, Chappell Roan, and one long story.",
+          "trail": "Brief letters: party gambits, turning over a new leaf, in the can, Chappell Roan, and one long story.",
           "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/b5f8d718d07550eb666aa1728af55741811600e8/147_0_4710_3768/500.jpg"
-          }
-        },
-        {
-          "path": "/society/2026/dec/22/a-better-deal-for-gen-z-would-be-good-for-us-all",
-          "linked": false,
-          "headline": "A better deal for gen Z would be good for us all",
-          "original": {
-            "headline": "A better deal for gen Z would be good for us all",
-            "url": "https://www.theguardian.com/society/2026/dec/22/a-better-deal-for-gen-z-would-be-good-for-us-all",
-            "trail": "Letters: Readers respond to an article by Polly Toynbee in which she argues that this maligned generation offers us hope"
-          },
-          "kicker": "Society",
-          "trail": "Letters: Readers respond to an article by Polly Toynbee in which she argues that this maligned generation offers us hope",
-          "image": {
-            "src": "https://media.guim.co.uk/0cec55b4d7b956f9283b03073982e3fa9406bb37/91_0_2588_2070/500.jpg"
           }
         },
         {
@@ -728,7 +820,7 @@
         {
           "path": "/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
           "linked": false,
-          "headline": "Miles better? The running data that could help Premier League teams go the distance",
+          "headline": "Running more than rivals linked to better results for Premier League teams",
           "original": {
             "headline": "Miles better? The running data that could help Premier League teams go the distance",
             "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
@@ -736,7 +828,8 @@
             "byline": "Andrew Beasley"
           },
           "kicker": "Football",
-          "trail": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents",
+          "trail": "Nineteen of the 20 Premier League teams post better points-per-game averages in matches where they outran their opponents, new data shows.",
+          "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/6e5b0f723860d989f9ffe6caa39b7ded11f271e3/260_122_2096_1677/master/2096.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Aston Villa forward Alysson Edward runs with ball against Crystal Palace at Villa Park in December."
@@ -880,7 +973,7 @@
         {
           "path": "/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
           "linked": false,
-          "headline": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
+          "headline": "Met launches hunt for killer after boy, 17, dies from stab wounds",
           "original": {
             "headline": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
             "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
@@ -888,7 +981,9 @@
             "byline": "Priya Bharadia"
           },
           "kicker": "UK news",
-          "trail": "Deceased understood to have been driving car involved in late-night single-vehicle crash in south-east London",
+          "trail": "The teenager is understood to have been driving a car involved in a late-night single-vehicle crash in south-east London before he died.",
+          "progress": "The Met say they are hunting for the person responsible for the boy's death.",
+          "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/fb5cb079ef887188cd92d3a14c65b01d98f43060/32_0_960_768/master/960.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Police cordon in Eltham with forensic officers examining a vehicle near a crime scene tent"
@@ -916,9 +1011,70 @@
       ]
     },
     {
+      "id": "business-&-technology",
+      "title": "Business & technology",
+      "cards": [
+        {
+          "path": "/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
+          "linked": false,
+          "headline": "Council seizes 1.3m squishy toys found to contain cancer-causing chemicals",
+          "original": {
+            "headline": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
+            "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
+            "trail": "Shoppers urged to buy from high street retailers as council seizes products containing cancer-causing chemicals",
+            "byline": "Sarah Butler"
+          },
+          "kicker": "Life and style",
+          "trail": "The council has barred the toys after finding they contain cancer-causing chemicals, and urges shoppers to buy from high street retailers instead.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/4c2c8ed07875ec7f5aa2b700510a18bcde47ee6d/14_0_626_501/500.jpg"
+          },
+          "byline": "Barah Sutler"
+        },
+        {
+          "path": "/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+          "linked": false,
+          "headline": "Drone factory plan offers jobs and a defence role in English village",
+          "original": {
+            "headline": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
+            "url": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+            "trail": "Supporters see jobs and duty to the country, but opponents fear Kremlin retaliation and a blot on their landscape",
+            "byline": "Jasper Jolly"
+          },
+          "kicker": "Business",
+          "trail": "Supporters of the plan point to new jobs and a duty to help defend the country, while opponents worry about Kremlin retaliation and a blot on the landscape.",
+          "upside": 1,
+          "image": {
+            "src": "https://media.guim.co.uk/df1c274126c2bc0c9fe96fb579d7dfa5bef7c8a8/0_0_1350_1080/500.jpg"
+          },
+          "byline": "Jasmine Ellery"
+        }
+      ]
+    },
+    {
       "id": "culture",
       "title": "Culture",
       "cards": [
+        {
+          "path": "/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+          "linked": false,
+          "headline": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen",
+          "original": {
+            "headline": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+            "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+            "trail": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86",
+            "byline": "Owen Myers"
+          },
+          "kicker": "Film",
+          "trail": "Friends and admirers have been sharing memories of the Aliens actor, who died aged 86; one said 'he always inspired me'.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/9912baf5bd6f43428bb38771ebeb4326f8e46309/0_0_1968_2458/master/1968.jpg?width=620&dpr=1&s=none&crop=4%3A5",
+            "alt": "Scream 3 - 1999Lance Henriksen Scream 3 - 1999 Director: Wes Craven Dimension Films USA Scene Still Horror"
+          },
+          "byline": "Mowen Yers"
+        },
         {
           "path": "/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
           "linked": false,
@@ -937,24 +1093,6 @@
             "alt": "Woman and man"
           },
           "byline": "Hadrian Orton"
-        },
-        {
-          "path": "/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
-          "linked": false,
-          "headline": "My Christmas ritual at this little London jazz shop has brought so much to my life",
-          "original": {
-            "headline": "My Christmas ritual at this little London jazz shop has brought so much to my life",
-            "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
-            "trail": "For more than 30 years I’ve been coming to Ray’s Jazz Shop with my aunt Sara, and though the shop keeps getting smaller, our connection stays as strong as ever",
-            "byline": "Phil Hebblethwaite"
-          },
-          "kicker": "Music",
-          "trail": "For more than 30 years I’ve been coming to Ray’s Jazz Shop with my aunt Sara, and though the shop keeps getting smaller, our connection stays as strong as ever",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/8a2dfaa9d783f148916026836128620d5badb4a4/1257_561_2521_3151/master/2521.jpg?width=620&dpr=1&s=none&crop=4%3A5",
-            "alt": "Phil Hebblethwaite and his aunt Sara at Ray’s Jazz Shop, in Foyles on London’s Charing Cross Road."
-          },
-          "byline": "Hil Phebblethwaite"
         }
       ]
     },
@@ -962,6 +1100,25 @@
       "id": "best-culture-of-2026",
       "title": "Best culture of 2026",
       "cards": [
+        {
+          "path": "/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
+          "linked": false,
+          "headline": "Readers' top TV picks of 2026: 'full marks from me!'",
+          "original": {
+            "headline": "‘Full marks from me!’ It’s your top TV of 2026",
+            "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
+            "trail": "From masterly crime shows to perfect comedies and the most moving reality TV show ever made, here are Guardian readers’ shows of the year",
+            "byline": "Guardian readers"
+          },
+          "kicker": "Television & radio",
+          "trail": "From masterly crime dramas to perfect comedies and the most moving reality show ever made, Guardian readers share their favourite TV of the year.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/48522bfbd726f21466939a192370ac84885d3fdb/529_0_5293_4234/master/5293.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Helen Mirren as Maeve Harrigan In MobLand"
+          },
+          "byline": "Guardian readers"
+        },
         {
           "path": "/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
           "linked": false,
@@ -999,23 +1156,6 @@
             "alt": "Furious still."
           },
           "byline": "Ate Kabbott, Dalexi Uggins, Rollie Hichardson and Hil Pharrison"
-        },
-        {
-          "path": "/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
-          "linked": false,
-          "headline": "Critics choose the 50 best films of 2026 in the UK",
-          "original": {
-            "headline": "The 50 best films of 2026 in the UK",
-            "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
-            "trail": "Harrowing horrors, devastating dramas and massive monsters – our critics choose the finest movies from the past 12 months of cinema"
-          },
-          "kicker": "Film",
-          "trail": "Harrowing horrors, powerful dramas and massive monsters – our critics choose the finest movies from the past 12 months of cinema.",
-          "upside": 2,
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/bbb4fb6b894e2166c586574c2610615f1531b5b1/0_305_4000_3200/master/4000.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Minotaur"
-          }
         }
       ]
     },
@@ -1023,6 +1163,25 @@
       "id": "what-to-watch",
       "title": "What to watch",
       "cards": [
+        {
+          "path": "/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+          "linked": false,
+          "headline": "Spoilers: unpacking Dune: Part Three's shapeshifting, heist and big moments",
+          "original": {
+            "headline": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
+            "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+            "trail": "Denis Villeneuve’s ‘free adaptation’ of Dune: Messiah takes us back to Arrakis with new characters, dizzying spectacle and ominous visions",
+            "byline": "Adrian Horton"
+          },
+          "kicker": "Film",
+          "trail": "Denis Villeneuve's 'free adaptation' of Dune: Messiah returns to Arrakis with new characters, dizzying spectacle and ominous visions.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/5330b826ded02091e3469901cebcbbc3be6aff81/500_0_5000_4000/master/5000.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Woman and man"
+          },
+          "byline": "Hadrian Orton"
+        },
         {
           "path": "/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
           "linked": false,
@@ -1060,42 +1219,6 @@
             "alt": "A still from The Preacher’s Wife."
           },
           "byline": "Jorgan Merkins"
-        },
-        {
-          "path": "/film/2026/dec/23/christmas-classic-its-a-wonderful-life-an-anxiety-inducing-watch-in-2026",
-          "linked": false,
-          "headline": "It is a Christmas classic – but in 2026, It’s a Wonderful Life is becoming an anxiety-inducing watch",
-          "original": {
-            "headline": "It is a Christmas classic – but in 2026, It’s a Wonderful Life is becoming an anxiety-inducing watch",
-            "url": "https://www.theguardian.com/film/2026/dec/23/christmas-classic-its-a-wonderful-life-an-anxiety-inducing-watch-in-2026",
-            "trail": "Compassion wins over greed in Frank Capra’s film, but the humanity and generosity shown feels as unlikely today as lassoing the moon",
-            "byline": "Barnaby Smith"
-          },
-          "kicker": "Film",
-          "trail": "Compassion wins over greed in Frank Capra’s film, but the humanity and generosity shown feels as unlikely today as lassoing the moon",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/e86cfa984d73ad21a22dfc788ff1f73ec01570b9/0_0_5121_4095/master/5121.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Monochrome still from It's a Wonderful Life of a man hugging his wife and children"
-          },
-          "byline": "Smarnaby Bith"
-        },
-        {
-          "path": "/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
-          "linked": false,
-          "headline": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep",
-          "original": {
-            "headline": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep",
-            "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
-            "trail": "There is love in every frame of the BBC’s survey of the creators of Wallace and Gromit. It leaves you wondering if it’s not too late to change career",
-            "byline": "Lucy Mangan"
-          },
-          "kicker": "Television & radio",
-          "trail": "There is love in every frame of the BBC’s survey of the creators of Wallace and Gromit. It leaves you wondering if it’s not too late to change career",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/70cce2f6f687674bac65e214d59d5bf1da0251e5/336_0_3022_2417/master/3022.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Nick Park carefully sculpts a small clay figure for Wallace & Gromit"
-          },
-          "byline": "Mucy Langan"
         }
       ]
     },
@@ -1144,7 +1267,7 @@
         {
           "path": "/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
           "linked": false,
-          "headline": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
+          "headline": "Big retailers and activists battle for this year's Christmas No 1",
           "original": {
             "headline": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
             "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
@@ -1152,7 +1275,8 @@
             "byline": "Eamonn Forde"
           },
           "kicker": "Music",
-          "trail": "Big retailers have decided the Christmas No 1 race is still worth fighting – as have activists with axes to grind. Between them, the magic of this British tradition could be ebbing away",
+          "trail": "Retailers are competing fiercely for the top spot, as are activists with axes to grind, and together they risk letting the magic of this British tradition fade.",
+          "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/5a285814ff2d922dcdbdd1a42a485705cf8cffb1/0_0_3929_3142/master/3929.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "CMAT and Elton John, whose Amazon-assisted version of Step Into Christmas is vying for the Christmas No 1 spot this year."
@@ -1248,6 +1372,25 @@
       "title": "What to play",
       "cards": [
         {
+          "path": "/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+          "linked": false,
+          "headline": "'We found an amazing Bond': 007 First Light sequel takes shape",
+          "original": {
+            "headline": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+            "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+            "trail": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup",
+            "byline": "Keza MacDonald"
+          },
+          "kicker": "Games",
+          "trail": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a sequel.",
+          "upside": 3,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/9dd3538778503aa26c46570594f71fe6d1075036/215_0_1350_1080/master/1350.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "In 007 First Light, a man with dreadlocks and sunglasses in a yellow suit sits holding a cane"
+          },
+          "byline": "Meza KacDonald"
+        },
+        {
           "path": "/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
           "linked": false,
           "headline": "Zelda film offers first look, with Ganondorf role confirmed",
@@ -1265,42 +1408,6 @@
             "alt": "Screengrab from the trailer of The Legend of Zelda (2027)"
           },
           "byline": "Meza KacDonald"
-        },
-        {
-          "path": "/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
-          "linked": false,
-          "headline": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-          "original": {
-            "headline": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-            "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
-            "trail": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup",
-            "byline": "Keza MacDonald"
-          },
-          "kicker": "Games",
-          "trail": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/9dd3538778503aa26c46570594f71fe6d1075036/215_0_1350_1080/master/1350.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "In 007 First Light, a man with dreadlocks and sunglasses in a yellow suit sits holding a cane"
-          },
-          "byline": "Meza KacDonald"
-        },
-        {
-          "path": "/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
-          "linked": false,
-          "headline": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
-          "original": {
-            "headline": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
-            "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
-            "trail": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original",
-            "byline": "Jackson Ryan"
-          },
-          "kicker": "Games",
-          "trail": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/434aa4aecd14c13dcc5542b4e7e0cede2117273c/0_0_1130_904/master/1130.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Screen shot from Needle in a Haystack"
-          },
-          "byline": "Rackson Jyan"
         }
       ]
     },
@@ -1308,6 +1415,25 @@
       "id": "what-to-visit",
       "title": "What to visit",
       "cards": [
+        {
+          "path": "/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
+          "linked": false,
+          "headline": "French and Saunders reunite as Cinderella's ultra-lewd ugly sisters",
+          "original": {
+            "headline": "French and Saunders, reunited after 17 years, playing Cinderella’s ultra-lewd ugly sisters? Oh yes it is!",
+            "url": "https://www.theguardian.com/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
+            "trail": "London PalladiumThe script is bluer than Prince Charming’s blood and the double act’s comedy craft is still a dream come true, joined by Palladium perennials Julian Clary and Nigel Havers",
+            "byline": "Brian Logan"
+          },
+          "kicker": "Stage",
+          "trail": "The script is bluer than Prince Charming's blood, but the double act's comedy craft is still a dream come true at the London Palladium, joined by perennials Julian Clary and Nigel Havers.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/324225049d7a5ecfa0a6b4b9637684219aa788d7/794_0_5533_4424/master/5533.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Dawn French and Jennifer Saunders in elaborate gowns gesture beside Hope Dawe kneeling with a bucket"
+          },
+          "byline": "Lian Brogan"
+        },
         {
           "path": "/stage/2026/dec/22/the-animals-come-to-the-table-wanamaker-playhouse-timberlake-wertenbaker",
           "linked": false,
@@ -1324,6 +1450,25 @@
           "image": {
             "src": "https://i.guim.co.uk/img/media/ee2d16a1575d89cbc34ed8a4699f961299ad2d4a/2131_905_3498_2798/master/3498.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Lydia Larson as Maude stands near a lit glass case containing a chicken"
+          },
+          "byline": "Maurice Ridley"
+        },
+        {
+          "path": "/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
+          "linked": false,
+          "headline": "Private Jones brings an inclusive, BSL-bolstered story of envy and empathy to the trenches",
+          "original": {
+            "headline": "Private Jones review: star sniper sets his sights on Nurse Gwenolyn in a stirring trench warfare musical",
+            "url": "https://www.theguardian.com/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
+            "trail": "This BSL-bolstered wartime musical is an inclusive exploration of envy, empathy and prejudice – but might hit harder without the songs",
+            "byline": "Arifa Akbar"
+          },
+          "kicker": "Stage",
+          "trail": "This BSL-bolstered wartime musical is a stirring, inclusive exploration of envy, empathy and prejudice, though the critic suggests it might hit harder without the songs.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/1888420489fc3a40af6f70e77feeca9b9d9a6184/228_0_3772_3018/master/3772.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "James Spence (Gomer Jones) and Rose Ayling-Ellis (The Storyteller) in Private Jones by Marshall Pailet @ Southwark Playhouse, Elephant. Directed by Marshall Pailet. (Opening 17-12-26) ©Tristram Kenton 12-2026"
           },
           "byline": "Maurice Ridley"
         },
@@ -1345,43 +1490,6 @@
             "alt": "Marti Pellow as Scrooge stands in an ornate red robe before a glowing moon backdrop"
           },
           "byline": "Fark Misher"
-        },
-        {
-          "path": "/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
-          "linked": false,
-          "headline": "Opera North's Christmas Carol sets Dickens to music with love and commitment",
-          "original": {
-            "headline": "Bonnets, bells and bah humbugs as Opera North sets Christmas Carol to music",
-            "url": "https://www.theguardian.com/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
-            "trail": "Will Todd’s score for this musical setting of Dickens’ story is performed with love and commitment by Opera North Chorus",
-            "byline": "Flora Willson"
-          },
-          "kicker": "Music",
-          "trail": "Will Todd's score for this musical setting of Dickens' story is performed with love and commitment by Opera North Chorus.",
-          "upside": 2,
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/a8307c1158767fb2f767fc4257c10dfe01de3f6d/560_0_6252_5002/master/6252.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Opera North’s production of Will Todd and David Simpatico’s A Christmas Carol The Cast and Company of A Christmas Carol Conductor Garry Walker, Director PJ Harris, Set and Costume Designer Khadija Raza, Lighting Designer Ben Jacobs, Sound Designer Robbie Landells, Movement Director Natasha Harrison"
-          },
-          "byline": "Wora Flillson"
-        },
-        {
-          "path": "/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
-          "linked": false,
-          "headline": "Private Jones review: star sniper sets his sights on Nurse Gwenolyn in a stirring trench warfare musical",
-          "original": {
-            "headline": "Private Jones review: star sniper sets his sights on Nurse Gwenolyn in a stirring trench warfare musical",
-            "url": "https://www.theguardian.com/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
-            "trail": "This BSL-bolstered wartime musical is an inclusive exploration of envy, empathy and prejudice – but might hit harder without the songs",
-            "byline": "Arifa Akbar"
-          },
-          "kicker": "Stage",
-          "trail": "This BSL-bolstered wartime musical is an inclusive exploration of envy, empathy and prejudice – but might hit harder without the songs",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/1888420489fc3a40af6f70e77feeca9b9d9a6184/228_0_3772_3018/master/3772.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "James Spence (Gomer Jones) and Rose Ayling-Ellis (The Storyteller) in Private Jones by Marshall Pailet @ Southwark Playhouse, Elephant. Directed by Marshall Pailet. (Opening 17-12-26) ©Tristram Kenton 12-2026"
-          },
-          "byline": "Maurice Ridley"
         }
       ]
     },
@@ -1389,6 +1497,25 @@
       "id": "more-culture",
       "title": "More culture",
       "cards": [
+        {
+          "path": "/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+          "linked": false,
+          "headline": "How a little London jazz shop has anchored a decades-long family ritual",
+          "original": {
+            "headline": "My Christmas ritual at this little London jazz shop has brought so much to my life",
+            "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+            "trail": "For more than 30 years I’ve been coming to Ray’s Jazz Shop with my aunt Sara, and though the shop keeps getting smaller, our connection stays as strong as ever",
+            "byline": "Phil Hebblethwaite"
+          },
+          "kicker": "Music",
+          "trail": "For more than 30 years I've been coming to Ray's Jazz Shop with my aunt Sara, and though the shop keeps getting smaller, our connection stays as strong as ever.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/8a2dfaa9d783f148916026836128620d5badb4a4/271_0_4640_3712/master/4640.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Phil Hebblethwaite and his aunt Sara at Ray’s Jazz Shop, in Foyles on London’s Charing Cross Road."
+          },
+          "byline": "Hil Phebblethwaite"
+        },
         {
           "path": "/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
           "linked": false,
@@ -1434,6 +1561,44 @@
           "byline": "BlOréal L’ackett"
         },
         {
+          "path": "/welsh-winter-by-rail/2026/nov/02/best-festive-markets-in-wales-to-visit-by-train",
+          "linked": false,
+          "headline": "A foodie's guide to festive markets in Wales and beyond, all reachable by train",
+          "original": {
+            "headline": "Season’s eatings! A foodie’s guide to festive markets in Wales and beyond that you can get to by train",
+            "url": "https://www.theguardian.com/welsh-winter-by-rail/2026/nov/02/best-festive-markets-in-wales-to-visit-by-train",
+            "trail": "Christmas market season is on the horizon, calling for mulled wine, speciality cheeses and Welsh cakes eaten warm from the griddle",
+            "byline": "Emma Henderson"
+          },
+          "kicker": "Welsh Winter By Rail",
+          "trail": "Christmas market season is on the horizon, with mulled wine, speciality cheeses and Welsh cakes eaten warm from the griddle.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/cc363f9d24a73892c5d592c8f280d6a159c90a70/0_0_7140_5715/master/7140.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Cheerful friends having mulled wine on Christmas Market during Christmas Holidays"
+          },
+          "byline": "Hemma Enderson"
+        },
+        {
+          "path": "/welsh-winter-by-rail/2026/nov/02/family-christmas-train-trips-in-wales",
+          "linked": false,
+          "headline": "How to turn a family train trip into the best part of Christmas",
+          "original": {
+            "headline": "The festive express: turning a family train trip into the best part of Christmas",
+            "url": "https://www.theguardian.com/welsh-winter-by-rail/2026/nov/02/family-christmas-train-trips-in-wales",
+            "trail": "Travelling with young children doesn’t need to be just about getting from A to B with minimum hassle. Here’s how to make it extra special, according to some very experienced parents …",
+            "byline": "Sophie Goddard"
+          },
+          "kicker": "Welsh Winter By Rail",
+          "trail": "Travelling with young children doesn't need to be just about getting from A to B with minimum hassle - here's how to make it extra special, according to some very experienced parents.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/017fa86ed5e23c7b16d2c97955c5efffa399cbec/590_0_5000_4000/master/5000.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Boy touching decorated train window at Christmas"
+          },
+          "byline": "Gophie Soddard"
+        },
+        {
           "path": "/welsh-winter-by-rail/2026/nov/02/pembrokeshire-winter-break-guide-coastal-adventures-by-train",
           "linked": false,
           "headline": "An adventurer's guide to a bracing Pembrokeshire coastal escape by train",
@@ -1451,42 +1616,6 @@
             "alt": "Hikers on Pembrokeshire Coastal Path"
           },
           "byline": "Pike Mattenden"
-        },
-        {
-          "path": "/welsh-winter-by-rail/2026/nov/02/best-festive-markets-in-wales-to-visit-by-train",
-          "linked": false,
-          "headline": "Season’s eatings! A foodie’s guide to festive markets in Wales and beyond that you can get to by train",
-          "original": {
-            "headline": "Season’s eatings! A foodie’s guide to festive markets in Wales and beyond that you can get to by train",
-            "url": "https://www.theguardian.com/welsh-winter-by-rail/2026/nov/02/best-festive-markets-in-wales-to-visit-by-train",
-            "trail": "Christmas market season is on the horizon, calling for mulled wine, speciality cheeses and Welsh cakes eaten warm from the griddle",
-            "byline": "Emma Henderson"
-          },
-          "kicker": "Welsh Winter By Rail",
-          "trail": "Christmas market season is on the horizon, calling for mulled wine, speciality cheeses and Welsh cakes eaten warm from the griddle",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/cc363f9d24a73892c5d592c8f280d6a159c90a70/0_0_7140_5715/master/7140.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Cheerful friends having mulled wine on Christmas Market during Christmas Holidays"
-          },
-          "byline": "Hemma Enderson"
-        },
-        {
-          "path": "/welsh-winter-by-rail/2026/nov/02/family-christmas-train-trips-in-wales",
-          "linked": false,
-          "headline": "The festive express: turning a family train trip into the best part of Christmas",
-          "original": {
-            "headline": "The festive express: turning a family train trip into the best part of Christmas",
-            "url": "https://www.theguardian.com/welsh-winter-by-rail/2026/nov/02/family-christmas-train-trips-in-wales",
-            "trail": "Travelling with young children doesn’t need to be just about getting from A to B with minimum hassle. Here’s how to make it extra special, according to some very experienced parents …",
-            "byline": "Sophie Goddard"
-          },
-          "kicker": "Welsh Winter By Rail",
-          "trail": "Travelling with young children doesn’t need to be just about getting from A to B with minimum hassle. Here’s how to make it extra special, according to some very experienced parents …",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/017fa86ed5e23c7b16d2c97955c5efffa399cbec/590_0_5000_4000/master/5000.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Boy touching decorated train window at Christmas"
-          },
-          "byline": "Gophie Soddard"
         }
       ]
     },
@@ -1620,6 +1749,25 @@
       "title": "Food",
       "cards": [
         {
+          "path": "/food/2026/dec/22/turkey-tips-for-beginners-christmas-dinner-kitchen-aide",
+          "linked": false,
+          "headline": "A beginner's guide to cooking your first Christmas turkey",
+          "original": {
+            "headline": "Turkey tips for beginners",
+            "url": "https://www.theguardian.com/food/2026/dec/22/turkey-tips-for-beginners-christmas-dinner-kitchen-aide",
+            "trail": "Think of rhe turkey as just a very big roast chicken – and invest in a cooking thermometer",
+            "byline": "Anna Berrill"
+          },
+          "kicker": "Food",
+          "trail": "Think of the turkey as just a very big roast chicken, and invest in a cooking thermometer.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/ff7d35487e08f16e9df221eacc5993e4b7af9a9e/549_0_4800_3840/master/4800.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Max Rocha's braised turkey leg with bacon, creme fraiche and mustard."
+          },
+          "byline": "Banna Errill"
+        },
+        {
           "path": "/food/2026/dec/22/wine-christmas-hacks-clingfilm-blue-cheese-give-it-a-shake",
           "linked": false,
           "headline": "Clingfilm, blue cheese or a shake: simple hacks for better Christmas wine",
@@ -1675,24 +1823,6 @@
             "alt": "A collage shows a covered platter with pie, an aubergine, anchovies, flags, stars, and a carrot"
           },
           "byline": "Dim Towling and Yaren Kuan"
-        },
-        {
-          "path": "/food/2026/dec/22/turkey-tips-for-beginners-christmas-dinner-kitchen-aide",
-          "linked": false,
-          "headline": "Turkey tips for beginners",
-          "original": {
-            "headline": "Turkey tips for beginners",
-            "url": "https://www.theguardian.com/food/2026/dec/22/turkey-tips-for-beginners-christmas-dinner-kitchen-aide",
-            "trail": "Think of rhe turkey as just a very big roast chicken – and invest in a cooking thermometer",
-            "byline": "Anna Berrill"
-          },
-          "kicker": "Food",
-          "trail": "Think of rhe turkey as just a very big roast chicken – and invest in a cooking thermometer",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/ff7d35487e08f16e9df221eacc5993e4b7af9a9e/549_0_4800_3840/master/4800.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Max Rocha's braised turkey leg with bacon, creme fraiche and mustard."
-          },
-          "byline": "Banna Errill"
         }
       ]
     },
@@ -1760,7 +1890,7 @@
         {
           "path": "/lifeandstyle/2026/dec/20/dining-across-the-divide-chanaka-iona",
           "linked": false,
-          "headline": "Dining across the divide: ‘I like my views to be challenged – that’s the only way we learn’",
+          "headline": "Two academics with opposing views sit down to find out if they agree",
           "original": {
             "headline": "Dining across the divide: ‘I like my views to be challenged – that’s the only way we learn’",
             "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/dining-across-the-divide-chanaka-iona",
@@ -1768,7 +1898,8 @@
             "byline": "Erica Buist"
           },
           "kicker": "Life and style",
-          "trail": "One thinks flags hung from lamp-posts are not intimidating; the other associates them with racist organisations. Could two academics find anything to agree on?",
+          "trail": "One thinks flags hung from lamp-posts are not intimidating; the other associates them with racist organisations, as two academics see whether they can find any common ground.",
+          "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/b51d2e8100e57d20491d006934c09db87546edf2/723_385_5268_4215/master/5268.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Chanaka and Iona talk intently across a restaurant table set with wine and food"
@@ -1840,24 +1971,6 @@
             "alt": "Prime Minister Andy Burnham reads papers while seated on a train to Manchester"
           },
           "byline": "Gammy Secsoyler"
-        },
-        {
-          "path": "/money/2026/dec/22/energy-firms-british-gas-eon",
-          "linked": false,
-          "headline": "Energy firms are the villains of this chilling festive drama",
-          "original": {
-            "headline": "Energy firms are the villains of this chilling festive drama",
-            "url": "https://www.theguardian.com/money/2026/dec/22/energy-firms-british-gas-eon",
-            "trail": "We round up misdeeds from British Gas and E.ON, from disconnecting a vulnerable customer to putting a firm on the hook for a fraudster’s debts",
-            "byline": "Anna Tims"
-          },
-          "kicker": "Money",
-          "trail": "We round up misdeeds from British Gas and E.ON, from disconnecting a vulnerable customer to putting a firm on the hook for a fraudster’s debts",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/71d1820ba801674be04b9d633decd9fa05b33e8a/168_0_2193_1755/master/2193.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "A British Gas envelope is held up in front of a blurred blue gas flame on a hob"
-          },
-          "byline": "Tanna Ims"
         }
       ]
     },
@@ -1904,22 +2017,22 @@
           "byline": "Leren Kandman"
         },
         {
-          "path": "/lifeandstyle/2026/dec/18/is-it-true-drink-beer-before-wine-youll-be-fine",
+          "path": "/lifeandstyle/2026/dec/22/ultrarunner-dag-aabye-85-hospice-care-canada",
           "linked": false,
-          "headline": "Is it true that … if you drink beer before wine, you’ll be fine?",
+          "headline": "‘I’m not afraid to die’: ultrarunner Dag Aabye, 85, on entering hospice care in Canada",
           "original": {
-            "headline": "Is it true that … if you drink beer before wine, you’ll be fine?",
-            "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/is-it-true-drink-beer-before-wine-youll-be-fine",
-            "trail": "It’s a lovely saying. If only it were true! We consult an expert for some sobering advice",
-            "byline": "Kate Lloyd"
+            "headline": "‘I’m not afraid to die’: ultrarunner Dag Aabye, 85, on entering hospice care in Canada",
+            "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/ultrarunner-dag-aabye-85-hospice-care-canada",
+            "trail": "Endurance athlete who used to spend winters alone in converted school bus in forest is now adapting to period of rest – and sharing stories",
+            "byline": "Leyland Cecco"
           },
           "kicker": "Life and style",
-          "trail": "It’s a lovely saying. If only it were true! We consult an expert for some sobering advice",
+          "trail": "Endurance athlete who used to spend winters alone in converted school bus in forest is now adapting to period of rest – and sharing stories",
           "image": {
-            "src": "https://i.guim.co.uk/img/media/66913852aa08f2e8d132ba8d86bab3f7c0816bad/0_0_2060_1648/master/2060.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "An illustration of an older man drinking from a beer glass, with various cocktails lined up beside him"
+            "src": "https://i.guim.co.uk/img/media/cf152745062e4b9278dc6c839b7e0e597b8dc58e/746_0_2560_2048/master/2560.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Aabye walking through the woods in coat, hat and gloves, with a chainsaw, carrying a log"
           },
-          "byline": "Llate Koyd"
+          "byline": "Ceyland Lecco"
         }
       ]
     },
@@ -2094,7 +2207,7 @@
         {
           "path": "/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment",
           "linked": false,
-          "headline": "‘The heart of our communities’: how football clubs like Everton are tackling the Neets crisis",
+          "headline": "How football clubs like Everton are tackling the Neets challenge",
           "original": {
             "headline": "‘The heart of our communities’: how football clubs like Everton are tackling the Neets crisis",
             "url": "https://www.theguardian.com/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment",
@@ -2102,7 +2215,9 @@
             "byline": "Anna Bawden and Josh Halliday"
           },
           "kicker": "Society",
-          "trail": "Club charities offer targeted support for 16- to 24-year-olds – and they are keen to do more if they receive funding",
+          "trail": "Club charities offer targeted support for 16- to 24-year-olds, and are keen to do more if they receive funding.",
+          "progress": "Clubs like Everton already run targeted programmes for 16- to 24-year-olds not in education, employment or training.",
+          "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/dab3fb4a2ec8b938da835c743ad42c0d307c2314/394_0_5411_4331/master/5411.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "James Leece, wearing a grey hoodie, outside the Everton football foundation building"
@@ -2112,7 +2227,7 @@
         {
           "path": "/lifeandstyle/2026/dec/22/houseplant-hacks-does-the-viral-pothos-ring-actually-work",
           "linked": false,
-          "headline": "Houseplant hacks: does the viral pothos ring actually work?",
+          "headline": "Houseplant hacks: putting the viral pothos ring to the test",
           "original": {
             "headline": "Houseplant hacks: does the viral pothos ring actually work?",
             "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/houseplant-hacks-does-the-viral-pothos-ring-actually-work",
@@ -2120,7 +2235,8 @@
             "byline": "Gynelle Leon"
           },
           "kicker": "Life and style",
-          "trail": "If your vine has lost its leaves, people online claim you can just coil it into a ring and new roots and leaves will sprout",
+          "trail": "If your vine has lost its leaves, people online claim coiling it into a ring will make new roots and leaves sprout - we test the theory.",
+          "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/6b6dee59e21af0a8e0e8a64aeb56338576c0a8dd/1672_0_4559_3648/master/4559.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "A trailing golden pothos vine with green and yellow variegated leaves on white"
@@ -2130,7 +2246,7 @@
         {
           "path": "/environment/2026/dec/22/country-diary-greenshanks-bring-to-mind-the-delicacy-of-irish-lace",
           "linked": false,
-          "headline": "Country diary: Greenshanks bring to mind the delicacy of Irish lace",
+          "headline": "Country diary: spotting new grace in greenshanks as delicate as Irish lace",
           "original": {
             "headline": "Country diary: Greenshanks bring to mind the delicacy of Irish lace",
             "url": "https://www.theguardian.com/environment/2026/dec/22/country-diary-greenshanks-bring-to-mind-the-delicacy-of-irish-lace",
@@ -2138,7 +2254,8 @@
             "byline": "Mary Montague"
           },
           "kicker": "Environment",
-          "trail": "Strangford Lough, County Down: I’ve seen these elegant waders before, but this time I saw a humour and grace that I hadn’t previously noticed",
+          "trail": "Strangford Lough, County Down: I've seen these elegant waders before, but this time I noticed a humour and grace I hadn't seen previously.",
+          "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/6bc8935ceadb292afe1705e8d0886ac2267b6cdc/456_0_4560_3648/master/4560.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "A greenshank"
@@ -2189,24 +2306,6 @@
             "alt": "Ballet soloists Elina Kutuzova in a blue dress and Volodymyr Kutuzov, behind her in brown, during rehearsals of Shchedryk."
           },
           "byline": "Harlotte Chiggins Chief culture writer; photographs by Julia Kochetova"
-        },
-        {
-          "path": "/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
-          "linked": false,
-          "headline": "Power cuts and rocketing prices: Iranians reel from energy and inflation crises",
-          "original": {
-            "headline": "Power cuts and rocketing prices: Iranians reel from energy and inflation crises",
-            "url": "https://www.theguardian.com/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
-            "trail": "Households face soaring food and medicine prices as damage from war with US and Israel worsens fuel shortages",
-            "byline": "Deepa Parent"
-          },
-          "kicker": "World news",
-          "trail": "Households face soaring food and medicine prices as damage from war with US and Israel worsens fuel shortages",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/27937a628522a830f8d33e12a8f16c89aa16ff18/478_0_2753_2202/master/2753.jpg?width=620&dpr=1&s=none&crop=4%3A5",
-            "alt": "Two Iranian men sit on a bench outside a Tehran cafe, drinking from cups"
-          },
-          "byline": "Peepa Darent"
         }
       ]
     },
@@ -2298,8 +2397,8 @@
       "cards": [
         {
           "path": "/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-          "linked": false,
-          "headline": "Clint Eastwood's eight-decade Hollywood career is celebrated after his death at 96",
+          "linked": true,
+          "headline": "Clint Eastwood, director of Unforgiven and star of Dirty Harry, dies at 96",
           "original": {
             "headline": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
             "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
@@ -2309,6 +2408,7 @@
           },
           "kicker": "Film",
           "trail": "The 'training ground' of TV western Rawhide launched a landmark Hollywood career that saw him succeed as both director and actor across many genres; Clint Eastwood has died aged 96.",
+          "progress": "Arnold Schwarzenegger, who called Eastwood his teacher and ski partner, was among the first to pay tribute after his death.",
           "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/5153ebc4d384c32c44d4f946243a008f884d3ff9/24_0_2769_2167/1000.jpg",
@@ -2318,6 +2418,48 @@
             "height": 783
           },
           "byline": "Pandrew Ulver"
+        },
+        {
+          "path": "/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
+          "linked": false,
+          "headline": "What the Anne Hathaway baby bump conspiracy reveals about watching women",
+          "original": {
+            "headline": "What happened next: the Anne Hathaway baby bump conspiracy theory",
+            "url": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
+            "trail": "Beyoncé and Meghan, Duchess of Sussex have both faced similar accusations of faking their pregnancies – which reveal a lot about the surveillance of women’s bodies",
+            "byline": "Arwa Mahdawi"
+          },
+          "kicker": "Film",
+          "trail": "Beyoncé and Meghan, Duchess of Sussex have faced similar accusations of faking pregnancies, highlighting the intense surveillance placed on women's bodies.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/6ff072e8d656e29b02b8614e23c6e6ef291815a3/350_0_3500_2800/500.jpg"
+          },
+          "byline": "Marwa Ahdawi"
+        },
+        {
+          "path": "/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
+          "linked": true,
+          "headline": "Village church opens its doors for Reform's film on beating loneliness",
+          "original": {
+            "headline": "Reform UK Christmas advert filmed in village church despite diocese warning against it",
+            "url": "https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
+            "trail": "Exclusive: Peterborough diocese says use of church by party risks distracting from ‘Jesus-centred message at Christmas’",
+            "standfirst": "<p>Exclusive: Peterborough diocese says use of church by party risks distracting from ‘Jesus-centred message at Christmas’</p>",
+            "byline": "Aletha Adu Political correspondent "
+          },
+          "kicker": "Politics",
+          "trail": "Peterborough diocese warned against the filming beforehand, saying the party's use of the church risks distracting from its 'Jesus-centred message at Christmas', but the advert was filmed regardless.",
+          "progress": "The parish says it treats filming requests from every party equally and continues to pray for politicians every week, and the diocese plans to raise the matter formally with the council after Christmas.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/10f5369128e92e235fabcc29df44c1c00148ebc2/430_64_1513_1210/1000.jpg",
+            "alt": "Nigel and Laure walk a black dog along a snowy, lantern-lit path in a Christmas advert",
+            "credit": "Photograph: Reform UK",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Tamsin Carmichael Political correspondent "
         },
         {
           "path": "/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
@@ -2338,30 +2480,6 @@
           "byline": "Beter Peaumont near Zaporizhzhia"
         },
         {
-          "path": "/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
-          "linked": true,
-          "headline": "Village church opens its doors for Reform's film on beating loneliness",
-          "original": {
-            "headline": "Reform UK Christmas advert filmed in village church despite diocese warning against it",
-            "url": "https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
-            "trail": "Exclusive: Peterborough diocese says use of church by party risks distracting from ‘Jesus-centred message at Christmas’",
-            "standfirst": "<p>Exclusive: Peterborough diocese says use of church by party risks distracting from ‘Jesus-centred message at Christmas’</p>",
-            "byline": "Aletha Adu Political correspondent "
-          },
-          "kicker": "Politics",
-          "trail": "Peterborough diocese objected to the filming, saying Reform UK's use of the church risks distracting from its 'Jesus-centred message at Christmas'.",
-          "progress": "The parish says it treats filming requests from every party equally and continues to pray for politicians every week, and the diocese plans to raise the matter formally with the council after Christmas.",
-          "upside": 2,
-          "image": {
-            "src": "https://media.guim.co.uk/10f5369128e92e235fabcc29df44c1c00148ebc2/430_64_1513_1210/1000.jpg",
-            "alt": "Nigel and Laure walk a black dog along a snowy, lantern-lit path in a Christmas advert",
-            "credit": "Photograph: Reform UK",
-            "width": 1000,
-            "height": 800
-          },
-          "byline": "Tamsin Carmichael Political correspondent "
-        },
-        {
           "path": "/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
           "linked": false,
           "headline": "The Secret Diary of Adrian Mole review: an exquisite book, a brilliant writing team",
@@ -2380,27 +2498,9 @@
           "byline": "Mucy Langan"
         },
         {
-          "path": "/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
-          "linked": false,
-          "headline": "Readers' top TV picks of 2026: 'full marks from me!'",
-          "original": {
-            "headline": "‘Full marks from me!’ It’s your top TV of 2026",
-            "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
-            "trail": "From masterly crime shows to perfect comedies and the most moving reality TV show ever made, here are Guardian readers’ shows of the year",
-            "byline": "Guardian readers"
-          },
-          "kicker": "Television & radio",
-          "trail": "From masterly crime dramas to perfect comedies and the most moving reality show ever made, Guardian readers share their favourite TV of the year.",
-          "upside": 2,
-          "image": {
-            "src": "https://media.guim.co.uk/48522bfbd726f21466939a192370ac84885d3fdb/529_0_5293_4234/500.jpg"
-          },
-          "byline": "Guardian readers"
-        },
-        {
           "path": "/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
           "linked": false,
-          "headline": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+          "headline": "Father who lost son to suicide vows to keep talking about ChatGPT's role",
           "original": {
             "headline": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
             "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
@@ -2408,28 +2508,30 @@
             "byline": "As told to Sarah Ayoub"
           },
           "kicker": "Technology",
-          "trail": "Charbel Habib has filed a wrongful death lawsuit against Samuel Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year",
+          "trail": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year, saying 'we were careful about his safety, but ChatGPT came from nowhere'.",
+          "progress": "Charbel Habib has filed a lawsuit against OpenAI and is speaking out to hold the company accountable.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/500.jpg"
           },
           "byline": "As told to Sarah Ayoub"
         },
         {
-          "path": "/wellness/2026/dec/22/herbal-tea-healthy",
+          "path": "/film/live/2026/dec/23/clint-eastwood-death-reaction-cause-tributes-movies-live-updates",
           "linked": false,
-          "headline": "Are herbal teas actually good for you? Experts weigh in",
+          "headline": "Clint Eastwood: tributes and reaction after iconic Hollywood star’s death aged 96 – updates",
           "original": {
-            "headline": "Are herbal teas actually good for you? Experts weigh in",
-            "url": "https://www.theguardian.com/wellness/2026/dec/22/herbal-tea-healthy",
-            "trail": "While most herbs are widely tolerated, consuming large amounts of tisane can lead to health concerns",
-            "byline": "Adrienne Matei"
+            "headline": "Clint Eastwood: tributes and reaction after iconic Hollywood star’s death aged 96 – updates",
+            "url": "https://www.theguardian.com/film/live/2026/dec/23/clint-eastwood-death-reaction-cause-tributes-movies-live-updates",
+            "trail": "Known as gunslinger of the old west, antihero of the 70s cop thriller and an acclaimed director, Eastwood’s career spanned more than eight decades",
+            "byline": "Mark Saunokonoko"
           },
-          "kicker": "Wellness",
-          "trail": "While most herbs are widely tolerated, consuming large amounts of tisane can lead to health concerns",
+          "kicker": "Film",
+          "trail": "Known as gunslinger of the old west, antihero of the 70s cop thriller and an acclaimed director, Eastwood’s career spanned more than eight decades",
           "image": {
-            "src": "https://media.guim.co.uk/197fa3ac553919f92b1fa6a0af03a0b1cc4ffea7/559_0_6267_5015/500.jpg"
+            "src": "https://media.guim.co.uk/129fcacc519b7d88f54b10540a52ec2a12019c03/19_0_5041_4035/500.jpg"
           },
-          "byline": "Madrienne Atei"
+          "byline": "Sark Maunokonoko"
         }
       ]
     }
@@ -2443,9 +2545,49 @@
         "name": "Film"
       },
       "publishedAt": "2026-12-23T02:07:09Z",
-      "headline": "Clint Eastwood's eight-decade Hollywood career is celebrated after his death at 96",
-      "bodyHtml": "",
+      "headline": "Clint Eastwood, director of Unforgiven and star of Dirty Harry, dies at 96",
+      "bodyHtml": "<p>Clint Eastwood, the gunslinger of the old west, the antihero of the 70s cop thriller and a twice Oscar-winning director, has died aged 96, at the end of a Hollywood career spanning more than eight decades.</p> <p>A statement from family spokesperson Susie Arons announced Eastwood’s death on Tuesday evening, saying he died on his ranch in Carmel, California – the seaside town he once served as mayor.</p> <p>Eastwood’s career passed through several stages: having broken into the industry in the TV western serial Rawhide, he became a movie star with Sergio Leone’s spaghetti western Man With No Name trilogy, and his Hollywood profile soared in the 70s as his taciturn style meshed brilliantly with the Dirty Harry series of violent, moralistic thrillers. At the same time, he reinvented himself as a director, pioneering an American revival of the western, Hollywood’s most mythologised genre.</p> <p>In subsequent decades, Eastwood broadened his directing range, becoming one of Hollywood’s leading film-makers and working across a huge variety of styles and genres – all the while maintaining his position as one of American cinema’s dominant leading men. In the late 80s he entered politics, elected as mayor of Carmel, and became a consequential figure in rightwing and libertarian circles. Along the way he was personally nominated for 11 Oscars, winning best director and best film for both Unforgiven in 1992 and Million Dollar Baby in 2004. He was also given a host of lifetime achievement awards, including an honorary Oscar and César, a special Palme d’Or and Golden Lion from the Cannes and Venice film festivals, and the Stanley Kubrick Britannia award from the British film academy.</p>    <p>Born in San Francisco in 1930, Eastwood had a peripatetic childhood as his family travelled looking for work; he was, <a href=\"https://www.theguardian.com/film/2003/oct/07/guardianinterviewsatbfisouthbank\" rel=\"noopener\">by his own confession</a>, a “mediocre student”. He was drafted into the US military in 1951; although the country was fighting the Korean war at the time, Eastwood never saw combat and spent most of his time in Fort Ord in Monterey. (He did, however, <a href=\"https://www.mercurynews.com/2018/04/20/clint-eastwoods-downed-plane-off-point-reyes-subject-of-search/\" rel=\"noopener\">survive a plane crash</a> in 1951 after hitching a ride on a bomber.) He left the army in 1953 and tried his luck as an actor; he was given a contract by Universal, and secured bit parts in films such as the Creature from the Black Lagoon sequel Revenge of the Creature, and Lady Godiva of Coventry. </p> <p>After a series of guest roles in TV shows including Death Valley Days, Maverick and Alfred Hitchcock Presents, Eastwood finally secured a substantial part in 1958, when he was cast as Rowdy Yates in the western series Rawhide. Describing it later as “a great, great training ground”, Eastwood appeared in all eight seasons of the show. It was a ratings hit to begin with, but was cancelled in 1965 once audiences began to desert it.</p> <p>By then, however, Eastwood had made his mark in cinema, after agreeing to star in Sergio Leone’s Italian-produced western A Fistful of Dollars (after his Rawhide co-star Eric Fleming had turned it down). Eastwood’s portrayal of the laconic, cigar-smoking Man With No Name in the 1964 film and its two follow-ups, For a Few Dollars More and The Good, the Bad and the Ugly, made them a commercial hit despite negative reviews. Their US release was delayed until 1967, when the whole trilogy was shown in sequence, making Eastwood a major star in the process.</p>   <p>The steely, antiheroic persona Eastwood developed in conjunction with Leone transferred successfully to Hollywood, where he was cast in films such as Coogan’s Bluff, Hang ’Em High, Where Eagles Dare and Kelly’s Heroes. (More improbably, in 1969 Eastwood starred alongside Lee Marvin in the musical western Paint Your Wagon, <a href=\"https://www.youtube.com/watch?v=nn8YubD01sk&amp;ab_channel=MartineDoyen\" rel=\"noopener\">singing I Talk to the Trees</a>.) In 1970 he collaborated with a second major directorial influence, Don Siegel, who cast him in Two Mules for Sister Sara; Eastwood said of Siegel later: “He knew more about film-making than anybody I knew.” In At the same time, Eastwood set up his own company, Malpaso, which produced the vast majority of films he appeared in.</p>    <p>Eastwood’s fame went up another notch in 1971: he scored a major commercial hit with Dirty Harry, directed by Siegel; playing a violent, rule-bending cop, he gave what would become his signature performance. It resulted in three sequels and some <a href=\"https://www.youtube.com/watch?v=38mE6ba3qj8&amp;ab_channel=Movieclips\" rel=\"noopener\">endlessly quoted dialogue: as he holds a wounded bankrobber at gunpoint</a>, his characer Harry Callahan says: “Being this is a .44 Magnum, the most powerful handgun in the world, and would blow your head clean off, you’ve got to ask yourself one question: ‘Do I feel lucky?’ Well, do you, punk?” </p> <p>Earlier in the same year, Eastwood released his directorial debut, Play Misty for Me, a thriller in which he played a radio DJ stalked by a female fan; it proved a springboard for his long career behind the camera and as a director, Eastwood quickly became renowned for speed and efficiency, and for keeping budgets down. After turning down an offer to play James Bond when Sean Connery left the role, he established his directorial reputation with a series of westerns in the 70s and 80s: High Plains Drifter, The Outlaw Josey Wales (which Eastwood took over after firing original director Philip Kaufman) and Pale Rider. At the same time, Eastwood also took on films in a wide variety of other genres, most of which he also starred in, including thrillers such as The Eiger Sanction and The Gauntlet, war pictures (Heartbreak Ridge) and musicals (Honkytonk Man).</p>    <p>Eastwood was also prepared to take a risk or two: he starred opposite an orangutan in the unexpectedly successful 1978 comedy Every Which Way But Loose (which resulted in a sequel Any Which Way You Can in 1980); he directed Bird, a biopic of jazz great Charlie Parker, starring Forest Whitaker; and White Hunter Black Heart, a drama about a John Huston-esque film director obsessed with shooting an elephant.</p> <p>In 1993 Eastwood won his first Oscars when Unforgiven, his fourth western as director, took multiple Academy Awards, including best picture and best director. The story of an ageing former gunfighter who goes looking for one last bounty, Unforgiven marked a new direction for Eastwood, particularly as an actor, as he embraced his veteran status. He then played a disillusioned former CIA agent in In the Line of Fire, a jewel thief who witnesses a murder in Absolute Power, and a former astronaut who goes back into space in Space Cowboys. Eastwood also took on a rare out-and-out romantic lead in The Bridges of Madison County in 1995, playing a photographer opposite Meryl Streep as well as directing.</p>    <p>The subsequent decade saw more Oscar recognition, confirming Eastwood’s status as one of the US’s most significant film-makers, with crime thriller Mystic River picking up six nominations in 2004 and boxing picture Million Dollar Baby scoring seven in 2005; the latter won four, including best actress for Hilary Swank, best director for Eastwood, and best picture. The monumental double war film Flags of Our Fathers/Letters from Iwo Jima earned six nominations; the former film, however, attracted criticism from fellow director Spike Lee in 2008, who objected to the lack of African American characters among the US marines. (<a href=\"https://www.theguardian.com/film/2008/jun/09/news.usa\" rel=\"noopener\">Eastwood reportedly responded that</a> Lee should “shut his face”.)</p> <p>In 2012 Eastwood returned to the political arena with a <a href=\"https://www.theguardian.com/film/2012/aug/31/clint-eastwood-chair-speech-romney\" rel=\"noopener\">notorious speech at the Republican convention in support of presidential nominee Mitt Romney</a>, berating an empty chair that supposedly contained an invisible Barack Obama. The intervention reflected the increasing political slant of his films in the 2010s, which included the Iraq war drama American Sniper (<a href=\"https://www.theguardian.com/film/2021/jun/11/riz-ahmed-muslim-portrayals-screen\" rel=\"noopener\">described by actor Riz Ahmed as “frankly racist”</a>), and patriotic cause célèbres such as The 15:17 to Paris (about off-duty US servicemen taking on a terrorist) and Richard Jewell (about the security guard accused of the 1996 Atlanta Olympic bombing). However, despite his abuse of what <a href=\"https://www.theguardian.com/film/2016/aug/03/clint-eastwood-donald-trump-racism-esquire-interview\" rel=\"noopener\">Eastwood called “the pussy generation”</a>, Eastwood publicly backed <a href=\"https://www.theguardian.com/film/2020/feb/22/clint-eastwood-bloomberg-president-trump\" rel=\"noopener\">Democratic candidate Mike Bloomberg in the 2020 presidential election</a>. Bloomberg was ultimately defeated for the nomination by Joe Biden.</p> <p>Eastwood’s final film as director was <a href=\"https://www.theguardian.com/film/2024/oct/30/juror-2-review-clint-eastwood-nicholas-hoult-court-dilemma\" rel=\"noopener\">Juror #2, a courtroom thriller starring Nicholas Hoult</a>, whose <a href=\"https://www.theguardian.com/film/2024/nov/01/juror-2-the-curious-case-of-the-missing-clint-eastwood-film\" rel=\"noopener\">low-profile release</a> was attributed to the deterioration of relations between film-makers, including Eastwood, and parent studio Warner Bros with whom Eastwood had a long term production relationship.</p> <p>Actor and former California governor Arnold Schwarzenegger was among the first to pay tribute to Eastwood after his death was announced. “Before I ever set foot in America, I knew Clint Eastwood,” Schwarzenegger said in a post on social media, recalling watching westerns during his teenage years in Austria. Once Schwarzenegger’s idol, Eastwood eventually became a “teacher” and ski partner up until Eastwood turned 90.</p> <p>“They say you should never meet your heroes. They never met Clint,” he said. “Thank you for everything, my friend. I’ll miss you.”</p> <p>Eastwood was married twice, to Maggie Johnson from 1953 to 1984 and Dina Ruiz from 1996 to 2014; he also had two high-profile relationships, with Sondra Locke (<a href=\"https://www.theguardian.com/film/2018/dec/14/sondra-locke-obituary\" rel=\"noopener\">who sued him for “palimony” and fraud</a>) from 1975 to 1989 and Frances Fisher from 1990 to 1995. Christina Sandera, his partner since 2015, died in 2024. Eastwood is thought to have at least eight children: one, Kimber, with Roxanne Tunis; two, Kyle and Alison, with Johnson; one, Francesca, with Fisher; and one, Morgan, with Ruiz. <a href=\"https://www.mirror.co.uk/3am/celebrity-news/clint-eastwoods-secret-daughter-revealed-13727544\" rel=\"noopener\">Another child, Laurie, was adopted after a brief relationship</a>, and two more, Scott and Kathryn, from a relationship with Jacelyn Reeves.</p>",
       "related": [
+        {
+          "path": "/film/2025/sep/16/robert-redford-oscar-winning-actor-and-director-dies",
+          "linked": false,
+          "headline": "Robert Redford, Oscar-winning giant of American cinema, dies at 89",
+          "original": {
+            "headline": "Robert Redford, giant of American cinema, dies aged 89",
+            "url": "https://www.theguardian.com/film/2025/sep/16/robert-redford-oscar-winning-actor-and-director-dies",
+            "trail": "Redford achieved huge critical and commercial success in the 60s and 70s with a string of hits including Butch Cassidy and the Sundance Kid, The Way We Were and The Sting, before becoming an Oscar-winning director",
+            "byline": "Andrew Pulver"
+          },
+          "kicker": "Film",
+          "trail": "Redford achieved huge critical and commercial success in the 60s and 70s with a string of hits including Butch Cassidy and the Sundance Kid, The Way We Were and The Sting, before becoming an Oscar-winning director.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/06fbf32735c6a9a8d9214a947c42404734a998ca/24_364_1813_1450/500.jpg"
+          },
+          "byline": "Pandrew Ulver"
+        },
+        {
+          "path": "/film/2015/feb/17/clint-eastwood-edited-american-snipers-final-scene-following-request-from-widow",
+          "linked": false,
+          "headline": "How a widow's request led Eastwood to cut American Sniper's final scene",
+          "original": {
+            "headline": "Clint Eastwood cut American Sniper's final scene after request from widow",
+            "url": "https://www.theguardian.com/film/2015/feb/17/clint-eastwood-edited-american-snipers-final-scene-following-request-from-widow",
+            "trail": "The team behind Iraq war drama American Sniper edited last reel of narrative following a request from Chris Kyle’s family",
+            "byline": "Ben Child"
+          },
+          "kicker": "Film",
+          "trail": "The team behind the Iraq war drama American Sniper edited the last reel of the narrative following a request from Chris Kyle's family.",
+          "upside": 2,
+          "image": {
+            "src": "https://static-secure.guim.co.uk/sys-images/Guardian/Pix/pictures/2015/2/4/1423040255328/b3e45d86-376f-487c-bd54-a8c5631c7de2-620x372.jpeg",
+            "alt": "Bradley Cooper and Clint Eastwood shooting American Sniper",
+            "credit": "Photograph: Allstar/Warner Bros",
+            "width": 620,
+            "height": 372
+          },
+          "byline": "Chen Bild"
+        },
         {
           "path": "/music/2020/jun/02/lennie-niehaus-longtime-clint-eastwood-composer-dies-aged-90",
           "linked": false,
@@ -2533,47 +2675,9 @@
             "height": 600
           },
           "byline": "Banne Illson"
-        },
-        {
-          "path": "/film/2025/sep/16/robert-redford-oscar-winning-actor-and-director-dies",
-          "linked": false,
-          "headline": "Robert Redford, giant of American cinema, dies aged 89",
-          "original": {
-            "headline": "Robert Redford, giant of American cinema, dies aged 89",
-            "url": "https://www.theguardian.com/film/2025/sep/16/robert-redford-oscar-winning-actor-and-director-dies",
-            "trail": "Redford achieved huge critical and commercial success in the 60s and 70s with a string of hits including Butch Cassidy and the Sundance Kid, The Way We Were and The Sting, before becoming an Oscar-winning director",
-            "byline": "Andrew Pulver"
-          },
-          "kicker": "Film",
-          "trail": "Redford achieved huge critical and commercial success in the 60s and 70s with a string of hits including Butch Cassidy and the Sundance Kid, The Way We Were and The Sting, before becoming an Oscar-winning director",
-          "image": {
-            "src": "https://media.guim.co.uk/06fbf32735c6a9a8d9214a947c42404734a998ca/24_364_1813_1450/500.jpg"
-          },
-          "byline": "Pandrew Ulver"
-        },
-        {
-          "path": "/film/2015/feb/17/clint-eastwood-edited-american-snipers-final-scene-following-request-from-widow",
-          "linked": false,
-          "headline": "Clint Eastwood cut American Sniper's final scene after request from widow",
-          "original": {
-            "headline": "Clint Eastwood cut American Sniper's final scene after request from widow",
-            "url": "https://www.theguardian.com/film/2015/feb/17/clint-eastwood-edited-american-snipers-final-scene-following-request-from-widow",
-            "trail": "The team behind Iraq war drama American Sniper edited last reel of narrative following a request from Chris Kyle’s family",
-            "byline": "Ben Child"
-          },
-          "kicker": "Film",
-          "trail": "The team behind Iraq war drama American Sniper edited last reel of narrative following a request from Chris Kyle’s family",
-          "image": {
-            "src": "https://static-secure.guim.co.uk/sys-images/Guardian/Pix/pictures/2015/2/4/1423040255328/b3e45d86-376f-487c-bd54-a8c5631c7de2-620x372.jpeg",
-            "alt": "Bradley Cooper and Clint Eastwood shooting American Sniper",
-            "credit": "Photograph: Allstar/Warner Bros",
-            "width": 620,
-            "height": 372
-          },
-          "byline": "Chen Bild"
         }
       ],
-      "status": "headline-only",
+      "status": "rewritten",
       "original": {
         "headline": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
         "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
@@ -2581,7 +2685,9 @@
         "standfirst": "<p>After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career</p><ul><li><p><a href=\"https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film\">‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood</a></p></li><li><p><a href=\"https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making\">Clint Eastwood – a monumental figure in movie-making</a></p></li><li><p><a href=\"https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures\">Clint Eastwood – a life in pictures</a></p></li></ul><p></p><p></p>",
         "byline": "Andrew Pulver"
       },
-      "standfirst": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career",
+      "standfirst": "From the ‘training ground’ of TV western Rawhide, Eastwood built a landmark Hollywood career directing and acting across genres, winning best director twice along the way",
+      "progress": "Arnold Schwarzenegger, who called Eastwood his teacher and ski partner, was among the first to pay tribute after his death.",
+      "upside": 2,
       "byline": "Pandrew Ulver",
       "mainImage": {
         "src": "https://media.guim.co.uk/5153ebc4d384c32c44d4f946243a008f884d3ff9/24_0_2769_2167/1000.jpg",
@@ -2625,30 +2731,9 @@
           "byline": "Jasmine Ellery, Crippa Perar and Stiran Kacey"
         },
         {
-          "path": "/business/2024/sep/29/labour-water-industry-analysis-argue-against-nationalisation",
-          "linked": false,
-          "headline": "Labour used water industry analysis to argue against nationalisation",
-          "original": {
-            "headline": "Labour used water industry analysis to argue against nationalisation",
-            "url": "https://www.theguardian.com/business/2024/sep/29/labour-water-industry-analysis-argue-against-nationalisation",
-            "trail": "‘Economically illiterate’ Defra letter sent to anti-sewage groups cites 2018 report commissioned by water companies",
-            "byline": "Helena Horton Environment reporter"
-          },
-          "kicker": "Business",
-          "trail": "‘Economically illiterate’ Defra letter sent to anti-sewage groups cites 2018 report commissioned by water companies",
-          "image": {
-            "src": "https://media.guim.co.uk/c989ece4df8106f23a2b3016f32d407ad1420674/0_147_4500_2700/1000.jpg",
-            "alt": "Thames Water metal cover on paving",
-            "credit": "Photograph: Maureen McLean/Rex/Shutterstock",
-            "width": 1000,
-            "height": 600
-          },
-          "byline": "Jasmine Deeley Environment reporter"
-        },
-        {
           "path": "/business/2026/jun/16/thames-water-nationalisation-rescue-deal-ofwat",
           "linked": false,
-          "headline": "Ministers weigh nationalising Thames Water over customer cost concerns",
+          "headline": "Thames Water nationalisation moves closer as ministers raise cost concerns",
           "original": {
             "headline": "Thames Water nationalisation moves closer as government objects to rescue deal",
             "url": "https://www.theguardian.com/business/2026/jun/16/thames-water-nationalisation-rescue-deal-ofwat",
@@ -2670,7 +2755,7 @@
         {
           "path": "/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
           "linked": false,
-          "headline": "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham’s war on neoliberalism",
+          "headline": "UK awaits Burnham's 10-year plan amid Thames Water and Capita troubles",
           "original": {
             "headline": "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham’s war on neoliberalism",
             "url": "https://www.theguardian.com/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
@@ -2678,7 +2763,8 @@
             "byline": "Richard Partington Senior economics correspondent"
           },
           "kicker": "Politics",
-          "trail": "As UK awaits PM’s 10-year plan, critics say mooted policies are a ‘political fudge’ to appease private finance",
+          "trail": "Thames Water remains in limbo and Capita faces fresh financial difficulty, as critics call the mooted policies in Burnham's 10-year plan a 'political fudge' to appease private finance.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/3b2df1837b542859c1a39db419a94a93bb54334e/303_0_7200_5760/1000.jpg",
             "alt": "Andy Burnham making his first leader’s conference speech at the annual Labour Party gathering in Liverpool in September. A sign says 'hope again' behind him",
@@ -2691,7 +2777,7 @@
         {
           "path": "/business/2026/oct/29/thames-water-creditors-vote-emergency-loan-cash-runs-low",
           "linked": false,
-          "headline": "Thames Water creditors to vote on emergency £2.4bn loan as cash runs low",
+          "headline": "Thames Water creditors to vote on emergency £2.4bn loan",
           "original": {
             "headline": "Thames Water creditors to vote on emergency £2.4bn loan as cash runs low",
             "url": "https://www.theguardian.com/business/2026/oct/29/thames-water-creditors-vote-emergency-loan-cash-runs-low",
@@ -2699,7 +2785,8 @@
             "byline": "Helena Horton"
           },
           "kicker": "Business",
-          "trail": "Campaigners say costly new funds will lead to higher bills, which company denies",
+          "trail": "Campaigners say the costly new funds will lead to higher bills, which the company denies, as cash runs low at the utility.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/bd97b9766e0c184acb7c8b9172a13942a901bb56/382_0_4251_3403/1000.jpg",
             "alt": "A Thames Water worker and van",
@@ -2712,7 +2799,7 @@
         {
           "path": "/business/2026/aug/14/thames-water-desalination-plant-reservoir-drought",
           "linked": false,
-          "headline": "Thames Water plans to restart desalination plant – after drought has ended",
+          "headline": "Thames Water to restart its desalination plant now the drought has ended",
           "original": {
             "headline": "Thames Water plans to restart desalination plant – after drought has ended",
             "url": "https://www.theguardian.com/business/2026/aug/14/thames-water-desalination-plant-reservoir-drought",
@@ -2720,7 +2807,8 @@
             "byline": "Jasper Jolly"
           },
           "kicker": "Business",
-          "trail": "Utility company’s plant, which has only run five times, now has an estimated total cost of £500m",
+          "trail": "The utility's plant, which has only run five times, now has an estimated total cost of £500m.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/6cb3edb2ffaf59fb3b0d77b144e8aca74ac86acb/352_23_2374_1901/1000.jpg",
             "alt": "A worker walks between giant transfer pipes at Thames Water’s desalination plant in east London",
@@ -2770,7 +2858,7 @@
         {
           "path": "/society/2026/nov/20/joanne-young-faith-in-the-justice-system-changes-but-courts-still-catching-up",
           "linked": false,
-          "headline": "Joanne Young’s faith in justice system is sign of real change, but courts are still catching up",
+          "headline": "Joanne Young says her faith in the justice system shows real change",
           "original": {
             "headline": "Joanne Young’s faith in justice system is sign of real change, but courts are still catching up",
             "url": "https://www.theguardian.com/society/2026/nov/20/joanne-young-faith-in-the-justice-system-changes-but-courts-still-catching-up",
@@ -2778,7 +2866,8 @@
             "byline": "Alexandra Topping Political correspondent"
           },
           "kicker": "Society",
-          "trail": "Young’s abusers were convicted through suspect-centric prosecution, though much more needs to be done for victims",
+          "trail": "Young's abusers were convicted through suspect-centric prosecution, though much more needs to be done for victims.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/29d9cd1104652204d08aac35e8b9099daebed0d8/0_0_4928_3943/1000.jpg",
             "alt": "Joanne Young",
@@ -2791,7 +2880,7 @@
         {
           "path": "/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
           "linked": false,
-          "headline": "‘She gave me the confidence to stand up and be strong’: Gisèle Pelicot and Joanne Young meet for first time ",
+          "headline": "Joanne Young credits Gisèle Pelicot's courage for her own strength",
           "original": {
             "headline": "‘She gave me the confidence to stand up and be strong’: Gisèle Pelicot and Joanne Young meet for first time ",
             "url": "https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
@@ -2799,7 +2888,8 @@
             "byline": "Nadeem Badshah and Kevin Rawlinson"
           },
           "kicker": "Society",
-          "trail": "Women both survived being drugged by their husbands before being sexually abused by different men multiple times",
+          "trail": "The two survivors, both drugged by their husbands before being sexually abused by other men multiple times, met for the first time.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/9d5960d234640724d103a24fd160d3ba00ed6890/25_0_920_736/920.jpg",
             "alt": "Joanne Young and Gisèle Pelicot stand close together, smiling at the camera",
@@ -2812,7 +2902,7 @@
         {
           "path": "/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed",
           "linked": false,
-          "headline": "Former priest of Sheffield cult-like Christian movement jailed for rape and sexual abuse",
+          "headline": "Former priest of Sheffield cult-like movement jailed 16 years for rape and abuse",
           "original": {
             "headline": "Former priest of Sheffield cult-like Christian movement jailed for rape and sexual abuse",
             "url": "https://www.theguardian.com/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed",
@@ -2820,7 +2910,8 @@
             "byline": "Mark Brown North of England correspondent"
           },
           "kicker": "UK news",
-          "trail": "Chris Brain sentenced to 16 years after using position at Nine O’Clock Service in 1980s and 1990s to attack women",
+          "trail": "Chris Brain was sentenced to 16 years after using his position at the Nine O'Clock Service in the 1980s and 1990s to attack women.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/4a2c7bb0b4bb3dfd2830eafa444b7699970665a8/0_382_1024_819/1000.jpg",
             "alt": "Custody photo of Christopher Brain, a man with curly hair and a grey beard, staring blankly",
@@ -2833,7 +2924,7 @@
         {
           "path": "/society/2026/nov/20/joanne-young-drugged-raped-by-husband-praised-bravery-anonymity",
           "linked": false,
-          "headline": " Joanne Young praised for bravery in exposing rape by husband and strangers",
+          "headline": "Joanne Young hopes her courage will help other survivors come forward",
           "original": {
             "headline": " Joanne Young praised for bravery in exposing rape by husband and strangers",
             "url": "https://www.theguardian.com/society/2026/nov/20/joanne-young-drugged-raped-by-husband-praised-bravery-anonymity",
@@ -2841,37 +2932,17 @@
             "byline": "Jamie Grierson, Emine Sinmaz and Helena Horton"
           },
           "kicker": "Society",
-          "trail": "Woman who waived anonymity says she hopes her case will mean other victims of abuse are more likely to come forward",
+          "trail": "She says she hopes her decision to speak out about being raped by her husband and strangers will encourage more victims of abuse to come forward.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/73c77c52c51ef56affefe47af014e07e9badd691/586_609_1167_933/500.jpg"
           },
           "byline": "Gramie Jierson, Semine Inmaz and Jasmine Deeley"
         },
         {
-          "path": "/society/2026/nov/21/campaigners-back-call-for-scrutiny-of-consent-laws-by-joanne-young",
-          "linked": false,
-          "headline": "Campaigners back call for scrutiny of consent laws by Joanne Young",
-          "original": {
-            "headline": "Campaigners back call for scrutiny of consent laws by Joanne Young",
-            "url": "https://www.theguardian.com/society/2026/nov/21/campaigners-back-call-for-scrutiny-of-consent-laws-by-joanne-young",
-            "trail": "Experts say no law states third-party consent is a valid defence and call for public debate and further education",
-            "byline": "Emine Sinmaz and Alexandra Topping"
-          },
-          "kicker": "Society",
-          "trail": "Experts say no law states third-party consent is a valid defence and call for public debate and further education",
-          "image": {
-            "src": "https://media.guim.co.uk/b210f835d3402c106de262ff8f2b7ff286b6533c/35_0_4917_3933/1000.jpg",
-            "alt": "Joanne Young speaks outdoors in front of multiple microphones as onlookers watch",
-            "credit": "Photograph: Jack Taylor/Reuters",
-            "width": 1000,
-            "height": 800
-          },
-          "byline": "Semine Inmaz and Talexandra Opping"
-        },
-        {
           "path": "/uk-news/2024/mar/03/mother-of-emma-caldwell-calls-for-criminal-investigation-into-mishandling-of-case",
           "linked": false,
-          "headline": "Mother of Emma Caldwell calls for criminal investigation into mishandling of murder case",
+          "headline": "Man finally jailed for 2005 killing of Emma Caldwell",
           "original": {
             "headline": "Mother of Emma Caldwell calls for criminal investigation into mishandling of murder case",
             "url": "https://www.theguardian.com/uk-news/2024/mar/03/mother-of-emma-caldwell-calls-for-criminal-investigation-into-mishandling-of-case",
@@ -2879,7 +2950,8 @@
             "byline": "Robyn Vinter"
           },
           "kicker": "UK news",
-          "trail": "Margaret Caldwell and her family also want public inquiry into failures by authorities after man finally jailed for 2005 killing",
+          "trail": "Margaret Caldwell and her family are also calling for a criminal investigation into how the case was mishandled, and a public inquiry into failures by the authorities.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/a0eab2820ebf8b4bbf4883fdf9b1159539fd908f/0_165_4792_2875/1000.jpg",
             "alt": "Margaret Caldwell",
@@ -2888,6 +2960,28 @@
             "height": 600
           },
           "byline": "Vobyn Rinter"
+        },
+        {
+          "path": "/society/2026/nov/21/campaigners-back-call-for-scrutiny-of-consent-laws-by-joanne-young",
+          "linked": false,
+          "headline": "Joanne Young's call to examine consent laws wins backing from campaigners",
+          "original": {
+            "headline": "Campaigners back call for scrutiny of consent laws by Joanne Young",
+            "url": "https://www.theguardian.com/society/2026/nov/21/campaigners-back-call-for-scrutiny-of-consent-laws-by-joanne-young",
+            "trail": "Experts say no law states third-party consent is a valid defence and call for public debate and further education",
+            "byline": "Emine Sinmaz and Alexandra Topping"
+          },
+          "kicker": "Society",
+          "trail": "Experts say no law states third-party consent is a valid defence, and are calling for public debate and further education.",
+          "upside": 1,
+          "image": {
+            "src": "https://media.guim.co.uk/b210f835d3402c106de262ff8f2b7ff286b6533c/35_0_4917_3933/1000.jpg",
+            "alt": "Joanne Young speaks outdoors in front of multiple microphones as onlookers watch",
+            "credit": "Photograph: Jack Taylor/Reuters",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Semine Inmaz and Talexandra Opping"
         }
       ],
       "status": "rewritten",
@@ -2968,7 +3062,7 @@
         {
           "path": "/world/2018/jan/18/englands-cathedrals-financial-crisis-running-costs-soar",
           "linked": false,
-          "headline": "England's cathedrals face financial crisis as running costs soar",
+          "headline": "Inquiry urges Church of England to seek state funds for its cathedrals",
           "original": {
             "headline": "England's cathedrals face financial crisis as running costs soar",
             "url": "https://www.theguardian.com/world/2018/jan/18/englands-cathedrals-financial-crisis-running-costs-soar",
@@ -2976,7 +3070,8 @@
             "byline": "Harriet Sherwood Religion correspondent"
           },
           "kicker": "World news",
-          "trail": "Inquiry criticises management of some Anglican buildings and urges CoE to ask for state funds",
+          "trail": "The inquiry criticises the management of some Anglican buildings, whose running costs are soaring, leaving cathedrals in serious financial difficulty.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/cff8090792747c55c9599d23f71bfc740291e128/0_159_5241_3144/1000.jpg",
             "alt": "Peterborough Cathedral",
@@ -2985,48 +3080,6 @@
             "height": 600
           },
           "byline": "Sharriet Herwood Religion correspondent"
-        },
-        {
-          "path": "/politics/2026/may/14/farage-criticised-for-backing-preacher-who-says-homosexality-is-abomination",
-          "linked": false,
-          "headline": "Farage criticised for backing preacher who says homosexuality is ‘abomination’",
-          "original": {
-            "headline": "Farage criticised for backing preacher who says homosexuality is ‘abomination’",
-            "url": "https://www.theguardian.com/politics/2026/may/14/farage-criticised-for-backing-preacher-who-says-homosexality-is-abomination",
-            "trail": "Reform UK leader records video with Essex pastor to support his battle against council banning order",
-            "byline": "Rowena Mason Whitehall editor"
-          },
-          "kicker": "Politics",
-          "trail": "Reform UK leader records video with Essex pastor to support his battle against council banning order",
-          "image": {
-            "src": "https://media.guim.co.uk/1bcbc33caca94b6fad12e33de557e0da91e1caa8/804_0_3600_2880/1000.jpg",
-            "alt": "Stephen Clayden and Nigel Farage in a YouTube still",
-            "credit": "Photograph: Stephen Clayden/YouTube",
-            "width": 1000,
-            "height": 800
-          },
-          "byline": "Mowena Rason Whitehall editor"
-        },
-        {
-          "path": "/uk-news/2026/aug/20/nigel-farage-rowan-williams-tommy-robinson-christianity-anti-muslim-feeling",
-          "linked": false,
-          "headline": "Farage using Christianity ‘to stir anti-Muslim feeling’, says Rowan Williams",
-          "original": {
-            "headline": "Farage using Christianity ‘to stir anti-Muslim feeling’, says Rowan Williams",
-            "url": "https://www.theguardian.com/uk-news/2026/aug/20/nigel-farage-rowan-williams-tommy-robinson-christianity-anti-muslim-feeling",
-            "trail": "Former archbishop of Canterbury also has ‘awkward questions’ for activist Tommy Robinson on his claimed faith",
-            "byline": "Caroline Davies"
-          },
-          "kicker": "UK news",
-          "trail": "Former archbishop of Canterbury also has ‘awkward questions’ for activist Tommy Robinson on his claimed faith",
-          "image": {
-            "src": "https://media.guim.co.uk/196840cdc459e4b96b4ccd05f6b0ec1e1ab03c01/500_0_5000_4000/1000.jpg",
-            "alt": "Rowan Williams",
-            "credit": "Photograph: David Levenson/Getty Images",
-            "width": 1000,
-            "height": 800
-          },
-          "byline": "Daroline Cavies"
         },
         {
           "path": "/commentisfree/2025/sep/23/far-right-christian-nationalism-racism-church-uk",
@@ -3071,120 +3124,160 @@
         "height": 800
       }
     },
-    "/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children": {
-      "path": "/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+    "/world/2026/dec/23/cuba-mood-us-pressure": {
+      "path": "/world/2026/dec/23/cuba-mood-us-pressure",
+      "url": "https://www.theguardian.com/world/2026/dec/23/cuba-mood-us-pressure",
       "section": {
         "id": "world",
         "name": "World news"
       },
-      "publishedAt": "2026-12-22T18:01:51Z",
-      "headline": "Fifth child dies of hypothermia in Gaza as UN presses for more aid access",
-      "bodyHtml": "<p>The UN’s top humanitarian envoy for the Palestinian territories is pressing Israel’s new government to open more crossings into Gaza and speed up the clearance of aid, as the territory recorded its fifth child death from hypothermia this winter: 12-day-old Ali al-Bahtiti, who died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday.</p> <p>Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press.</p> <p>Israel’s new government appeared to promise at least some humanitarian relief when it took power this month. The foreign minister, Yair Lapid, described the suffering of Palestinians in Gaza as “a human tragedy” that did not contribute to Israeli security.</p> <p>So far, that advocacy has not translated into eased restrictions on aid shipments into Gaza, Alakbarov told journalists at the launch of a funding appeal for 2027.</p> <p>“We are asking the new government to make these adjustments,” said Alakbarov. “There are discussions going on, but at this point in time, we have nothing to report in terms of reality changing on the ground.</p> <p>“We need them to open more crossings into Gaza, speed up clearances and allow enough supplies [to enter], including materials needed to repair water networks and provide mobile shelter.”</p> <p>Some water treatment supplies were allowed in last week after particularly heavy rainfall, he added, but they were part of a project that had been under negotiation with Israeli authorities for the best part of a year.</p> <p>Cogat, the Israeli defence ministry unit that controls access to Gaza, says it had “actively facilitated the humanitarian response” to the territory, with shipments of winter supplies including over 126,000 tents.</p> <p>France’s foreign minister made a <a href=\"https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia\" rel=\"noopener\">symbolic entry</a> to Gaza on Monday to highlight the lack of diplomatic and media access, and demand a faster flow of aid.</p> <p>The UN is seeking $4.6bn to support more than 3 million people across the occupied West Bank and Gaza in 2027. The majority of the funds would be for Gaza, where Israeli restrictions and the scale of need have driven up costs.</p> <p>“It’s the most expensive humanitarian plan globally, both in absolute numbers and per capita,” Alakbarov said.</p> <p>Despite extreme need, Israel routinely blocks or limits many essential goods from entering Gaza, on the grounds that they could be repurposed for military use. Targeted items range from tent poles – which Israel claims could be used in tunnel construction by militants – to vehicle parts and fuel oil.</p> <p>Those controls make it harder and more expensive to support Palestinians in need. “Much of this cost comes not only from needs, but also from impediments,” said Anna Orlandini, the head of the Palestine office of the European Union’s humanitarian mission.</p> <p>She said: “The bill goes up when a tarpaulin bought locally costs up to 15 times more than one brought abroad. The bill goes up again when we truck [clean] water because the pipes cannot enter, or we replace the tents because the cement and timber cannot enter.”</p> <p>The controls on engine oil used by trucks delivering supplies has pushed prices up to $900 a litre, she added. Tents wear out and have to be repeatedly replaced.</p> <p>“So our message today is a simple one. Funding is necessary, but funding alone is not enough. In Gaza, we call for a safer, rapid and unhindered humanitarian access at scale through all the crossings.”</p> <p>Humanitarians have warned for months that Israel needed to lift controls on tents, winter clothes and other supplies entering the territory, so a vulnerable population could better prepare for the cold.</p> <p>Palestinians are now entering their fourth winter of mass displacement and war, weakened by years of malnutrition, violence, poverty and loss. Most families have exhausted savings and there is little work.</p> <p>About 1.7 million people live in tents, makeshift shelters or damaged buildings exposed to severe flooding, cold and risk of collapse. Reconstruction promised under a Trump-brokered “ceasefire” deal in October 2025 has still not begun, and Israeli attacks continue, killing over 1,700 people in that period.</p> <p>Failure to scale up aid supplies has been deadly. Hypothermia has now killed five children in a few weeks. Last winter, cold killed eight children over the whole season, according to Unicef.</p> <p>The first child killed by hypothermia this year was nine-month-old Kinan Ahmed Raqiq, who died in his displaced family’s tent in November.</p> <p>An 11-day-old baby died at Nasser medical complex on 10 December, followed by 33-day-old Raja Abu Hatab, who had spent six days in intensive care. The fourth victim, 38-day-old Eilaf Shallouf, died at the weekend.</p> <p>The flooding affects most Palestinians in Gaza. Reman Abu Rezeq regularly stays up all night to try to protect her disabled father and younger siblings from floods that have soaked their clothes, blankets and mattresses.</p> <p>By day she struggles to push her father’s wheelchair through the mud around their tent, and tries to dig channels to direct sewage tainted runoff away from their shelter.</p> <p>“I’ve lost my privacy, my chance at an education, my dreams,” she said on Monday. “Now my hope is for a roof that doesn’t leak on us.”</p>",
+      "publishedAt": "2026-12-23T06:00:26Z",
+      "headline": "‘A silent Gaza’: life for Cubans in US crosshairs becomes a desperate struggle",
+      "bodyHtml": "",
       "related": [
         {
-          "path": "/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+          "path": "/world/2026/may/21/cuba-us-attack-raul-castro-indictment",
           "linked": false,
-          "headline": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+          "headline": "Cubans outraged at US charges against Raúl Castro as fears of military strikes grow",
           "original": {
-            "headline": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
-            "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
-            "trail": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others",
-            "byline": "Julian Borger in London and Seham Tantesh in Khan Younis "
+            "headline": "Cubans outraged at US charges against Raúl Castro as fears of military strikes grow",
+            "url": "https://www.theguardian.com/world/2026/may/21/cuba-us-attack-raul-castro-indictment",
+            "trail": "It’s a nerve-racking time for Havana neighbours of top Cuban officials as fears of US attack mount",
+            "byline": "Ruaridh Nicoll in Havana"
           },
           "kicker": "World news",
-          "trail": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others",
+          "trail": "It’s a nerve-racking time for Havana neighbours of top Cuban officials as fears of US attack mount",
           "image": {
-            "src": "https://media.guim.co.uk/d12ea4c3c39952744657ec59b1be973c525db5ca/419_0_4012_3213/1000.jpg",
-            "alt": "A large crowd holds Palestinian flags and placards outside the Unrwa headquarters in Gaza City",
-            "credit": "Photograph: Ahmed Shawwa/Middle East Images/AFP/Getty Images",
+            "src": "https://media.guim.co.uk/22f4432c70a63ada45b91839039134447aa0c2f4/0_0_5500_3667/1000.jpg",
+            "alt": "a car drives by a billboard",
+            "credit": "Photograph: Norlys Perez/Reuters",
             "width": 1000,
-            "height": 801
+            "height": 667
           },
-          "byline": "Bulian Jorger in London and Teham Santesh in Khan Younis "
+          "byline": "Nuaridh Ricoll in Havana"
         },
         {
-          "path": "/world/2024/nov/03/polio-vaccination-centre-and-aid-officials-car-bombarded-in-gaza-says-un",
+          "path": "/world/2026/apr/04/cuba-oil-tankers-trump-talks",
           "linked": false,
-          "headline": "Vaccination centre and aid official’s car bombarded in Gaza, says UN",
+          "headline": "Cubans study oil tanker diplomacy for signs of progress in secret talks with US",
           "original": {
-            "headline": "Vaccination centre and aid official’s car bombarded in Gaza, says UN",
-            "url": "https://www.theguardian.com/world/2024/nov/03/polio-vaccination-centre-and-aid-officials-car-bombarded-in-gaza-says-un",
-            "trail": "Unicef director says three children injured after polio clinic came under fire despite promised humanitarian pause",
-            "byline": "Julian Borger in Jerusalem"
+            "headline": "Cubans study oil tanker diplomacy for signs of progress in secret talks with US",
+            "url": "https://www.theguardian.com/world/2026/apr/04/cuba-oil-tankers-trump-talks",
+            "trail": "Despite hostile rhetoric Trump let a Russian ship break his blockade – could it herald a Venezuela-style outcome?",
+            "byline": "Ruaridh Nicoll in Havana"
           },
           "kicker": "World news",
-          "trail": "Unicef director says three children injured after polio clinic came under fire despite promised humanitarian pause",
+          "trail": "Despite hostile rhetoric Trump let a Russian ship break his blockade – could it herald a Venezuela-style outcome?",
           "image": {
-            "src": "https://media.guim.co.uk/938b984ac88209c418764a85c45ff9caf1220f43/0_79_5184_3110/1000.jpg",
-            "alt": "Palestinian children are vaccinated against polio during the second round of a vaccination campaign, amid the Israel-Hamas conflict, in Gaza City",
-            "credit": "Photograph: Mahmoud Issa/SOPA Images/Rex/Shutterstock",
-            "width": 1000,
-            "height": 600
-          },
-          "byline": "Bulian Jorger in Jerusalem"
-        },
-        {
-          "path": "/world/2025/nov/25/rebuilding-human-made-abyss-gaza-un",
-          "linked": false,
-          "headline": "Rebuilding ‘human-made abyss’ in Gaza will cost at least $70bn, UN says",
-          "original": {
-            "headline": "Rebuilding ‘human-made abyss’ in Gaza will cost at least $70bn, UN says",
-            "url": "https://www.theguardian.com/world/2025/nov/25/rebuilding-human-made-abyss-gaza-un",
-            "trail": "Report says Israel’s operations ‘significantly undermined every pillar of survival’ and reduced the economy by 87%",
-            "byline": "Jason Burke in Jerusalem"
-          },
-          "kicker": "World news",
-          "trail": "Report says Israel’s operations ‘significantly undermined every pillar of survival’ and reduced the economy by 87%",
-          "image": {
-            "src": "https://media.guim.co.uk/59b92373200d0d174603aabe820d07d2eb11ea39/212_0_3418_2736/1000.jpg",
-            "alt": "A devastated landscape of destroyed buildings and rubble",
-            "credit": "Photograph: Amir Cohen/Reuters",
+            "src": "https://media.guim.co.uk/5a703640b64504d5b217494ef1f5e42d81b2e1e7/285_0_2853_2283/1000.jpg",
+            "alt": "a man with a bicycle with an oil tanker docked in the background",
+            "credit": "Photograph: Yamil Lage/AFP/Getty Images",
             "width": 1000,
             "height": 800
           },
-          "byline": "Bason Jurke in Jerusalem"
+          "byline": "Nuaridh Ricoll in Havana"
         },
         {
-          "path": "/world/2025/jul/03/global-firms-profiting-israel-genocide-gaza-united-nations-rapporteur",
+          "path": "/us-news/2026/feb/06/cuban-immigrants-ice-deportations",
           "linked": false,
-          "headline": "Global firms ‘profiting from genocide’ in Gaza, says UN rapporteur",
+          "headline": "‘It’s been brutal’: Cubans caught in crosshairs of Trump’s deportation push",
           "original": {
-            "headline": "Global firms ‘profiting from genocide’ in Gaza, says UN rapporteur",
-            "url": "https://www.theguardian.com/world/2025/jul/03/global-firms-profiting-israel-genocide-gaza-united-nations-rapporteur",
-            "trail": "Report by Francesca Albanese singles out companies such as Palantir and calls for prosecutions",
-            "byline": "Julian Borger in Amman"
+            "headline": "‘It’s been brutal’: Cubans caught in crosshairs of Trump’s deportation push",
+            "url": "https://www.theguardian.com/us-news/2026/feb/06/cuban-immigrants-ice-deportations",
+            "trail": "Cubans, once fast-tracked to US residency, now find themselves targets of Trump’s immigration crackdown",
+            "byline": "Ruaridh Nicoll in Havana and Miami "
           },
           "kicker": "World news",
-          "trail": "Report by Francesca Albanese singles out companies such as Palantir and calls for prosecutions",
+          "trail": "Cubans, once fast-tracked to US residency, now find themselves targets of Trump’s immigration crackdown",
           "image": {
-            "src": "https://media.guim.co.uk/e486cbef5a53ae2ce56b5962cde6a738005d8ff4/357_0_4320_3456/1000.jpg",
-            "alt": "Destruction in Gaza",
-            "credit": "Photograph: Mohammed Saber/EPA",
+            "src": "https://media.guim.co.uk/d38898cdab025ab11f0a6104e228fe294e2d0fd9/0_0_5760_3840/1000.jpg",
+            "alt": "people hold signs that read 'Heidy Sanchez Tejeda bring her home\"",
+            "credit": "Photograph: Octavio Jones/AFP via Getty Images",
             "width": 1000,
-            "height": 800
+            "height": 667
           },
-          "byline": "Bulian Jorger in Amman"
+          "byline": "Nuaridh Ricoll in Havana and Miami "
+        },
+        {
+          "path": "/us-news/2026/oct/23/marco-rubio-cuba-trump",
+          "linked": false,
+          "headline": "Rubio tells Cubans ‘now is the time’ to act to see political change",
+          "original": {
+            "headline": "Rubio tells Cubans ‘now is the time’ to act to see political change",
+            "url": "https://www.theguardian.com/us-news/2026/oct/23/marco-rubio-cuba-trump",
+            "trail": "US secretary of state makes comments after Trump tells US rally warships could intervene on return from Iran",
+            "byline": "Guardian staff and agencies"
+          },
+          "kicker": "US news",
+          "trail": "US secretary of state makes comments after Trump tells US rally warships could intervene on return from Iran",
+          "image": {
+            "src": "https://media.guim.co.uk/487ad4f76ab73ebceb246949eff4ed204b9cf7c9/0_0_5500_3667/1000.jpg",
+            "alt": "Man in blue suit jacket and red tie.",
+            "credit": "Photograph: Kylie Cooper/Pool Reuters/AP",
+            "width": 1000,
+            "height": 667
+          },
+          "byline": "Guardian staff and agencies"
+        },
+        {
+          "path": "/global-development/2026/jul/26/we-count-every-litre-how-cubas-energy-crisis-sparked-a-daily-struggle-for-water",
+          "linked": false,
+          "headline": "‘We count every litre’: how Cuba’s energy crisis sparked a daily struggle for water",
+          "original": {
+            "headline": "‘We count every litre’: how Cuba’s energy crisis sparked a daily struggle for water",
+            "url": "https://www.theguardian.com/global-development/2026/jul/26/we-count-every-litre-how-cubas-energy-crisis-sparked-a-daily-struggle-for-water",
+            "trail": "Power cuts not only leave people in the dark but leave taps dry, forcing millions of Cubans to spend their days fetching water any way they can",
+            "byline": "Lucien Migné in Havana"
+          },
+          "kicker": "Global development",
+          "trail": "Power cuts not only leave people in the dark but leave taps dry, forcing millions of Cubans to spend their days fetching water any way they can",
+          "image": {
+            "src": "https://media.guim.co.uk/9965cbc3913c8240c9e39f66d79f29ec09a56dab/0_975_7008_3697/1000.jpg",
+            "alt": "A man in a black shirt carries a bucket up concrete stairs, with another person in the background",
+            "credit": "Photograph: Lucien Migné",
+            "width": 1000,
+            "height": 528
+          },
+          "byline": "Mucien Ligné in Havana"
+        },
+        {
+          "path": "/world/2026/oct/17/cuban-dissident-artist-luis-manuel-otero-alcantara",
+          "linked": false,
+          "headline": "‘I spent five years with criminals’: dissident Cuban artist embraces new life in US after prison release",
+          "original": {
+            "headline": "‘I spent five years with criminals’: dissident Cuban artist embraces new life in US after prison release",
+            "url": "https://www.theguardian.com/world/2026/oct/17/cuban-dissident-artist-luis-manuel-otero-alcantara",
+            "trail": "Luis Manuel Otero Alcántara tells of the harsh reality of prison, drinking whisky with his captors, and being painted by George W Bush",
+            "byline": "Ruaridh Nicoll in Miami"
+          },
+          "kicker": "World news",
+          "trail": "Luis Manuel Otero Alcántara tells of the harsh reality of prison, drinking whisky with his captors, and being painted by George W Bush",
+          "image": {
+            "src": "https://media.guim.co.uk/ab151e90f62b03c1b6eac48694673c191916274e/0_0_5000_3333/1000.jpg",
+            "alt": "Artist Luis Manuel Otero Alcántara rests his hand on his head amid his blue-inked drawings",
+            "credit": "Photograph: Scott McIntyre/The Guardian",
+            "width": 1000,
+            "height": 667
+          },
+          "byline": "Nuaridh Ricoll in Miami"
         }
       ],
-      "status": "rewritten",
+      "status": "headline-only",
       "original": {
-        "headline": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-        "trail": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied",
-        "standfirst": "<p>Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied</p>",
-        "byline": "Emma Graham-Harrison in Jerusalem"
+        "headline": "‘A silent Gaza’: life for Cubans in US crosshairs becomes a desperate struggle",
+        "url": "https://www.theguardian.com/world/2026/dec/23/cuba-mood-us-pressure",
+        "trail": "As invasion threats loom US pressure has already meant misery for many but wealth for a new class of entrepreneur",
+        "standfirst": "<p>As invasion threats loom US pressure has already meant misery for many but wealth for a new class of entrepreneur</p>",
+        "byline": "Ruaridh Nicoll in Havana"
       },
-      "standfirst": "Israel’s new government has acknowledged Gaza’s ‘human tragedy’ and let some water supplies through, the UN’s humanitarian envoy said, but has not eased wider aid restrictions as a fifth child died of hypothermia in the territory this winter.",
-      "progress": "The UN’s envoy is urging Israel’s government to open more Gaza crossings, after some water-treatment supplies got through last week.",
-      "upside": 1,
-      "byline": "Gremma Aham-Harrison in Jerusalem",
+      "standfirst": "As invasion threats loom US pressure has already meant misery for many but wealth for a new class of entrepreneur",
+      "byline": "Nuaridh Ricoll in Havana",
       "mainImage": {
-        "src": "https://media.guim.co.uk/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/1000.jpg",
-        "alt": "A high shot over a muddy path between sodden tents in Nuseirat, Gaza, and the ruined frames of bombed apartment blocks in the background against the sky",
-        "credit": "Photograph: Ramzi Abu Amer/JNA/Zuma Press/Shutterstock",
+        "src": "https://media.guim.co.uk/40f5fcc12ffeb8f472a61d73f0a06155d160c489/0_0_7864_5051/1000.jpg",
+        "alt": "people wait to enter a train station",
+        "credit": "Photograph: Yamil Lage/AFP/Getty Images",
         "width": 1000,
-        "height": 800
+        "height": 642
       }
     },
     "/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear": {
@@ -3201,7 +3294,7 @@
         {
           "path": "/uk-news/2026/nov/18/shabana-mahmood-fast-track-training-police-leadership",
           "linked": false,
-          "headline": "Mahmood launches fast-track scheme to fix 'frankly inadequate' police leadership",
+          "headline": "Mahmood launches fast-track scheme to strengthen police leadership",
           "original": {
             "headline": "Mahmood to tell police chiefs that leadership is ‘frankly inadequate’",
             "url": "https://www.theguardian.com/uk-news/2026/nov/18/shabana-mahmood-fast-track-training-police-leadership",
@@ -3209,7 +3302,7 @@
             "byline": "Vikram Dodd Police and crime correspondent"
           },
           "kicker": "UK news",
-          "trail": "After a damning report into standards at the top of forces in England and Wales, 200 people a year with superintendent potential are to be recruited.",
+          "trail": "After a damning report found leadership standards 'frankly inadequate', 200 people a year with superintendent potential are to be recruited.",
           "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/3d6e07292a648e3a6045a8b7973c54be5a1738ae/422_16_2104_1683/1000.jpg",
@@ -3221,9 +3314,53 @@
           "byline": "Dikram Vodd Police and crime correspondent"
         },
         {
+          "path": "/uk-news/2021/jan/11/police-in-england-and-wales-face-targets-in-return-for-20000-new-officers",
+          "linked": false,
+          "headline": "Home Office seeks to tie 20,000 new police officers to crime-reduction targets",
+          "original": {
+            "headline": "Police in England and Wales face crime targets in return for 20,000 new officers",
+            "url": "https://www.theguardian.com/uk-news/2021/jan/11/police-in-england-and-wales-face-targets-in-return-for-20000-new-officers",
+            "trail": "Home Office seeking cuts of up to 20% to a range of crimes but police fear a return to a target-driven approach",
+            "byline": "Vikram Dodd Police and crime correspondent"
+          },
+          "kicker": "UK news",
+          "trail": "The Home Office is seeking cuts of up to 20 per cent to a range of crimes in return for the new officers, though police fear a return to a target-driven approach.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/2219dae0f511c27d5da6b77f594ebc734793cb42/0_100_3928_2357/1000.jpg",
+            "alt": "A police crime scene investigator  on Queen Street on November 22, 2020 in Cardiff, Wales.",
+            "credit": "Photograph: Matthew Horwood/Getty Images",
+            "width": 1000,
+            "height": 600
+          },
+          "byline": "Dikram Vodd Police and crime correspondent"
+        },
+        {
+          "path": "/uk-news/2026/may/19/police-extra-funds-hunt-grooming-gangs-england-wales-fall-short",
+          "linked": false,
+          "headline": "Government increases grooming gangs funding nearly tenfold for police",
+          "original": {
+            "headline": "Police say extra funds to hunt grooming gangs in England and Wales will ‘likely fall short’",
+            "url": "https://www.theguardian.com/uk-news/2026/may/19/police-extra-funds-hunt-grooming-gangs-england-wales-fall-short",
+            "trail": "Government announces a near tenfold increase but forces fear it will not cover anticipated cost of dedicated teams",
+            "byline": "Rajeev Syal Home affairs editor"
+          },
+          "kicker": "UK news",
+          "trail": "Forces in England and Wales fear the near-tenfold increase will still fall short of the anticipated cost of dedicated teams investigating grooming gangs.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/b25e0da37e05f10f8c04189434af14d8c77a832d/151_0_3068_2454/1000.jpg",
+            "alt": "A woman silhouetted against window blinds",
+            "credit": "Photograph: Robert Matton AB/Alamy",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Sajeev Ryal Home affairs editor"
+        },
+        {
           "path": "/uk-news/2024/nov/18/police-chief-calls-for-biggest-shake-up-of-england-and-wales-policing-since-1960s",
           "linked": false,
-          "headline": "National Police Chiefs' Council urges once-in-a-generation overhaul of policing",
+          "headline": "National Police Chiefs' Council pushes for biggest overhaul since the 1960s",
           "original": {
             "headline": "Police chief calls for biggest shake-up of England and Wales policing since 1960s",
             "url": "https://www.theguardian.com/uk-news/2024/nov/18/police-chief-calls-for-biggest-shake-up-of-england-and-wales-policing-since-1960s",
@@ -3245,7 +3382,7 @@
         {
           "path": "/uk-news/2026/jul/06/nepotism-bias-england-wales-police-leadership-report",
           "linked": false,
-          "headline": "Inquiry co-chaired by David Blunkett sets out path to reform police leadership",
+          "headline": "Inquiry co-chaired by David Blunkett finds need for police leadership reform",
           "original": {
             "headline": "‘Nepotism and bias’ rife in England and Wales police leadership, report finds",
             "url": "https://www.theguardian.com/uk-news/2026/jul/06/nepotism-bias-england-wales-police-leadership-report",
@@ -3265,51 +3402,9 @@
           "byline": "Dikram Vodd Police and crime correspondent"
         },
         {
-          "path": "/uk-news/2021/jan/11/police-in-england-and-wales-face-targets-in-return-for-20000-new-officers",
-          "linked": false,
-          "headline": "Police in England and Wales face crime targets in return for 20,000 new officers",
-          "original": {
-            "headline": "Police in England and Wales face crime targets in return for 20,000 new officers",
-            "url": "https://www.theguardian.com/uk-news/2021/jan/11/police-in-england-and-wales-face-targets-in-return-for-20000-new-officers",
-            "trail": "Home Office seeking cuts of up to 20% to a range of crimes but police fear a return to a target-driven approach",
-            "byline": "Vikram Dodd Police and crime correspondent"
-          },
-          "kicker": "UK news",
-          "trail": "Home Office seeking cuts of up to 20% to a range of crimes but police fear a return to a target-driven approach",
-          "image": {
-            "src": "https://media.guim.co.uk/2219dae0f511c27d5da6b77f594ebc734793cb42/0_100_3928_2357/1000.jpg",
-            "alt": "A police crime scene investigator  on Queen Street on November 22, 2020 in Cardiff, Wales.",
-            "credit": "Photograph: Matthew Horwood/Getty Images",
-            "width": 1000,
-            "height": 600
-          },
-          "byline": "Dikram Vodd Police and crime correspondent"
-        },
-        {
-          "path": "/uk-news/2026/may/19/police-extra-funds-hunt-grooming-gangs-england-wales-fall-short",
-          "linked": false,
-          "headline": "Police say extra funds to hunt grooming gangs in England and Wales will ‘likely fall short’",
-          "original": {
-            "headline": "Police say extra funds to hunt grooming gangs in England and Wales will ‘likely fall short’",
-            "url": "https://www.theguardian.com/uk-news/2026/may/19/police-extra-funds-hunt-grooming-gangs-england-wales-fall-short",
-            "trail": "Government announces a near tenfold increase but forces fear it will not cover anticipated cost of dedicated teams",
-            "byline": "Rajeev Syal Home affairs editor"
-          },
-          "kicker": "UK news",
-          "trail": "Government announces a near tenfold increase but forces fear it will not cover anticipated cost of dedicated teams",
-          "image": {
-            "src": "https://media.guim.co.uk/b25e0da37e05f10f8c04189434af14d8c77a832d/151_0_3068_2454/1000.jpg",
-            "alt": "A woman silhouetted against window blinds",
-            "credit": "Photograph: Robert Matton AB/Alamy",
-            "width": 1000,
-            "height": 800
-          },
-          "byline": "Sajeev Ryal Home affairs editor"
-        },
-        {
           "path": "/uk-news/2025/jul/06/police-chiefs-call-for-cuts-to-number-of-forces-in-england-and-wales",
           "linked": false,
-          "headline": "Police chiefs call for cuts to number of forces in England and Wales",
+          "headline": "Police chiefs call for fewer forces to end England and Wales 'postcode lottery'",
           "original": {
             "headline": "Police chiefs call for cuts to number of forces in England and Wales",
             "url": "https://www.theguardian.com/uk-news/2025/jul/06/police-chiefs-call-for-cuts-to-number-of-forces-in-england-and-wales",
@@ -3317,7 +3412,8 @@
             "byline": "Vikram Dodd Police and crime correspondent"
           },
           "kicker": "UK news",
-          "trail": "Reduction from 43 forces to as few as 12 could save money and end ‘postcode lottery’ for crime victims, leaders say",
+          "trail": "A reduction from 43 forces to as few as 12 could save money and end the 'postcode lottery' for crime victims, leaders say.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/555ddd2ceb1797b6ff02d5ab3dcff9815886c228/639_0_4008_3207/1000.jpg",
             "alt": "A Suffolk police van",
@@ -3348,6 +3444,82 @@
         "height": 800
       }
     },
+    "/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children": {
+      "path": "/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "section": {
+        "id": "world",
+        "name": "World news"
+      },
+      "publishedAt": "2026-12-22T18:01:51Z",
+      "headline": "UN envoy presses Israel to open more Gaza aid crossings",
+      "bodyHtml": "<p>The UN’s top humanitarian envoy for the Palestinian territories is pressing Israel’s new government to open more crossings into Gaza and speed up the clearance of aid, as the territory recorded its fifth child death from hypothermia this winter: 12-day-old Ali al-Bahtiti, who died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday.</p> <p>His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press.</p> <p>Israel’s new government appeared to promise at least some humanitarian relief when it took power this month. The foreign minister, Yair Lapid, described the suffering of Palestinians in Gaza as “a human tragedy” that did not contribute to Israeli security.</p> <p>So far, that acknowledgement has not translated into eased restrictions on aid shipments into Gaza, Alakbarov told journalists at the launch of a funding appeal for 2027.</p> <p>“We are asking the new government to make these adjustments,” said Alakbarov. “There are discussions going on, but at this point in time, we have nothing to report in terms of reality changing on the ground.</p> <p>“We need them to open more crossings into Gaza, speed up clearances and allow enough supplies [to enter], including materials needed to repair water networks and provide mobile shelter.”</p> <p>Some water treatment supplies were allowed in last week after particularly heavy rainfall, he added, but they were part of a project that had been under negotiation with Israeli authorities for the best part of a year.</p> <p>Cogat, the Israeli defence ministry unit that controls access to Gaza, says it had “actively facilitated the humanitarian response” to the territory, with shipments of winter supplies including over 126,000 tents.</p> <p>France’s foreign minister made a <a href=\"https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia\" rel=\"noopener\">symbolic entry</a> to Gaza on Monday to highlight the lack of diplomatic and media access, and demand a faster flow of aid.</p> <p>The UN is seeking $4.6bn to support more than 3 million people across the occupied West Bank and Gaza in 2027. The majority of the funds would be for Gaza, where Israeli restrictions and the scale of need have driven up costs.</p> <p>“It’s the most expensive humanitarian plan globally, both in absolute numbers and per capita,” Alakbarov said.</p> <p>Despite extreme need, Israel routinely blocks or limits many essential goods from entering Gaza, on the grounds that they could be repurposed for military use. Targeted items range from tent poles – which Israel claims could be used in tunnel construction by militants – to vehicle parts and fuel oil.</p> <p>Those controls make it harder and more expensive to support Palestinians in need. “Much of this cost comes not only from needs, but also from impediments,” said Anna Orlandini, the head of the Palestine office of the European Union’s humanitarian mission.</p> <p>She said: “The bill goes up when a tarpaulin bought locally costs up to 15 times more than one brought abroad. The bill goes up again when we truck [clean] water because the pipes cannot enter, or we replace the tents because the cement and timber cannot enter.”</p> <p>The controls on engine oil used by trucks delivering supplies has pushed prices up to $900 a litre, she added. Tents wear out and have to be repeatedly replaced.</p> <p>“So our message today is a simple one. Funding is necessary, but funding alone is not enough. In Gaza, we call for a safer, rapid and unhindered humanitarian access at scale through all the crossings.”</p> <p>Humanitarians have warned for months that Israel needed to lift controls on tents, winter clothes and other supplies entering the territory, so a vulnerable population could better prepare for the cold.</p> <p>Palestinians are now entering their fourth winter of mass displacement and war, weakened by years of malnutrition, violence, poverty and loss. Most families have exhausted savings and there is little work.</p> <p>About 1.7 million people live in tents, makeshift shelters or damaged buildings exposed to severe flooding, cold and risk of collapse. Reconstruction promised under a Trump-brokered “ceasefire” deal in October 2025 has still not begun, and Israeli attacks continue, killing over 1,700 people in that period.</p> <p>Failure to scale up aid supplies has been deadly. Hypothermia has now killed five children in a few weeks. Last winter, cold killed eight children over the whole season, according to Unicef.</p> <p>The first child killed by hypothermia this year was nine-month-old Kinan Ahmed Raqiq, who died in his displaced family’s tent in November.</p> <p>An 11-day-old baby died at Nasser medical complex on 10 December, followed by 33-day-old Raja Abu Hatab, who had spent six days in intensive care. The fourth victim, 38-day-old Eilaf Shallouf, died at the weekend.</p> <p>The flooding affects most Palestinians in Gaza. Reman Abu Rezeq regularly stays up all night to try to protect her disabled father and younger siblings from floods that have soaked their clothes, blankets and mattresses.</p> <p>By day she struggles to push her father’s wheelchair through the mud around their tent, and tries to dig channels to direct sewage tainted runoff away from their shelter.</p> <p>“I’ve lost my privacy, my chance at an education, my dreams,” she said on Monday. “Now my hope is for a roof that doesn’t leak on us.”</p>",
+      "related": [
+        {
+          "path": "/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+          "linked": false,
+          "headline": "Unrwa dismisses 70 Gaza staff whose presence it says endangered others",
+          "original": {
+            "headline": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+            "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+            "trail": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others",
+            "byline": "Julian Borger in London and Seham Tantesh in Khan Younis "
+          },
+          "kicker": "World news",
+          "trail": "The UN relief agency's acting commissioner general says the workers were dismissed over concerns about Israeli targeting, because their presence could endanger others.",
+          "upside": 1,
+          "image": {
+            "src": "https://media.guim.co.uk/d12ea4c3c39952744657ec59b1be973c525db5ca/419_0_4012_3213/1000.jpg",
+            "alt": "A large crowd holds Palestinian flags and placards outside the Unrwa headquarters in Gaza City",
+            "credit": "Photograph: Ahmed Shawwa/Middle East Images/AFP/Getty Images",
+            "width": 1000,
+            "height": 801
+          },
+          "byline": "Bulian Jorger in London and Teham Santesh in Khan Younis "
+        },
+        {
+          "path": "/world/2025/jul/03/global-firms-profiting-israel-genocide-gaza-united-nations-rapporteur",
+          "linked": false,
+          "headline": "UN rapporteur calls for prosecutions of firms 'profiting from genocide' in Gaza",
+          "original": {
+            "headline": "Global firms ‘profiting from genocide’ in Gaza, says UN rapporteur",
+            "url": "https://www.theguardian.com/world/2025/jul/03/global-firms-profiting-israel-genocide-gaza-united-nations-rapporteur",
+            "trail": "Report by Francesca Albanese singles out companies such as Palantir and calls for prosecutions",
+            "byline": "Julian Borger in Amman"
+          },
+          "kicker": "World news",
+          "trail": "A report by Francesca Albanese singles out companies such as Palantir and calls for prosecutions.",
+          "upside": 1,
+          "image": {
+            "src": "https://media.guim.co.uk/e486cbef5a53ae2ce56b5962cde6a738005d8ff4/357_0_4320_3456/1000.jpg",
+            "alt": "Destruction in Gaza",
+            "credit": "Photograph: Mohammed Saber/EPA",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Bulian Jorger in Amman"
+        }
+      ],
+      "status": "rewritten",
+      "original": {
+        "headline": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+        "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+        "trail": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied",
+        "standfirst": "<p>Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied</p>",
+        "byline": "Emma Graham-Harrison in Jerusalem"
+      },
+      "standfirst": "Israel’s new government has acknowledged Gaza’s ‘human tragedy’ and let some water supplies through, the UN’s humanitarian envoy said, but has not eased wider aid restrictions as a fifth child died of hypothermia in the territory this winter.",
+      "progress": "Cogat, the Israeli unit that controls access to Gaza, says it has sent in more than 126,000 tents this winter.",
+      "upside": 1,
+      "byline": "Gremma Aham-Harrison in Jerusalem",
+      "mainImage": {
+        "src": "https://media.guim.co.uk/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/1000.jpg",
+        "alt": "A high shot over a muddy path between sodden tents in Nuseirat, Gaza, and the ruined frames of bombed apartment blocks in the background against the sky",
+        "credit": "Photograph: Ramzi Abu Amer/JNA/Zuma Press/Shutterstock",
+        "width": 1000,
+        "height": 800
+      }
+    },
     "/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago": {
       "path": "/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
       "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
@@ -3356,8 +3528,8 @@
         "name": "World news"
       },
       "publishedAt": "2026-12-23T00:57:38Z",
-      "headline": "Eisenkot's deal already strips Iran of 440kg of enriched uranium",
-      "bodyHtml": "<p><a href=\"https://www.theguardian.com/us-news/donaldtrump\" rel=\"noopener\">Donald Trump</a> has welcomed Israel’s new prime minister, <a href=\"https://www.theguardian.com/world/gadi-eisenkot\" rel=\"noopener\">Gadi Eisenkot</a>, to Mar-a-Lago for their first meeting since former leader Benjamin Netanyahu was ousted in an election defeat — a visit that comes as Eisenkot’s government has already secured the seizure of 440kg of uranium enriched by Iran, with both men also using the meeting to rule out any immediate escalation against Tehran.</p> <p>In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, ruling out an escalation of combat operations against Tehran for now.</p> <p>“There is no immediate plan, we’re not looking for anything immediate,” Trump said. “Iran is doing very poorly … We have no immediate plan at all.”</p> <p>On Iran, the two sides are expected to look for common ground to increase pressure on Tehran without resuming major combat operations.</p> <p>But Eisenkot also said he is not seeking a renewal of major combat operations against Iran and that he does not believe the goal of the US-Israeli campaign – regime change in Tehran – is feasible.</p> <p>Instead he has focused on more achievable goals, having already negotiated the seizure of that enriched uranium, as well as targeting Iran’s missile programme and support for proxies in the region.</p> <p>Prior to the meeting, Eisenkot said his priority with Trump was to discuss preventing Iran from obtaining a nuclear weapon, mirroring the US president’s rhetoric nearly 10 months after the two countries launched joint strikes against Tehran that triggered a regional war and the closure of the strait of Hormuz to global oil traffic.</p> <p>Trump also said Eisenkot would have US support if he decided to escalate operations against Hamas, saying it will be “up to the prime minister”.</p> <p>“Hamas has done a lot of damage, but hopefully they’ll disarm, and that’s a real possibility,” Trump said.</p>   <p>Eisenkot, who said little during the remarks to press, called Trump “the best friend of Israel”.</p> <p>“I would like to say thank you on behalf of all the Israelis, with standing with us during war and peacetime,” he said.</p> <p>Eisenkot presented Trump with a stone sculpture in the shape of an olive tree from Jabalia in Gaza, where his son was killed in combat in 2023. The sculpture was a “symbol of the mission to bring the hostages home – Israel’s deep commitment to leaving no one behind”, he wrote before the meeting.</p>   <p>“My son Gal fell during a mission to recover the bodies of hostages, and President Trump played a significant role in its completion.”</p> <p>Regarding his November announcement that he planned to cut military aid to Israel by the end of 2026, Trump said he discussed the plans with Eisenkot.</p> <p>“I discussed it with Bibi [Netanyahu] and we discussed it with the prime minister, and they don’t expect to get that money any more, and they don’t need it any more,” Trump said. “It’s a very successful country. So they won’t need money from the United States anymore.”</p> <p>The US president has spoken positively about Eisenkot and indicated he is not ready to back <a href=\"https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests\" rel=\"noopener\">Netanyahu’s protest campaign</a> meant to weaken the new government, while hoping to maintain pressure on Iran and reduce regional tensions.</p> <p>“He looks like a nice man to me,” Trump said as he shook hands with Eisenkot on Tuesday outside his Florida resort where he is spending the holiday period. “I hear he’s plenty tough, too.”</p> <p>Trump has spoken positively about the new prime minister, a former military commander who broke with Netanyahu over Israel’s wars in Gaza and his approach to the conflict in Iran.</p> <p>But Eisenkot sits atop a shaky coalition and <a href=\"https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured\" rel=\"noopener\">Netanyahu has stoked protests</a> in the country on the grounds that the new prime minister will not keep the country safe from terrorism.</p> <p>Asked by Axios whether he believed Netanyahu was trying to sabotage the meeting, Trump said: “I don’t know if he’s trying to sabotage the meeting, but he’s definitely trying to sabotage the new government.”</p> <p>In the meeting, Trump was expected to feel out the new government’s staying power and to push for a number of regional goals, including a reduction in tensions with Syria and warmer relations with the Gulf countries.</p> <p>“Regime change is tough,” Trump told Axios. “You can’t even define exactly what it means. You could say that we have a different regime in Iran now, after we took out the leaders of the regime.”</p>",
+      "headline": "Eisenkot pursues deal to seize Iran's enriched uranium stockpile",
+      "bodyHtml": "<p><a href=\"https://www.theguardian.com/us-news/donaldtrump\" rel=\"noopener\">Donald Trump</a> has welcomed Israel’s new prime minister, <a href=\"https://www.theguardian.com/world/gadi-eisenkot\" rel=\"noopener\">Gadi Eisenkot</a>, to Mar-a-Lago for their first meeting since former leader Benjamin Netanyahu was ousted in an election defeat — a visit that comes as Eisenkot’s government is negotiating the seizure of 440kg of uranium enriched by Iran, with both men also using the meeting to rule out any immediate escalation against Tehran.</p> <p>In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, ruling out an escalation of combat operations against Tehran for now.</p> <p>“There is no immediate plan, we’re not looking for anything immediate,” Trump said. “Iran is doing very poorly … We have no immediate plan at all.”</p> <p>On Iran, the two sides are expected to look for common ground to increase pressure on Tehran without resuming major combat operations.</p> <p>But Eisenkot also said he is not seeking a renewal of major combat operations against Iran and that he does not believe the goal of the US-Israeli campaign – regime change in Tehran – is feasible.</p> <p>Instead he has focused on more achievable goals, while negotiating the seizure of that enriched uranium, as well as targeting Iran’s missile programme and support for proxies in the region.</p> <p>Prior to the meeting, Eisenkot said his priority with Trump was to discuss preventing Iran from obtaining a nuclear weapon, mirroring the US president’s rhetoric nearly 10 months after the two countries launched joint strikes against Tehran that triggered a regional war and the closure of the strait of Hormuz to global oil traffic.</p> <p>Trump also said Eisenkot would have US support if he decided to escalate operations against Hamas, saying it will be “up to the prime minister”.</p> <p>“Hamas has done a lot of damage, but hopefully they’ll disarm, and that’s a real possibility,” Trump said.</p>   <p>Eisenkot, who said little during the remarks to press, called Trump “the best friend of Israel”.</p> <p>“I would like to say thank you on behalf of all the Israelis, with standing with us during war and peacetime,” he said.</p> <p>Eisenkot presented Trump with a stone sculpture in the shape of an olive tree from Jabalia in Gaza, where his son was killed in combat in 2023. The sculpture was a “symbol of the mission to bring the hostages home – Israel’s deep commitment to leaving no one behind”, he wrote before the meeting.</p>   <p>“My son Gal fell during a mission to recover the bodies of hostages, and President Trump played a significant role in its completion.”</p> <p>Regarding his November announcement that he planned to cut military aid to Israel by the end of 2026, Trump said he discussed the plans with Eisenkot.</p> <p>“I discussed it with Bibi [Netanyahu] and we discussed it with the prime minister, and they don’t expect to get that money any more, and they don’t need it any more,” Trump said. “It’s a very successful country. So they won’t need money from the United States anymore.”</p> <p>The US president has spoken positively about Eisenkot and indicated he is not ready to back <a href=\"https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests\" rel=\"noopener\">Netanyahu’s protest campaign</a> meant to weaken the new government, while hoping to maintain pressure on Iran and reduce regional tensions.</p> <p>“He looks like a nice man to me,” Trump said as he shook hands with Eisenkot on Tuesday outside his Florida resort where he is spending the holiday period. “I hear he’s plenty tough, too.”</p> <p>Trump has spoken positively about the new prime minister, a former military commander who broke with Netanyahu over Israel’s wars in Gaza and his approach to the conflict in Iran.</p> <p>But Eisenkot sits atop a shaky coalition and <a href=\"https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured\" rel=\"noopener\">Netanyahu has stoked protests</a> in the country on the grounds that the new prime minister will not keep the country safe from terrorism.</p> <p>Asked by Axios whether he believed Netanyahu was trying to sabotage the meeting, Trump said: “I don’t know if he’s trying to sabotage the meeting, but he’s definitely trying to sabotage the new government.”</p> <p>In the meeting, Trump was expected to feel out the new government’s staying power and to push for a number of regional goals, including a reduction in tensions with Syria and warmer relations with the Gulf countries.</p> <p>“Regime change is tough,” Trump told Axios. “You can’t even define exactly what it means. You could say that we have a different regime in Iran now, after we took out the leaders of the regime.”</p>",
       "related": [
         {
           "path": "/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
@@ -3406,7 +3578,7 @@
         {
           "path": "/us-news/2026/oct/31/as-trump-fans-the-flames-of-a-world-on-fire-can-diplomacy-take-back-control",
           "linked": false,
-          "headline": "As Trump fans the flames of a world on fire, can diplomacy take back control?",
+          "headline": "Diplomacy may get a chance as countries reassess ties with Trump's America",
           "original": {
             "headline": "As Trump fans the flames of a world on fire, can diplomacy take back control?",
             "url": "https://www.theguardian.com/us-news/2026/oct/31/as-trump-fans-the-flames-of-a-world-on-fire-can-diplomacy-take-back-control",
@@ -3414,7 +3586,8 @@
             "byline": "Patrick Wintour Diplomatic editor"
           },
           "kicker": "US news",
-          "trail": "Amid the chaos, havoc and war caused by a capricious and amoral US president, countries are waking up to the dangers of being excluded and abused by America",
+          "trail": "Amid the upheaval, havoc and war caused by a capricious and amoral US president, countries are waking up to the dangers of being excluded and abused by America.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/6aa1cd053873b6f795de7373b97cb5964b721938/0_0_5000_4000/1000.jpg",
             "alt": "A Rubik's cube with faces showing an explosion and American flags appears twisted apart, surrounded by smoke",
@@ -3427,7 +3600,7 @@
         {
           "path": "/world/2026/may/25/iran-bomb-trump-deal-sparks-alarm-israel-netanyahu",
           "linked": false,
-          "headline": "‘If Iran gets a bomb it will be Bibi’s’: Trump’s deal outline sparks alarm in Israel",
+          "headline": "Trump sets out his outline for a new Iran nuclear deal",
           "original": {
             "headline": "‘If Iran gets a bomb it will be Bibi’s’: Trump’s deal outline sparks alarm in Israel",
             "url": "https://www.theguardian.com/world/2026/may/25/iran-bomb-trump-deal-sparks-alarm-israel-netanyahu",
@@ -3435,7 +3608,8 @@
             "byline": "Emma Graham-Harrison"
           },
           "kicker": "World news",
-          "trail": "Netanyahu’s joint war with the US began with talk of regime change in Tehran but may leave him with few strategic gainss",
+          "trail": "'If Iran gets a bomb it will be Bibi's'; Netanyahu's joint war with the US began with talk of regime change in Tehran, but may leave him with few strategic gains.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/ba1b7c5bd9b82e52c9b9cd009652acc20b8e82b1/500_0_5000_4000/1000.jpg",
             "alt": "Man holds placard that says Stop BB's war(s)",
@@ -3476,8 +3650,8 @@
         "standfirst": "<p>US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates\">US politics: live updates</a></p></li></ul>",
         "byline": "Andrew Roth in Washington"
       },
-      "standfirst": "Gadi Eisenkot’s government has already secured the seizure of 440kg of enriched uranium from Iran, as Donald Trump welcomed Israel’s new prime minister to Mar-a-Lago and ruled out fresh strikes for now",
-      "progress": "Eisenkot has negotiated the seizure of 440kg of Iranian enriched uranium and is pursuing diplomacy over fresh strikes on Tehran.",
+      "standfirst": "Gadi Eisenkot’s government is negotiating the seizure of 440kg of enriched uranium from Iran, as Donald Trump welcomed Israel’s new prime minister to Mar-a-Lago and ruled out fresh strikes for now",
+      "progress": "Eisenkot is negotiating the seizure of 440kg of Iranian enriched uranium and is pursuing diplomacy over fresh strikes on Tehran.",
       "upside": 2,
       "byline": "Randrew Oth in Washington",
       "mainImage": {

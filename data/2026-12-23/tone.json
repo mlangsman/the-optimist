@@ -19,5 +19,40 @@
     "field": "trail",
     "severity": "warning",
     "issue": "trail leans on \"crisis\": \"Rape Crisis England & Wales says its hotlines have been inundated with calls after the Joanne Young case, as detectives press on with their investigation.\""
+  },
+  {
+    "path": "/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"warned\": \"Peterborough diocese warned against the filming beforehand, saying the party's use of the church risks distracting from its 'Jesus-centred message at Christmas', but the advert was filmed regardless.\""
+  },
+  {
+    "path": "/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline has the setback as its subject or object (\"risks\"); build it on the upside or score the story honestly and let the front drop it: \"UK risks losing its 'meaningful' stock market, analysts say\""
+  },
+  {
+    "path": "/uk-news/2021/jan/11/police-in-england-and-wales-face-targets-in-return-for-20000-new-officers",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"fear\": \"The Home Office is seeking cuts of up to 20 per cent to a range of crimes in return for the new officers, though police fear a return to a target-driven approach.\""
+  },
+  {
+    "path": "/uk-news/2026/may/19/police-extra-funds-hunt-grooming-gangs-england-wales-fall-short",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"fear\": \"Forces in England and Wales fear the near-tenfold increase will still fall short of the anticipated cost of dedicated teams investigating grooming gangs.\""
+  },
+  {
+    "path": "/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"collapse\": \"Scientists are running a field trial in the Pyrenees to test whether feldspar can boost snow cannon output, aiming to delay the collapse of winter tourism.\""
   }
 ]
