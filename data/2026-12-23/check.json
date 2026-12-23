@@ -1,0 +1,2076 @@
+[
+  {
+    "path": "/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+    "kind": "article",
+    "ok": false,
+    "issues": [
+      "The added line \"Arnold Schwarzenegger and other admirers are honouring Eastwood's legacy, recalling the decades of mentorship he gave\" is not supported by the ORIGINAL: the ORIGINAL quotes only Schwarzenegger describing Eastwood as his personal \"teacher\" and ski partner, not \"other admirers\" recalling \"decades of mentorship\" generally."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline \"UN envoy presses Israel's new government to open Gaza's aid crossings\" is built entirely on a call-for-action, the weakest kind of upside, while the envoy himself is quoted saying \"we have nothing to report in terms of reality changing on the ground\" — this risks implying progress the copy does not support; per the brief's guidance on weak responses, keep the fifth child's hypothermia death more present in the headline, or score the story honestly as a 1."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline \"Trump rules out immediate Iran strikes at first meeting with Eisenkot\" keeps the ORIGINAL's exact subject and angle (\"Trump says 'no immediate plan' for Iran action\"), just reworded — a cosmetic edit (rule 2); build it instead on Eisenkot's negotiated seizure of 440kg of Iranian enriched uranium, a genuine diplomatic achievement the copy reports."
+      ]
+    }
+  },
+  {
+    "path": "/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline \"Tougher rules on water firms move ahead as Treasury flags £4bn balance-sheet question\" still names the £4bn figure in a subordinate clause even though the \"rules move ahead\" upside could carry the whole headline alone (rule 1); move the £4bn balance-sheet question into the trail only."
+      ]
+    }
+  },
+  {
+    "path": "/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline \"More people reach out to rape support hotlines\" weakens the ORIGINAL's \"inundated\" (lines overwhelmed) into a vaguer claim of a modest increase in contact."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline \"Peterborough diocese speaks out after Reform UK films Christmas advert in its church\" makes the diocese's criticism the subject of the headline, which is more negative than the ORIGINAL's own framing and is not built on any upside (rule 2/3); lead instead on the advert's content or the church's stated policy of treating all parties equally, as the matching article does."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline \"12-day-old boy dies in Gaza as blockade still denies aid\" drops the ORIGINAL's attribution (\"UN says ... government still blocking aid\") and states the denial of aid as settled fact rather than as the UN envoy's claim."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline and trail are barely reworded from the ORIGINAL (\"UN says Eisenkot government still blocking aid\" to \"blockade still denies aid\") with no attempt to build on the acknowledgment-of-tragedy upside the copy offers (rule 2); at minimum lead on the envoy's push for more crossings, as the matching article does."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline \"Police force mergers may settle on 20 or more, softer than first planned\" keeps the ORIGINAL's dilution/disappointment framing as its main subject, unlike the matching article's \"biggest police overhaul since the 1960s\" reframe (rule 2); lead on the scale of the merger itself instead."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline \"Trump signals no rush to act on Iran as he welcomes new Israeli PM\" is a cosmetic rewording of the ORIGINAL's \"Trump says 'no immediate plan' for Iran action\" with the same subject (rule 2); lead instead on the US aid talks or Eisenkot's nuclear diplomacy."
+      ]
+    }
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/22/bbc-news-uk-move-london-broadcaster-director-general",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline \"as stars recall he 'always inspired' them\" turns the ORIGINAL's single first-person quote (\"He always inspired me\") into a collective claim attributed to multiple stars, which the ORIGINAL does not support."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline \"How running more than rivals gives Premier League teams the edge\" asserts a causal claim (\"gives ... the edge\") that the ORIGINAL does not make; the ORIGINAL reports only a correlation, hedged with a question mark (\"Miles better?\"), not a causal finding."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite drops the specific fact that Mathias \"took his own life\", replacing it throughout with the vaguer \"son's death\", weakening a significant, specific fact about the manner of death."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Rewrite's trail names the location as 'Semley, Wiltshire', but ORIGINAL only says 'an English village' with no place name given."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/22/the-christmas-i-broke-the-rules-we-announced-our-engagement-then-realised-wed-made-a-terrible-dinner-mistake",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/wellness/2026/dec/22/herbal-tea-healthy",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Headline 'What experts say about the benefits of herbal tea' asserts there are benefits, but ORIGINAL only poses the question 'Are herbal teas actually good for you?' and states a health concern, not a stated benefit."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Headline's 'riotous panto ugly sisters' replaces ORIGINAL's 'ultra-lewd ugly sisters', weakening a specific claim about the show's content (explicitly lewd) into a vaguer one (merely boisterous)."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Trail's 'others say a new HBO Max series could draw them back in' states as settled fact, attributed to unnamed 'others', what ORIGINAL only poses as an open question: 'will a new HBO Max series reel them back in?'"
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/22/the-best-year-fashion-1997-cool-britannia-fendi-baguette-bag",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Trail drops ORIGINAL's specific title 'Guardian lifestyle trends writer' for the generic 'Guardian writer', losing Morwenna Ferrier's stated role."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/22/hard-right-christianity-christmas-tommy-robinson-rupert-lowe",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/22/tour-poultry-farm-chicken-sustainable-environment",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Trail's \"is the only sensible approach\" states Monbiot's view as an absolute, where ORIGINAL has him saying the proverb merely 'seems apt advice to me' — a more modest, hedged claim."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/22/water-industry-abuse-andy-burnham-10-year-plan-rivers-drinking-water-bills",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Headline's 'needs to go further' and trail's 'falls short of what rivers and billpayers need' soften ORIGINAL's claim that the plan 'was a total washout' and 'a cop-out', turning an accusation of total failure into one of mere insufficiency."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Headline \"Burnham's 10-year water plan needs to go further to end industry abuse\" changes Sharkey's argument from 'the plan is a total washout/cop-out' into an endorsement-with-caveat rather than rephrasing it forward (rule 6); the constructive element to build on from ORIGINAL is the hope for 'root-and-branch reform', not a softened verdict on the plan as announced."
+      ]
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Trail's \"she's turning back to handwriting\" assigns the columnist a gender ('she') that is not established anywhere in ORIGINAL."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Trail's 'risks turning scientists into tools of AI' weakens ORIGINAL's definite claim that Anthropic's plan 'turns humans into tools of AI' into a mere possibility."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Trail hedges the columnist's central claim ('risks turning' vs ORIGINAL's 'turns') instead of rephrasing it forward-facing while keeping its force (rule 6); the headline's own forward-facing phrasing ('Science should stay led by humans') shows the stronger claim can be kept."
+      ]
+    }
+  },
+  {
+    "path": "/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Trail adds the condition \"unless ministers engage properly\" as something that would avert the funding problems worsening; ORIGINAL states only that 'recent decisions threaten to make them worse rather than better', with no such conditional."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Added conditional \"unless ministers engage properly\" goes beyond rephrasing the editorial's demand forward (rule 6): it implies a specific fix ORIGINAL does not state, which says only that recent decisions 'threaten to make them worse'."
+      ]
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Headline's \"Argentina's recovery now hinges on decisions made in Washington\" invents a 'recovery' that ORIGINAL does not report; ORIGINAL's subject is 'Javier Milei's recession' and 'the familiar failures of free-market fundamentalism', not a recovery under way."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Headline manufactures an upside ('recovery') ORIGINAL does not supply, reversing the editorial's actual argument that Milei's free-market policies have failed and caused a recession (rule 6); this piece is a dark story that should be left stated plainly, not given invented uplift."
+      ]
+    }
+  },
+  {
+    "path": "/society/2026/dec/22/a-better-deal-for-gen-z-would-be-good-for-us-all",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Rewrite's headline and trail say 'reader writes'/'a reader says' (singular), but ORIGINAL says 'Readers respond' (plural) — the rewrite misstates how many readers' letters are involved."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/22/rural-healthcare-provision-must-improve",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Headline 'Readers call for better healthcare access in rural areas like the Yorkshire Dales' keeps the same subject and angle as ORIGINAL's 'Rural healthcare provision must improve', merely rewording the same demand (rule 2: cosmetic edit)."
+      ]
+    }
+  },
+  {
+    "path": "/society/2026/dec/22/rough-sleepers-may-face-a-new-stigma-as-result-of-andy-burnham-policy",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/22/making-the-whine-flow-at-christmas",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Headline 'Brief letters: party games, new leaves and Chappell Roan' is a list of topics rather than a headline (rule 7), and drops ORIGINAL's pun ('Making the whine flow at Christmas') instead of naming the single strongest idea."
+      ]
+    }
+  },
+  {
+    "path": "/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/science/2026/dec/22/spacex-starship-full-capture",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The progress line's claim that the Met \"are appealing for information to find those responsible\" is not supported by the ORIGINAL, which only states the Met are hunting the killer and gives no detail of a public appeal for information."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line (\"Cleaner cars across the region have driven the ten-year turnaround ... even where levels still exceed WHO guidelines\") just restates the headline and trail with no new fact about who is acting or what is being done, which breaks rule 8 (repeats the headline)."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line (\"A court has held Jenkinson to account, delivering a guilty verdict over the Norfolk incident\") adds nothing beyond the headline (\"Court convicts man of threatening Andrew Mountbatten-Windsor\") -- it is the same fact in different words, breaking rule 8."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Both the headline (\"Burnham steps up push to tackle UK's cost of living challenge\") and the progress line (\"Andy Burnham is working to tackle the cost of living crisis ...\") claim Burnham is taking action, but the ORIGINAL only says the ONS figures underline the challenge 'facing' Burnham -- it reports no push, work or action by him at all."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline and progress line credit Burnham with a response ('steps up push', 'is working to tackle') that the ORIGINAL does not report at all, which breaks rule 8; the ORIGINAL contains no upside to build a headline on, only a bare statement that Burnham faces a political challenge."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2026/dec/22/greens-community-diners-cost-of-living-loneliness",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline and trail say \"Senate Democrats\", but the ORIGINAL as given says only \"Democrats\" calling Hegseth \"to testify before Congress\", without specifying the Senate."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line (\"Senate Democrats have summoned Hegseth to testify, pressing for accountability over the war's conduct\") repeats the headline's actor and action, adding only the vague phrase 'pressing for accountability' with no distinct new fact, which breaks rule 8."
+      ]
+    }
+  },
+  {
+    "path": "/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line (\"The Red Cross has requested a meeting with the administration to discuss the proposed sale\") simply repeats the headline (\"Red Cross seeks meeting with White House over HQ sale plan\") in different words, with no new information, breaking rule 8."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line (\"Campaigners are urging Burnham to intervene on behalf of the jailed media tycoon\") repeats the headline (\"Campaigners press Burnham to act for jailed Hong Kong tycoon Jimmy Lai\") with no new information, breaking rule 8."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's claim of a \"record year for takeovers\" is not supported by the ORIGINAL, which reports only a 58% rise to 19 deals worth at least $1bn -- not that this is a record."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline (\"Demand for UK-listed firms drives record year for takeovers\") recasts the ORIGINAL's warning -- that the exodus of takeovers threatens to leave the UK without a 'meaningful' stock market -- as straightforward good news, with no reported response or action to justify that optimism; this stretches a worrying trend into an upside headline the copy does not support."
+      ]
+    }
+  },
+  {
+    "path": "/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Cosmetic edit: the headline keeps the original's subject and angle (Neso needing more money as costs rise) and only swaps 'cash' for 'funding', which fails rule 2 even though the new words are neutral; no upside is introduced."
+      ]
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The progress line attributes the seizure specifically to 'Council trading standards teams', a detail not in the ORIGINAL, which names only 'council'.",
+      "The progress line says shoppers are urged to choose 'verified high street retailers', but the ORIGINAL only says to buy from 'high street retailers' — 'verified' is invented."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line largely repeats the headline's action (council seizing the toys) and credits a more specific, unsupported response ('trading standards teams', 'verified' retailers) than the ORIGINAL reports, breaking rule 8."
+      ]
+    }
+  },
+  {
+    "path": "/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('A watchdog has reprimanded HMRC, holding the tax office to account for its handling of the breach') simply restates the headline ('Watchdog reprimands HMRC over handling of taxpayer data hack') instead of adding new information, breaking rule 8's bar on repeating the headline."
+      ]
+    }
+  },
+  {
+    "path": "/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Trail says 'our bond only grows stronger', but the ORIGINAL says the connection 'stays as strong as ever' — a steady state, not a claim of ongoing growth.",
+      "Trail's 'three decades' narrows the ORIGINAL's 'more than 30 years' to exactly 30."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/film/2026/dec/23/christmas-classic-its-a-wonderful-life-an-anxiety-inducing-watch-in-2026",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Headline/trail claim the film 'remains a hopeful watch' and 'still shows compassion winning over greed', but the ORIGINAL says it 'is becoming an anxiety-inducing watch' because such humanity and generosity 'feels as unlikely today as lassoing the moon' — the critic's verdict is reversed from anxious/pessimistic to hopeful."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "This is an opinion piece; rule 6 requires keeping the writer's argument, re-phrased forward-facing, not changed. The ORIGINAL's actual argument is that the compassion the film depicts now feels unattainable, making it an anxiety-inducing watch today; the REWRITE inverts this into 'remains a hopeful watch', changing the thesis rather than re-phrasing it."
+      ]
+    }
+  },
+  {
+    "path": "/culture/ng-interactive/2026/dec/22/the-10-best-black-christmas-movies-of-all-time",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Trail says viewers are left 'wondering if it's too late to change career', dropping the word 'not' from the ORIGINAL's 'wondering if it's not too late to change career' — this reverses the meaning from hopeful (there's still time) to resigned (too late)."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Headline ('Fans and activists keep fighting for the spirit of the Christmas No 1 race') and progress line ('Activists and fans continue to champion the tradition against big commercial pushes') recast activists as protectors of the tradition; the ORIGINAL instead frames activists (described as having 'axes to grind') alongside big retailers as part of why 'the magic of this British tradition could be ebbing away' — the opposite of championing it.",
+      "'Fans' as an organised group taking a stance is not stated in the ORIGINAL, which mentions only big retailers and activists."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline and progress line manufacture an upside (fans/activists 'fighting for'/'championing' the tradition) that the copy does not support — the ORIGINAL casts activists' involvement as part of the problem eroding the tradition's magic, not a response to it, so this credits a response the ORIGINAL does not report."
+      ]
+    }
+  },
+  {
+    "path": "/music/2026/dec/21/frankie-valli-four-seasons-tribute",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/books/2026/dec/22/the-adventures-of-natsuko-by-yukio-mishima-review-everything-about-the-japanese-greats-early-novel-is-a-surprise",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/books/2026/dec/22/wilderness-songs-by-justin-anderson-review-a-guide-to-the-music-of-nature",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/books/2026/dec/21/the-absent-woman-by-eve-sneider-review-who-was-janet-malcolm",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/books/2026/dec/21/solace-in-winter-by-mary-lawson-review-the-canadian-elizabeth-strout",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Headline quote '\"amazing\" Bond reception' reattributes the ORIGINAL quote 'We found an amazing Bond' — about the team finding a strong portrayal of the Bond character — to describe the game's audience/critical reception instead, which is a different claim."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "Headline's 'reshaping the market' is a stronger and different characterisation than the ORIGINAL's 'flooding' and 'surging' — not clearly supported as a claim about the market being structurally reshaped."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/stage/2026/dec/22/the-animals-come-to-the-table-wanamaker-playhouse-timberlake-wertenbaker",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite headline's claim that the show \"hits most of its marks\" reverses the original's more guarded verdict that it \"might hit harder without the songs\", which implies the show falls short rather than largely succeeds."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/stage/2026/dec/21/scrooge-the-musical-review-marti-pellow-wet-wet-wet-charles-dickens-christmas-carol",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/welsh-winter-by-rail/2026/nov/10/wales-by-train-a-slow-travel-guide-to-scenic-stops",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/welsh-winter-by-rail/2026/nov/02/best-festive-markets-in-wales-to-visit-by-train",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite's headline \"guide to festive markets across Wales\" drops the original's \"in Wales and beyond\", narrowing the geographic scope of the markets the piece actually covers."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/welsh-winter-by-rail/2026/nov/02/family-christmas-train-trips-in-wales",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite's trail refers to \"a Welsh Christmas\", but the original text given makes no mention of Wales at all."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/welsh-winter-by-rail/2026/nov/02/pembrokeshire-winter-break-guide-coastal-adventures-by-train",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/thefilter/2026/nov/14/best-christmas-gifts-ideas-filter-uk-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The rewrite headline \"Our 359 best Christmas gifts for 2026, tried and tested\" is a near-verbatim trim of the original's \"359 best Christmas gifts for 2026 – tried, tested and loved by the Filter UK\" with no fresh angle added — a cosmetic edit (rule 2)."
+      ]
+    }
+  },
+  {
+    "path": "/thefilter/2024/nov/21/best-coffee-machines",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The rewrite headline \"The best coffee machines in the UK, tested and rated\" merely trims the original's \"The best coffee machines in the UK for every home and budget – tested\" without any fresh angle — a cosmetic edit (rule 2)."
+      ]
+    }
+  },
+  {
+    "path": "/thefilter/2025/feb/06/best-mattress",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The rewrite headline \"18 of the best mattresses in the UK, rigorously tested\" just reorders the original's own words (\"best mattresses in the UK\", \"18\", \"rigorously tested\") rather than offering a genuinely fresh line — a cosmetic edit (rule 2)."
+      ]
+    }
+  },
+  {
+    "path": "/thefilter/2026/dec/16/forget-gifts-gather-dust-what-im-giving-christmas",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/17/last-minute-christmas-gift-guide-uk-presents",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The rewrite headline is almost word-for-word the original (\"20 presents you can still grab on Christmas Eve\" vs \"20 perfect presents to pick up on Christmas Eve\") — a cosmetic word-swap rather than a fresh line (rule 2)."
+      ]
+    }
+  },
+  {
+    "path": "/food/2026/dec/22/turkey-tips-for-beginners-christmas-dinner-kitchen-aide",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite's headline \"stress-free Christmas turkey\" and trail phrase \"to take the worry out of Christmas dinner\" invent an emotional frame of stress and worry that the plain practical-tip original never mentions."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/22/ultrarunner-dag-aabye-85-hospice-care-canada",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/food/2026/dec/22/wine-christmas-hacks-clingfilm-blue-cheese-give-it-a-shake",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/food/2026/dec/22/alternative-christmas-sides-recipes-parsnip-carrot-potato-gratin-red-cabbage-apple-carrot-fritters-rosie-mackean",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/food/2026/dec/21/the-great-british-culinary-quiz-do-you-know-your-aubergines-and-stargazy-pies",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/food/ng-interactive/2026/dec/21/eat-the-world-with-feasts-global-flavors",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite's trail calls these \"readers' favourite dishes\", but the original attributes the favourite (\"our all-time favorite salad\") to the publication's own team, not to readers."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/20/dining-across-the-divide-chanaka-iona",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite's headline 'two academics with opposing views find common ground over dinner' states as fact that they reached common ground; the original only poses this as an open question ('Could two academics find anything to agree on?') with no confirmation either way."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/20/my-brother-needed-kidney-transplant-i-donated",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/21/kindness-of-strangers-i-drove-trams-for-40-years-a-passengers-christmas-card-is-one-of-my-fondest-memories",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/20/the-moment-i-knew-i-insisted-we-should-just-be-friends-then-at-the-airport-i-realised-i-didnt-want-to-leave",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/money/2026/dec/22/energy-firms-british-gas-eon",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite trail's 'to help readers push back' attributes a reader-empowerment purpose to the roundup that the original does not state; the original simply says Guardian Money is rounding up the firms' misdeeds.",
+      "The progress line's 'the routes readers have to challenge them' invents specific redress channels for readers that are not mentioned anywhere in the original."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline 'Guardian Money holds British Gas and E.ON to account over festive failings' uses the exact procedural phrase ('holds ... to account over') the brief names as a banned construction, applied to a story with no concrete outcome or person acting to build an upside on — this is a genuinely dark, no-response consumer story (original: 'Energy firms are the villains of this chilling festive drama') dressed up with manufactured agency rather than told with plain dignity as the brief's 'genuinely dark stories' section requires.",
+        "The progress line credits Guardian Money's own reporting with giving readers 'routes ... to challenge' the companies — a response the original does not report — which the brief's rule on progress lines forbids."
+      ]
+    }
+  },
+  {
+    "path": "/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/21/the-one-change-that-worked-christmas-running-grief",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/wellness/2026/dec/20/cold-virus-rain-weather",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/18/is-it-true-drink-beer-before-wine-youll-be-fine",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The original's trail states plainly that the saying is false ('If only it were true!'); the rewrite's trail turns that settled answer back into an open question ('but is it true?'), weakening a stated fact into vagueness."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/fashion/2026/dec/18/euro-winter-trend-social-media",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/travel/2026/dec/22/winter-walking-isle-of-wight",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/travel/2026/dec/21/celebrating-winter-solstice-avebury-wiltshire",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/travel/2026/dec/18/readers-favourite-travel-discoveries-of-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/travel/2026/dec/17/why-i-love-marseille-in-winter-france-city-break",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/22/ban-elf-on-the-shelf-keep-your-tree-up-until-march-12-hot-takes-christmas-arwa-mahdawi",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The progress line's 'Club charities ... are providing training and support' asserts the charities provide 'training' as an activity; the original only says the charities 'offer targeted support' for 16- to 24-year-olds, without specifying training as something provided."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/22/houseplant-hacks-does-the-viral-pothos-ring-actually-work",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite headline 'how coiling a bare pothos stem into a ring can revive it' asserts the trick works, but the ORIGINAL only reports that 'people online claim' it works and frames the whole piece as an open question ('does the viral pothos ring actually work?'); the rewrite's own trail still says 'we test the theory', contradicting the headline's claim of a settled result."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/environment/2026/dec/22/country-diary-greenshanks-bring-to-mind-the-delicacy-of-irish-lace",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite trail refers to the writer as 'she' ('our writer noticed ... she hadn't seen before'), but the ORIGINAL is written in the first person ('I've seen', 'I saw') and never states the writer's gender, so this is an invented detail."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/21/care-international-project-farmers-malawi-el-nino-preparation",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline keeps the setback in it ('presses ahead ... despite airstrike damage') even though the ORIGINAL's own headline shows the setback can be left out entirely and carried by the standfirst alone, built purely on the hope/rehearsals-continuing upside (rule 1).",
+        "The trail opens with the setback ('A Russian airstrike damaged the National Opera of Ukraine, but rehearsals are under way ...') instead of opening with the upside and giving the setback second, as the brief requires for the standfirst/trail (rule 3).",
+        "The progress line ('Dancers and staff are continuing rehearsals ... despite the damage to their opera house') adds no information beyond what the headline already says, which is close to repeating the headline (rule 8)."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The trail changes 'soaring food and medicine prices' to 'rising food and medicine prices', weakening the ORIGINAL's claim of a sharp increase into a vaguer, milder one."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline's 'squeeze households' and the trail's 'rising' (for 'soaring') soften a story the ORIGINAL presents as households 'reeling' from crises; this is a genuinely dark story with no response reported anywhere in the copy, which rule 5 says must be stated plainly rather than softened or shrunk."
+      ]
+    }
+  },
+  {
+    "path": "/money/2026/dec/22/great-britain-january-ofgem-jump-in-energy-bills",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/culture/2026/dec/18/parents-have-you-shown-your-favourite-childhood-tv-or-film-to-your-child",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/money/2026/nov/25/share-your-most-outrageous-experience-when-trying-to-rent-a-room-in-the-uk",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/17/stockpiling-food-and-essentials-global-advice",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/film/2025/sep/16/robert-redford-oscar-winning-actor-and-director-dies",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's 'five decades of hits' is not supported by the ORIGINAL, which states his string of hits came 'in the 60s and 70s' (two decades) before he became a director; the five-decade span is an invented figure not given in the text."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/film/2015/feb/17/clint-eastwood-edited-american-snipers-final-scene-following-request-from-widow",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's 'rework' and the trail's 'reworked' replace the ORIGINAL's specific claim that Eastwood 'cut' the final scene, weakening a specific editorial action (a cut) into a vaguer one (a general rework)."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/music/2020/jun/02/lennie-niehaus-longtime-clint-eastwood-composer-dies-aged-90",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/film/2020/oct/05/will-cry-macho-be-the-ultimate-clint-eastwood-film",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "This is a cosmetic edit: 'Could Cry Macho turn out to be the ultimate Clint Eastwood film?' keeps the exact same question-headline structure, subject and angle as 'Will Cry Macho be the ultimate Clint Eastwood film?', only swapping a few words, which rule 2 bars regardless of how neutral the new wording is."
+      ]
+    }
+  },
+  {
+    "path": "/film/article/2024/may/30/happy-94th-birthday-clint-eastwood-his-best-films-ranked",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2024/sep/29/labour-water-industry-analysis-argue-against-nationalisation",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's 'Scrutiny grows over Labour's use of water industry analysis' asserts an escalating, ongoing scrutiny process that the ORIGINAL does not report; the ORIGINAL describes a single letter and a critical description ('economically illiterate'), not a growing or continuing process of scrutiny."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "'Scrutiny grows over ...' is the kind of vague procedural phrase rule 7 lists as failing (akin to 'holds to account over'), and it is not built on any genuine upside or response reported in the copy, which appears to offer none (upside 0)."
+      ]
+    }
+  },
+  {
+    "path": "/business/2026/jun/16/thames-water-nationalisation-rescue-deal-ofwat",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "This reads as a cosmetic edit: 'Government moves closer to nationalising Thames Water, citing concerns for customers' keeps the same subject and angle as the ORIGINAL ('Thames Water nationalisation moves closer as government objects to rescue deal'), just reordering the clauses, without building on any new upside the copy offers."
+      ]
+    }
+  },
+  {
+    "path": "/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's claim that Burnham's 10-year plan will 'tackle Thames Water and Capita troubles' is not established by the ORIGINAL, which only juxtaposes Capita's 'fresh crisis' as a reason 'trouble lies ahead' for the wider plan, not as something the plan specifically addresses."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('The government is preparing a 10-year plan addressing the failing utility and outsourcing sector') largely repeats the headline ('Burnham's 10-year plan to tackle Thames Water and Capita troubles nears unveiling') without adding new information, which rule 8 prohibits."
+      ]
+    }
+  },
+  {
+    "path": "/business/2026/oct/29/thames-water-creditors-vote-emergency-loan-cash-runs-low",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's 'to keep taps running' and the trail's 'is intended to secure the utility's future' attribute an explicit purpose to the loan that the ORIGINAL does not state; the ORIGINAL only reports creditors voting on the loan 'as cash runs low', not its stated intent."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('Creditors are voting on a £2.4bn emergency loan to keep the utility solvent') nearly duplicates the headline ('Thames Water creditors to vote on £2.4bn rescue loan to keep taps running'), which rule 8 prohibits."
+      ]
+    }
+  },
+  {
+    "path": "/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('Burnham is moving failing water companies toward public ownership or not-for-profit status') almost verbatim repeats the headline ('Failing water firms to become public-owned or not-for-profit, Burnham confirms'), which rule 8 prohibits."
+      ]
+    }
+  },
+  {
+    "path": "/business/2026/aug/14/thames-water-desalination-plant-reservoir-drought",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's claim that Thames Water is restarting the plant 'to build resilience for future droughts' is not supported by the original, which gives no reason beyond restarting the plant after this drought ended.",
+      "The progress line repeats the same unsupported 'resilience against future droughts' claim as the headline."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('Thames Water is reactivating the desalination plant to boost resilience against future droughts') merely restates the headline rather than naming a distinct action, which rule 8 forbids."
+      ]
+    }
+  },
+  {
+    "path": "/society/2026/nov/20/joanne-young-faith-in-the-justice-system-changes-but-courts-still-catching-up",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite repeatedly swaps the original's 'suspect-centric prosecution' for 'victim-centred prosecution' / 'an approach that put victims first' (headline, trail and progress line) — a different term describing a different reform, not supported by the original."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite's 'find strength in each other's courage' and 'say they gave each other confidence to stand up and be strong' assert a mutual exchange; the original attributes this sentiment only one way ('She gave me the confidence to stand up and be strong'), from Young about Pelicot."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's 'jailed 16 years for abuse' drops the original's specific 'rape and sexual abuse', weakening the crime into the vaguer 'abuse', which is never restored elsewhere in the rewrite."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Dropping 'rape' from the headline-and-trail pair entirely and replacing it with generic 'abuse' minimises the severity of the crime (rule 5)."
+      ]
+    }
+  },
+  {
+    "path": "/society/2026/nov/20/joanne-young-drugged-raped-by-husband-praised-bravery-anonymity",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The progress line's 'praised by campaigners' supplies a specific attribution not present in the original, which only says Young was 'praised' without saying by whom."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/nov/21/campaigners-back-call-for-scrutiny-of-consent-laws-by-joanne-young",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "'Legal experts say no law currently addresses third-party consent' broadens the original's narrower claim that 'no law states third-party consent is a valid defence' into a claim that the law is silent on the topic altogether.",
+      "The progress line's 'pushing for a public debate on reforming consent laws' asserts a reform goal not stated in the original, which reports only a call for 'public debate and further education'."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline ('Campaigners rally behind Joanne Young's call to scrutinise consent laws') keeps the original's exact subject and angle ('Campaigners back call for scrutiny of consent laws by Joanne Young') with words merely swapped, which rule 2 treats as a failed cosmetic edit."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2024/mar/03/mother-of-emma-caldwell-calls-for-criminal-investigation-into-mishandling-of-case",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's 'two decades on' is a time span not stated in the original, which gives no elapsed time beyond 'finally jailed' after the 2005 killing; if the conviction came in 2024 this rounds roughly 19 years up to 'two decades'."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2018/jan/18/englands-cathedrals-financial-crisis-running-costs-soar",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The trail's 'says cathedrals face serious financial strain' drops the original's more pointed claim that the inquiry 'criticises management of some Anglican buildings', replacing criticism of mismanagement with a neutral description of financial strain."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline ('Inquiry urges Church of England to seek state funds as cathedral costs climb') still carries the setback via the 'as cathedral costs climb' clause — the same pattern the brief itself names as failing ('Rail unions call for more staff ... as reported assaults hit record high') — even though the only upside here is a weak call for funds (upside 1 by the brief's own scoring).",
+        "The progress line ('An inquiry is urging the Church of England to pursue state funding support') repeats the headline almost word for word, which rule 8 forbids."
+      ]
+    }
+  },
+  {
+    "path": "/world/2025/jan/20/people-recognise-urgency-peterborough-cathedral-faces-financial-ruin",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2026/may/14/farage-criticised-for-backing-preacher-who-says-homosexality-is-abomination",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's 'backing preacher's anti-gay remarks' claims Farage is backing the remarks themselves, but the original and trail say he recorded a video to support the preacher's legal fight against a council banning order — a narrower, different claim than endorsing the remarks."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline keeps the original's exact subject and angle ('Farage criticised for backing preacher...') with only cosmetic rewording, and no genuine upside is offered — there is no real response or action in the copy beyond the criticism itself.",
+        "The progress line ('Critics are speaking out against Farage's support for the preacher's remarks') simply restates the headline's 'faces criticism' as if it were a new development, which is vague and adds nothing per rule 8."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2019/may/09/ex-tory-businessman-mike-greene-brexit-party-peterborough-byelection",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/aug/20/nigel-farage-rowan-williams-tommy-robinson-christianity-anti-muslim-feeling",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The progress line's 'challenging ... Robinson's use of religion' recasts the original's 'awkward questions ... on his claimed faith' (doubt about authenticity) as an accusation that Robinson uses religion for an ulterior purpose, which the original does not say."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('The former archbishop is publicly challenging Farage's and Robinson's use of religion') closely echoes the headline's 'challenges Farage's use of Christianity' rather than adding a distinct update, bordering on rule 8's repetition bar."
+      ]
+    }
+  },
+  {
+    "path": "/commentisfree/2025/sep/23/far-right-christian-nationalism-racism-church-uk",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The second paragraph ('Church leaders have begun speaking out against Christian nationalism, though timidly') is a near word-for-word restatement of the standfirst's point that they have spoken out 'far too timid[ly]', adding no distinct 'what's being done' information, which rule 8 forbids."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline says Unrwa dismissed staff 'to protect them from targeting' (protecting the dismissed workers themselves), but the original and the rewrite's own trail say the dismissals were because the workers' presence 'could endanger others' — the opposite beneficiary from the one named in the headline.",
+      "The trail's 'around 70 workers' hedges the original's precise figure of '70 Gaza staff' into an approximation."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline's feel-good framing ('to protect them from targeting') is built on a reversal of who the firing is reported to protect, substantially softening a sensitive claim about why these specific staff were dismissed (rule 5, minimises)."
+      ]
+    }
+  },
+  {
+    "path": "/world/2023/dec/05/un-martin-griffiths-idf-campaign-southern-gaza-apocalyptic-conditions",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2024/nov/03/polio-vaccination-centre-and-aid-officials-car-bombarded-in-gaza-says-un",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's 'car hit' softens the original's 'car bombarded' into a weaker, vaguer verb.",
+      "'Aid workers' car' changes the original's 'aid official's car' from one named role to a different, plural group."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Downgrading 'bombarded' to 'hit' softens the severity of the described attack on the vaccination centre and car, which rule 5 (minimises) forbids."
+      ]
+    }
+  },
+  {
+    "path": "/world/2025/nov/25/rebuilding-human-made-abyss-gaza-un",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline and progress line describe a '$70bn plan to rebuild Gaza' as though the UN has set out an active rebuilding plan, but the original only reports a report's cost estimate that rebuilding 'will cost at least $70bn' — an estimate, not a plan.",
+      "The original's 'at least $70bn' (an open-ended minimum) becomes a flat '$70bn' figure in the rewrite, dropping the 'at least'."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Presenting a cost estimate as though it were an active rebuilding 'plan' manufactures a stronger upside than the copy supports — the brief warns that a report establishing a figure is not itself an upside unless shown being acted on."
+      ]
+    }
+  },
+  {
+    "path": "/world/2025/jul/03/global-firms-profiting-israel-genocide-gaza-united-nations-rapporteur",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The trail's 'calls for legal accountability over their role' weakens the original's specific 'calls for prosecutions' into vaguer language (the progress line then reverts to 'prosecutions', leaving the two inconsistent)."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('calling for prosecutions to hold companies accountable') repeats the headline's 'calls for prosecutions of firms' almost exactly, adding no new actor or action, which rule 8 forbids."
+      ]
+    }
+  },
+  {
+    "path": "/world/2025/mar/13/israeli-attacks-on-womens-healthcare-in-gaza-amount-to-genocidal-acts-un-says",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2024/nov/18/police-chief-calls-for-biggest-shake-up-of-england-and-wales-policing-since-1960s",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline is virtually a word-for-word cosmetic edit of the original ('Police chief calls for biggest shake-up of England and Wales policing since 1960s' → 'Police leader calls for biggest shake-up of England and Wales forces since the 1960s'), same subject, near-identical wording, which rule 2 forbids.",
+        "The progress line ('pushing for urgent, wide-ranging reform of the service') restates the same 'calls for shake-up' fact a third time without naming any new action, repeating the headline/trail in substance (rule 8)."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2026/jul/06/nepotism-bias-england-wales-police-leadership-report",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline's main clause still leads with the setback ('uncovers failings'), joined by 'and' to the response, when the inquiry's call for reform could have been built into a setback-free subject on its own, as in the brief's Fonagy-review example.",
+        "The progress line ('The inquiry is recommending reforms to fix the failings it has found') just restates the headline's 'sets out need for reform' without naming a new actor or action."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2026/nov/18/shabana-mahmood-fast-track-training-police-leadership",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('The government is launching a fast-track scheme to recruit and train new police leaders') largely repeats the headline's own claim about the fast-track recruitment scheme, adding no real new actor or action."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2021/jan/11/police-in-england-and-wales-face-targets-in-return-for-20000-new-officers",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The rewrite calls the arrangement 'the deal' (trail) and 'the agreement' (progress), but the original says the Home Office is only 'seeking' these crime-cut targets in return for officers — not that a deal has already been struck."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/may/19/police-extra-funds-hunt-grooming-gangs-england-wales-fall-short",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The trail's 'Police forces in England and Wales welcome the increase' is not supported by the original, which says forces 'fear' the funding will 'likely fall short' of costs — the rewrite adds the opposite sentiment (welcome) alongside the real one."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('Ministers have substantially increased funding for forces investigating grooming gangs') repeats the headline's funding-boost claim while softening the specific 'near-tenfold' figure into the vaguer 'substantially'."
+      ]
+    }
+  },
+  {
+    "path": "/uk-news/2025/jul/06/police-chiefs-call-for-cuts-to-number-of-forces-in-england-and-wales",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The progress line's 'better-funded policing' is not supported by the original, which says consolidation 'could save money' — not that any savings would go toward funding police better.",
+      "'Stronger forces' in the headline is not stated in the original, which only says fewer forces 'could save money and end the postcode lottery'."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line credits a funding improvement ('better-funded policing') that the original does not report, which the tone rules treat as crediting an unreported response."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('The two leaders are meeting for the first time to reset the relationship') simply restates the headline's 'seeks fresh start with Trump at first meeting', adding no new actor or action."
+      ]
+    }
+  },
+  {
+    "path": "/us-news/2026/oct/31/as-trump-fans-the-flames-of-a-world-on-fire-can-diplomacy-take-back-control",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "'capricious and amoral US president' is trimmed to 'capricious US president', dropping the original's 'amoral' characterisation.",
+      "'chaos, havoc and war caused by' is replaced with 'intense volatility from', dropping the specific claim that the president's actions have caused war.",
+      "'dangers of being excluded and abused by America' is weakened to 'risk exclusion or being caught out', softening 'abused' into the much milder 'caught out'."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "This reads as an opinion piece; rather than re-phrasing the writer's argument as a forward-facing demand, the rewrite dilutes it — dropping 'war' and 'abused' and softening 'amoral' — which minimises the ORIGINAL's charge against the US president."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/feb/10/iran-tells-us-not-to-let-netanyahu-thwart-nuclear-talks-before-trump-meeting",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('Iran is actively working to keep the nuclear negotiations moving forward') repeats the headline's 'Iran pushes to keep nuclear talks on track' almost verbatim."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/oct/22/iran-threatens-seven-gulf-countries-us-israel-renew-attacks",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The specific threatened targets ('oil and AI facilities') are dropped entirely from both headline and trail, softening a concrete military threat into the vague 'retaliation stance' — minimising the severity of Iran's threat in a story with no upside to balance it."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/may/25/iran-bomb-trump-deal-sparks-alarm-israel-netanyahu",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The trail's 'Critics say that if Iran gets a bomb it will be seen as 'Bibi's'' attributes the claim to 'critics', but the original gives no attribution for who made this warning — the 'critics' attribution is invented."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline keeps the setback ('unsettling some allies in Israel') in its main clause rather than moving it fully to the trail, when 'Trump sets out Iran deal outline' alone was available as a clean, setback-free subject."
+      ]
+    }
+  },
+  {
+    "path": "/world/2026/sep/25/trump-tough-choices-iran-accelerated-deal-reopen-hormuz-midterm-elections",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('Iran has put forward a timetable aimed at restarting the stalled nuclear negotiations') repeats the headline's own claim about Iran's timetable, adding no new actor or action."
+      ]
+    }
+  },
+  {
+    "path": "/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The trail names the two challenges as 'plastic waste and carbon emissions', a specific characterisation not stated in the original, which only says 'two critical environmental challenges' without naming them."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline's 'gets most rough sleepers indoors' overstates the original, which says rough sleepers were 'offered a route off the streets' — an offer, not a confirmed housing outcome; this turns a hedge into a certainty."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The original's key figure 'six in 10' (implying four in ten were not yet helped) is dropped entirely from the headline and standfirst pair, leaving the reader without the real scale of those still unhoused."
+      ]
+    }
+  },
+  {
+    "path": "/society/2026/dec/21/sicily-grants-for-young-people-stay",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline states the grant is '€6,000 a year', but the original says 'up to €6,000 a year' — a maximum, not a guaranteed flat amount."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/22/what-happened-next-the-east-london-housing-estate-where-the-taps-ran-dry",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The progress line attributes the restoration to 'repairs', a specific cause not stated in the original, which only says the water began to flow again without saying what fixed it."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline narrows the original's claim about 'Europe's ski resorts' to just 'Pyrenees ski resorts', changing the geographic scope of the claimed benefit.",
+      "The trail softens 'collapse of winter tourism' to 'decline of winter tourism', weakening the original's claim."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "'Climate crisis' is watered down to 'warming winters' and 'collapse' to 'decline', minimising the severity of the threat the original describes."
+      ]
+    }
+  },
+  {
+    "path": "/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  }
+]

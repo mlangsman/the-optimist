@@ -1,0 +1,23 @@
+[
+  {
+    "path": "/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+    "kind": "article",
+    "field": "standfirst",
+    "severity": "warning",
+    "issue": "standfirst leans on \"crisis\": \"Survivors are gaining confidence to come forward after high-profile convictions, Women's Aid says, as Rape Crisis England & Wales reports support lines inundated with calls and police continue their appeal for a seventh suspect.\""
+  },
+  {
+    "path": "/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+    "kind": "article",
+    "field": "opening",
+    "severity": "warning",
+    "issue": "opening paragraph leans on \"crisis\""
+  },
+  {
+    "path": "/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"crisis\": \"Rape Crisis England & Wales says its hotlines have been inundated with calls after the Joanne Young case, as detectives press on with their investigation.\""
+  }
+]
