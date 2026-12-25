@@ -483,6 +483,13 @@
     "issue": "headline is unchanged from the original: \"Even AI agents get distracted by video games, study finds\""
   },
   {
+    "path": "/technology/2026/apr/22/uk-hacktivist-attacks-at-scale-security-agency",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"warn\": \"Officials warn a conflict situation could cause disruption similar to recent major ransomware incidents.\""
+  },
+  {
     "path": "/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
     "kind": "preview",
     "field": "trail",
@@ -515,7 +522,7 @@
     "kind": "preview",
     "field": "trail",
     "severity": "warning",
-    "issue": "trail leans on \"fear\": \"The discovery of the Tapanuli orangutan has not stopped a Chinese state-run company clearing forest for a planned dam; conservationists fear for a species known for just six months.\""
+    "issue": "trail leans on \"fear\": \"The discovery of the Tapanuli orangutan has not stopped a Chinese state-run company clearing forest for a planned dam; conservationists fear this could be the beginning of the end for a species known for just six months.\""
   },
   {
     "path": "/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",

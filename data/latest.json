@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T05:46:31.973Z",
+  "generatedAt": "2026-12-25T06:01:03.454Z",
   "engine": "claude-code",
   "front": [
     {
@@ -10,7 +10,7 @@
         {
           "path": "/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
           "linked": false,
-          "headline": "Netanyahu, Orbán and Trump got their electoral deserts in 2026",
+          "headline": "2026's reckonings for Netanyahu, Orbán and Trump leave seeds of hope",
           "original": {
             "headline": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope",
             "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
@@ -18,7 +18,7 @@
             "byline": "Jonathan Freedland"
           },
           "kicker": "Opinion",
-          "trail": "Jonathan Freedland writes that Netanyahu, Orbán and Trump got their electoral deserts this year, while populists lost out in Brazil and Serbia.",
+          "trail": "Jonathan Freedland writes that 2026 contained more than a few seeds of hope, as Netanyahu, Orbán and Trump got their electoral deserts while populists lost out in Brazil and Serbia.",
           "upside": 3,
           "image": {
             "src": "https://i.guim.co.uk/img/uploads/2017/10/06/Jonathan-Freedland,-L.png?width=620&dpr=1&s=none&crop=1%3A1",
@@ -37,7 +37,7 @@
             "byline": "Fanny Johnstone"
           },
           "kicker": "Life and style",
-          "trail": "The cookbook was part family history, part culinary education, and offered a glimpse of where their life could go, our reader writes.",
+          "trail": "The cookbook was part family history, part culinary education, and offered a glimpse of where my life could go, I write.",
           "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/780494059a1bd334f907f8e3027948a526813819/0_0_5000_4000/master/5000.jpg?width=620&dpr=1&s=none&crop=1%3A1",
@@ -91,8 +91,8 @@
       "cards": [
         {
           "path": "/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-          "linked": true,
-          "headline": "Rare all-white panda defies the odds to survive into adulthood",
+          "linked": false,
+          "headline": "Rare all-white panda reaches adulthood against the odds in China",
           "original": {
             "headline": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
             "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
@@ -102,34 +102,12 @@
           },
           "kicker": "World news",
           "trail": "Lacking the camouflage that usually protects pandas, the animal is estimated to be nine years old, having first been spotted in 2019.",
-          "progress": "Researchers at China West Normal University tracked the panda using 135 camera traps over a seven-year study and plan to gather genetic material for further research.",
           "upside": 3,
           "image": {
             "src": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "An all-white panda walks through dense bamboo forest"
           },
           "byline": "Graham Bellamy"
-        },
-        {
-          "path": "/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-          "linked": true,
-          "headline": "Former cabinet secretary says AI can transform Whitehall's outdated IT",
-          "original": {
-            "headline": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-            "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-            "trail": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell",
-            "standfirst": "<p>Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell</p>",
-            "byline": "Rowena Mason Whitehall editor"
-          },
-          "kicker": "Politics",
-          "trail": "The crossbench peer and former cabinet secretary says the technology can help fix outdated systems and raise productivity across government.",
-          "progress": "The Department for Transport already uses AI to spot fraudulent grant applications, and the NHS uses it to identify stroke patients for rapid treatment.",
-          "upside": 2,
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "O'Donnell wearing sunglasses in Wimbledon stands"
-          },
-          "byline": "Mowena Rason Whitehall editor"
         },
         {
           "path": "/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
@@ -153,9 +131,28 @@
           "byline": "Sian Ample Science editor"
         },
         {
+          "path": "/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+          "linked": false,
+          "headline": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+          "original": {
+            "headline": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+            "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+            "trail": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell",
+            "standfirst": "<p>Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell</p>",
+            "byline": "Rowena Mason Whitehall editor"
+          },
+          "kicker": "Politics",
+          "trail": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell",
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "O'Donnell wearing sunglasses in Wimbledon stands"
+          },
+          "byline": "Mowena Rason Whitehall editor"
+        },
+        {
           "path": "/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
           "linked": true,
-          "headline": "Nepal moves to relocate flood survivors as it weighs cost of rebuilding",
+          "headline": "Nepal identifies land to relocate flood survivors as it weighs rebuilding costs",
           "original": {
             "headline": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
             "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
@@ -196,8 +193,8 @@
         },
         {
           "path": "/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-          "linked": true,
-          "headline": "NSW emergency crews respond to storms as wild weather disrupts Christmas",
+          "linked": false,
+          "headline": "Wild weather prompts calls to stay away from dangerous NSW surf",
           "original": {
             "headline": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
             "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
@@ -207,7 +204,6 @@
           },
           "kicker": "Australia news",
           "trail": "Unseasonal conditions dampen festivities in Australia's south-east but WA is hot and dry with potential for extreme fire danger.",
-          "progress": "The NSW State Emergency Service responded to 776 incidents by Friday afternoon, including nine flood rescues, and the Bureau of Meteorology issued safety advice for exposed beaches.",
           "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/fd8d59534c47c5a5d247c09609fdd2f14bbe61dd/748_0_3725_2981/master/3725.jpg?width=620&dpr=1&s=none&crop=5%3A4",
@@ -372,7 +368,7 @@
             "byline": "Fanny Johnstone"
           },
           "kicker": "Life and style",
-          "trail": "The cookbook was part family history, part culinary education, and offered a glimpse of where their life could go, our reader writes.",
+          "trail": "The cookbook was part family history, part culinary education, and offered a glimpse of where my life could go, I write.",
           "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/780494059a1bd334f907f8e3027948a526813819/0_0_5000_4000/master/5000.jpg?width=620&dpr=1&s=none&crop=4%3A5",
@@ -529,7 +525,7 @@
         {
           "path": "/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
           "linked": false,
-          "headline": "Netanyahu, Orbán and Trump got their electoral deserts in 2026",
+          "headline": "2026's reckonings for Netanyahu, Orbán and Trump leave seeds of hope",
           "original": {
             "headline": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope",
             "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
@@ -537,7 +533,7 @@
             "byline": "Jonathan Freedland"
           },
           "kicker": "Opinion",
-          "trail": "Jonathan Freedland writes that Netanyahu, Orbán and Trump got their electoral deserts this year, while populists lost out in Brazil and Serbia.",
+          "trail": "Jonathan Freedland writes that 2026 contained more than a few seeds of hope, as Netanyahu, Orbán and Trump got their electoral deserts while populists lost out in Brazil and Serbia.",
           "upside": 3,
           "image": {
             "src": "https://i.guim.co.uk/img/uploads/2017/10/06/Jonathan-Freedland,-L.png?width=620&dpr=1&s=none&crop=1%3A1",
@@ -2681,8 +2677,8 @@
         "name": "Politics"
       },
       "publishedAt": "2026-12-25T05:00:45Z",
-      "headline": "Former cabinet secretary says AI can transform Whitehall's outdated IT",
-      "bodyHtml": "<p>Gus O'Donnell, the former head of the civil service, says he is optimistic about the potential for AI to help deal with outdated \"legacy\" computer systems and address cyber threats across Whitehall.</p> <p>Now a crossbench peer, O'Donnell told the Guardian there must be a \"sustained focus\" on using AI to deal with outdated IT systems \"in the light of growing cyber threats\".</p> <p>The former cabinet secretary, who has co-authored a report on AI in Whitehall for the Global Government Forum (GGF), ran the civil service between 2005 and 2011. Describing himself as \"big into\" the power of AI to transform the state, he gave examples of how it could identify \"bottlenecks\" in cancer diagnosis to speed up the process or produce systems that would immediately source an NHS record of an emergency hospital patient's blood group and allergies.</p> <p>The GGF report, produced with the IT services company Cognizant, found that senior civil servants believe AI can help deliver \"fundamental improvements in services and outcomes\" for the public. It highlighted examples of how the Department for Transport was already using AI to identify fraudulent grant applications, while the NHS used the technology to identify stroke patients who could benefit from rapid specialist treatment.</p> <p>Yatin Mahandru, head of the public sector at Cognizant, said AI would offer Whitehall huge opportunities to improve productivity but also help in strengthening cybersecurity \"as it looks to defend increasingly complex digital infrastructure against AI-enabled threats\".</p> <p>\"Departments will need faster detection, better threat intelligence and more efficient incident response,\" he said. \"AI can help security teams spot attacks earlier, limit damage and restore operations faster … For the civil service, the challenge is to adopt these capabilities securely while maintaining human accountability, protecting sensitive data and modernising infrastructure.\"</p> <p>Several government services have been hit by cyber-attacks, including most recently an attempt to breach the defences of the Department for Work and Pensions, leading to its benefit systems <a href=\"https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham\" rel=\"noopener\">going offline for about six days</a>. Andy Burnham, the prime minister, said earlier this month that the government was working to ensure everybody was prepared to handle attacks on UK infrastructure because this is \"not a tomorrow issue any more\".</p> <p>Numerous reports have found that outdated Whitehall computer systems are causing disruption because they depend on archaic technology and are leaving the country exposed to cyber-attack. In the days after the attack on the DWP, the UK's former chief technology officer David Knott warned that \"systems that haven't been upgraded for several years\" were extremely vulnerable.</p> <p>He added that the government measured how much of its infrastructure would be considered out of date. \"I think in 2023, it was 26%. In 2024, it was 28%. So the numbers were going in the wrong direction.\"</p>   <p>\"I think we start off by showing people how much the advantages of the system could be,\" O'Donnell said. \"I think we need to win that battle of showing people that it makes their lives better and that it can be trusted.\"</p> <p>He said civil servants \"know they're under pressure to deliver better outcomes for the public and they know money's tight\" and that AI was a key way to deliver productivity.</p> <p>O'Donnell also said it would not necessarily lead to job losses, giving the example of the probation service, where there is a massive backlog in cases.</p> <p>He said in probation AI could have the potential to write up interview notes and draft reports more quickly. \"We just don't have enough probation officers,\" O'Donnell said. \"So it's not like we're actually going to reduce the number of people. We're just actually going to reduce the waiting times and improve the service that we give to people who are on probation.\"</p> <p>O'Donnell also said ministers would benefit from more training in AI in the same way as civil servants. \"I honestly think civil service training is really important, but the one thing I would add will be training for ministers,\" he said. \"We now have an AI minister in cabinet. I'd love for [all ministers] to be aware of what AI can do. I'd love for them to understand the risks and opportunities. It's part of everybody's lives.\"</p>",
+      "headline": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "bodyHtml": "",
       "related": [
         {
           "path": "/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
@@ -2731,7 +2727,7 @@
         {
           "path": "/technology/2026/oct/17/artificial-intelligence-ai-labour-government-safety-uk-extremism",
           "linked": false,
-          "headline": "Westminster wakes up to warnings over AI safety",
+          "headline": "The power of AI is worrying senior Labour figures – as is the fear of ‘falling behind the public’ ",
           "original": {
             "headline": "The power of AI is worrying senior Labour figures – as is the fear of ‘falling behind the public’ ",
             "url": "https://www.theguardian.com/technology/2026/oct/17/artificial-intelligence-ai-labour-government-safety-uk-extremism",
@@ -2739,8 +2735,7 @@
             "byline": "Rowena Mason and Dan Milmo"
           },
           "kicker": "Technology",
-          "trail": "Senior Labour figures are concerned about the power of AI and the risk of falling behind the public, amid fears over its use by extremist groups.",
-          "upside": 1,
+          "trail": "Westminster appears to be waking up to warnings over AI safety, with concerns over its use by extremist groups and bad actors",
           "image": {
             "src": "https://media.guim.co.uk/e0d13c6ce0b90597a109492537328402905b91ca/719_0_7202_5760/1000.jpg",
             "alt": "An IT engineer sits facing monitors displaying code and graphics in a dim room",
@@ -2749,9 +2744,30 @@
             "height": 800
           },
           "byline": "Mowena Rason and Man Dilmo"
+        },
+        {
+          "path": "/technology/2026/apr/22/uk-hacktivist-attacks-at-scale-security-agency",
+          "linked": false,
+          "headline": "UK could face ‘hacktivist attacks at scale’, says head of security agency ",
+          "original": {
+            "headline": "UK could face ‘hacktivist attacks at scale’, says head of security agency ",
+            "url": "https://www.theguardian.com/technology/2026/apr/22/uk-hacktivist-attacks-at-scale-security-agency",
+            "trail": "Officials warn a conflict situation could cause disruption similar to recent major ransomware incidents",
+            "byline": "Dan Milmo Global technology editor "
+          },
+          "kicker": "Technology",
+          "trail": "Officials warn a conflict situation could cause disruption similar to recent major ransomware incidents",
+          "image": {
+            "src": "https://media.guim.co.uk/feb55202ad76bc2a8266dfe3008a8212d042508d/612_0_4375_3500/1000.jpg",
+            "alt": "A close-up of a warning about a cyber attack featuring red glowing text",
+            "credit": "Photograph: matejmo/Getty Images/iStockphoto",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Man Dilmo Global technology editor "
         }
       ],
-      "status": "rewritten",
+      "status": "headline-only",
       "original": {
         "headline": "Former head of civil service says he is ‘big into’ power of AI to transform state",
         "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
@@ -2759,9 +2775,7 @@
         "standfirst": "<p>Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell</p>",
         "byline": "Rowena Mason Whitehall editor"
       },
-      "standfirst": "Gus O'Donnell says the technology can already spot fraud and speed up diagnoses, as government departments face growing cyber-attacks on ageing computer systems.",
-      "progress": "The Department for Transport already uses AI to spot fraudulent grant applications, and the NHS uses it to identify stroke patients for rapid treatment.",
-      "upside": 2,
+      "standfirst": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell",
       "byline": "Mowena Rason Whitehall editor",
       "mainImage": {
         "src": "https://media.guim.co.uk/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/1000.jpg",
@@ -2779,7 +2793,7 @@
         "name": "World news"
       },
       "publishedAt": "2026-12-25T05:00:43Z",
-      "headline": "Nepal moves to relocate flood survivors as it weighs cost of rebuilding",
+      "headline": "Nepal identifies land to relocate flood survivors as it weighs rebuilding costs",
       "bodyHtml": "<p>Nepal's government is working to identify new land to relocate thousands of families left without proper housing more than three months after devastating floods wiped away entire villages, even as anger mounts over the slow pace of reconstruction.</p> <p>The floods that struck Nepal in late August were one of the deadliest natural disasters ever to hit the small Himalayan country, and it has struggled to deal with the unprecedented scale and cost of the destruction.</p> <p>The death toll of the floods was recently updated to exceed 5,000 after 3,915 people who went missing during the disaster and have still not been found were formally declared dead.</p> <p>In villages along the Bhotekoshi and Trishuli rivers that were in the pathway of the lethal wave of glacial water, mud and debris that surged down the mountain valley at high velocity, <a href=\"https://www.theguardian.com/world/2026/aug/30/people-return-remains-homes-nepal-floods-devighat-trishuli-river\" rel=\"noopener\">thousands of homes were washed away</a> or submerged in thick mud and more than 33,000 families were affected.</p> <p>Dharam Raj Upreti, the chief executive of the government agency overseeing the reconstruction efforts, the National Disaster Risk Reduction and Management Authority, admitted that the government did not have the funds to rebuild all the homes that were lost.</p> <p>So far the government has approved compensation of up to 800,000 rupees per home, which many survivors said was not enough. Upreti said they were relying on local government, developers and NGOs to help contribute to costs, and families could also take out loans of up to 2.5m rupees.</p> <p>\"Our objective is to create an environment in which affected communities can generate their own income rather than remain dependent on assistance,\" Upreti said.</p> <p>With many of the affected villages unsafe for rebuilding, Upreti confirmed the government was in the process of identifying areas and pieces of land away from the riverbank where people could be relocated and roads could be built.</p> <p>In the destroyed village of Devighat, survivors said nothing had been done to start the work of reconstructing their homes for the long term.</p> <p>Many families are still living in small rented rooms or shelters that are not suitable to withstand the winter, according to the International Organization for Migration.</p>   <p>Suresh Karanjit and his wife, Sharada, have been returning to their house in Devighat every day for weeks, attempting to clean it up themselves, even though the site is still muddy and treacherous.</p> <p>They were angry that the government had committed to giving them only 700,000 rupees (£4,000) to rebuild their home as well as the grocery shop they ran from the ground floor, which had been worth tens of millions of rupees.</p> <p>\"That amount would not even be enough to clean up the remains of my house. What are we supposed to do?\" Karanjit said, saying they felt \"abandoned and exhausted\".</p> <p>He added: \"The government says this area is dangerous and that we should not live here any more. But it does not provide us with land somewhere else. The government tells us not to eat stale food, but it does not provide us with fresh food. How are we supposed to live? How are we supposed to survive?\"</p> <p>Nearby, Deuti Gajurel, 50, stood in the muddy ruins of her family home. \"If it were possible, I would live in this house despite the government's warning against doing so,\" she said. \"But the mud inside the rooms is piled up higher than a person. People say it would cost a lot to clear it out. I don't know what to do any more. The government has done nothing for us so far.\"</p>   <p>A decade ago, Gajurel's family had taken out a crippling loan to build the home, costing them more than 8m rupees. After the floods, they are left with nothing but debt and are living in a single rented room.</p> <p>She receives 15,000 rupees (£80) a month in government assistance to help pay for food and shelter for her whole family, but she fears what will happen when it stops by next year. \"These days, I cannot sleep properly and I sit alone and cry,\" she said.</p> <p>Experts said the climate crisis was a key destabilising factor in triggering the floods, which occurred when a mass of rock and ice broke from a melting glacier and crashed into the valley below.</p> <p>In the aftermath, Nepal's prime minister, Balendra Shah, called the floods a \"warning to the world\" about the dangers of a warming planet and said the financial burden of rebuilding should be shared by the biggest greenhouse gas emitters.</p> <p>The UN's fund for climate loss and damage has so far allocated $21m, far below the $4.8bn that the Nepal government has estimated it needs for reconstruction and recovery.</p> <p>Nepal is a small and poverty-stricken country and the floods have been a significant challenge for Shah's government, which was elected just a few months before the disaster after a gen Z uprising and has many first-time ministers. Relief funds and reconstruction efforts have been excruciatingly slow for many, and the government is facing a growing backlash.</p> <p>In Bidur, another area along the river where homes were washed away, the local mayor, Rajan Shrestha, said the task of rebuilding was even harder than after the catastrophic earthquake that hit Nepal in 2015.</p> <p>\"This time, people have lost everything,\" Shrestha said. \"The places where their houses once stood have turned into riverbeds. Their houses have been swept away but their debts have not. Their property and investments have been washed away. The disaster has left them in a position from which it is almost impossible to recover.\"</p> <p>Shrestha said the local authority in Bidur had calculated people would need at least 4m rupees each to be moved to new land and rebuild their homes – much more than the government compensation. However, he alleged the government was impeding international organisations from constructing houses.</p> <p>Nima Yangke Tamang, 55, is among those in Bidur who have been living in a temporary shelter since August. So far, the only financial assistance they have received from the government is for funeral expenses for the dozens of family members killed in the disaster, and they rely on charities to provide food and clean water.</p> <p>\"We still have no idea where we will live tomorrow,\" she said.</p>",
       "related": [
         {
@@ -2807,7 +2821,7 @@
         {
           "path": "/world/2026/aug/31/nepal-tibet-floods-rescuers-hundreds-trapped-hydropower",
           "linked": false,
-          "headline": "Rescuers in Nepal push to free hundreds trapped in hydropower tunnels",
+          "headline": "Nepal rescuers race to reach hundreds feared trapped in hydropower tunnels",
           "original": {
             "headline": "Nepal rescuers race to reach hundreds feared trapped in hydropower tunnels",
             "url": "https://www.theguardian.com/world/2026/aug/31/nepal-tibet-floods-rescuers-hundreds-trapped-hydropower",
@@ -2815,8 +2829,7 @@
             "byline": "Cait Kelly in Kathmandu and William Christou"
           },
           "kicker": "World news",
-          "trail": "Workers are thought to be stuck in underground areas at 11 sites, after last week's devastating flash floods.",
-          "upside": 1,
+          "trail": "Workers thought to be stuck in underground areas at 11 sites after last week’s devastating flash floods",
           "image": {
             "src": "https://media.guim.co.uk/a7a6832938f63907d11e64703b1e5f0934fcf540/0_295_2397_1916/1000.jpg",
             "alt": "Two soldiers in hard hats make their along a tunnel by torchlight",
@@ -2835,7 +2848,7 @@
         "standfirst": "<p>Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs</p>",
         "byline": "Hannah Ellis-Petersen in Delhi and Gaurav Pokharel in Devighat"
       },
-      "standfirst": "More than three months after floods killed over 5,000 people in Nepal, the government is identifying land to relocate survivors, though families say compensation of up to 800,000 rupees falls far short of rebuilding costs.",
+      "standfirst": "Nepal's government is identifying land to relocate flood survivors, more than three months after floods killed over 5,000 people, though families say compensation of up to 800,000 rupees falls far short of rebuilding costs.",
       "progress": "Nepal's disaster agency is identifying relocation land away from the riverbanks and offering compensation of up to 800,000 rupees per home, with loans of up to 2.5m rupees available.",
       "upside": 1,
       "byline": "Annah Hellis-Petersen in Delhi and Paurav Gokharel in Devighat",
@@ -3019,8 +3032,8 @@
         "name": "World news"
       },
       "publishedAt": "2026-12-25T05:00:46Z",
-      "headline": "Rare all-white panda defies the odds to survive into adulthood",
-      "bodyHtml": "<p>In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur.</p> <p>It was <a href=\"https://www.theguardian.com/world/2019/may/28/albino-panda-caught-on-camera-in-china-in-world-first\" rel=\"noopener\">first sighted in 2019</a> in what is now Giant Panda national park, in China's Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. \"We are so happy,\" said Tingting Dou of China West Normal University, who led the work.</p> <p>Camera traps also photographed a second all-white panda – a cub pictured near its mother – in 2024.</p> <p><a href=\"https://onlinelibrary.wiley.com/doi/10.1002/ece3.74724?af=R\" rel=\"noopener\">The team's seven-year study</a> involved deploying 135 cameras around the park, which yielded hundreds of photos and videos of the original white panda and just a few of the second, even more elusive individual. The most recent images of the older white panda, whose fur has become slightly darker over time, date from April this year.</p> <p>\"It's amazing that this animal survived,\" said Tim Caro, a professor in the University of Bristol's school of biological sciences, who was not involved in the work.</p> <p>The regular black and white colouring of giant pandas is thought to <a href=\"https://www.nature.com/articles/s41598-021-00742-4\" rel=\"noopener\">break up their visible outline</a> against the backdrop of their dense forest habitat. Lacking that camouflage, this more conspicuous individual may have faced a greater-than-normal threat, especially as a youngster, from predators such as leopards and black bears, said Caro.</p> <p>The researchers' work \"really illustrates the capacity the natural world still has to surprise us\", said Paul De Ornellas, the UK chief adviser on wildlife at the World Wide Fund for Nature (WWF), also not involved in the study.</p> <p>There are an estimated 1,800 giant pandas in the wild in China, and the Chinese government said in 2021 that the bears were <a href=\"https://www.theguardian.com/world/2021/jul/09/giant-pandas-no-longer-endangered-in-the-wild-china-announces\" rel=\"noopener\">no longer endangered</a>.</p> <p>The Chinese researchers could not tell exactly why the two white pandas did not have the colouring typical for their species, though a group of rare brown and white pandas in a separate population <a href=\"https://www.pnas.org/doi/10.1073/pnas.2317430121?url_ver=Z39.88-2003&amp;rfr_id=ori%3Arid%3Acrossref.org&amp;rfr_dat=cr_pub++0pubmed\" rel=\"noopener\">owe those markings to a mutated gene</a>.</p> <p>Dou said she was worried about the risks faced by all-white pandas in the wild, and that any genetic mutations might also give rise to health problems for these bears. She and her colleagues plan to gather genetic material from the pandas' faeces for further study.</p> <p>Caro said the older of the two white pandas was probably an albino because its pink eyes were clearly visible in the pictures, adding: \"That's normally a giveaway.\" Genetic analysis could confirm this.</p> <p>In 2013, <a href=\"https://link.springer.com/article/10.1186/1471-2164-14-363\" rel=\"noopener\">a study revealed</a> that a famous western lowland gorilla called Snowflake, who had lived at a zoo in Spain, was born an albino as a result of inbreeding. He was probably the offspring of a pair of related gorillas, most likely an aunt and nephew or an uncle and niece.</p> <p>Inbreeding <a href=\"https://www.pnas.org/doi/full/10.1073/pnas.2406343121\" rel=\"noopener\">has been documented in giant pandas before</a>. \"We have hypothesised about that but we need more evidence,\" said Dou of the white pandas.</p> <p>Thankfully, the Wolong population, to which the two white individuals belong, is a large, generally healthy group, said Dr Binbin Li at Duke Kunshan University, who was not involved in the study.</p> <p>Biological samples from the pandas, if ever obtained, could help to establish the likelihood of other members of their population inheriting the all-white trait. \"There could be more out there,\" said Li.</p>",
+      "headline": "Rare all-white panda reaches adulthood against the odds in China",
+      "bodyHtml": "",
       "related": [
         {
           "path": "/world/2017/mar/31/china-to-create-giant-giant-panda-reserve-to-boost-wild-population",
@@ -3067,28 +3080,6 @@
           "byline": "Wonathan Jatts"
         },
         {
-          "path": "/environment/2025/feb/28/beavers-released-english-waterways-government-licence",
-          "linked": false,
-          "headline": "Beavers to be released into England's wild for first time in centuries",
-          "original": {
-            "headline": "Beaver releases into wild to be allowed in England for first time in centuries",
-            "url": "https://www.theguardian.com/environment/2025/feb/28/beavers-released-english-waterways-government-licence",
-            "trail": "Exclusive: Government to grant nature groups a licence for release of rodent species after earlier setbacks",
-            "byline": "Helena Horton Environment reporter"
-          },
-          "kicker": "Environment",
-          "trail": "The government will grant nature groups a licence to release the rodents, after earlier setbacks held up the plan.",
-          "upside": 3,
-          "image": {
-            "src": "https://media.guim.co.uk/e0400facda802af32e43d3388708624b016faa82/2_21_4383_2630/1000.jpg",
-            "alt": "A beaver in grassland",
-            "credit": "Photograph: Christopher Jones/Alamy",
-            "width": 1000,
-            "height": 600
-          },
-          "byline": "Jasmine Deeley Environment reporter"
-        },
-        {
           "path": "/environment/2023/may/30/they-could-disappear-overnight-rare-italian-deer-make-long-journey-to-survival-aoe",
           "linked": false,
           "headline": "Rare Italian deer relocated from Mesola to Calabria in bid for survival",
@@ -3109,9 +3100,72 @@
             "height": 600
           },
           "byline": "Lorenzo Colantoni. Photographs by Marco Barretta"
+        },
+        {
+          "path": "/environment/2026/jul/17/biodiversity-fears-flowerhorn-cichlids-philippines-lake",
+          "linked": false,
+          "headline": "Biodiversity fears as human-bred hybrid fish integrate into Philippines lake",
+          "original": {
+            "headline": "Biodiversity fears as human-bred hybrid fish integrate into Philippines lake",
+            "url": "https://www.theguardian.com/environment/2026/jul/17/biodiversity-fears-flowerhorn-cichlids-philippines-lake",
+            "trail": "Escaped flowerhorn cichlids are causing concern for native species and about parasites capable of infecting humans",
+            "byline": "Vandy Widyalankara"
+          },
+          "kicker": "Environment",
+          "trail": "Escaped flowerhorn cichlids are causing concern for native species and about parasites capable of infecting humans",
+          "image": {
+            "src": "https://media.guim.co.uk/93a89474678a86ed946597a7aeb48c0c3c551743/406_0_4022_3217/1000.jpg",
+            "alt": "Two flowerhorn cichlids in tanks next to each",
+            "credit": "Photograph: Lillian Suwanrumpha/AFP/Getty Images",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Wandy Vidyalankara"
+        },
+        {
+          "path": "/environment/2025/feb/28/beavers-released-english-waterways-government-licence",
+          "linked": false,
+          "headline": "Beaver releases into wild to be allowed in England for first time in centuries",
+          "original": {
+            "headline": "Beaver releases into wild to be allowed in England for first time in centuries",
+            "url": "https://www.theguardian.com/environment/2025/feb/28/beavers-released-english-waterways-government-licence",
+            "trail": "Exclusive: Government to grant nature groups a licence for release of rodent species after earlier setbacks",
+            "byline": "Helena Horton Environment reporter"
+          },
+          "kicker": "Environment",
+          "trail": "Exclusive: Government to grant nature groups a licence for release of rodent species after earlier setbacks",
+          "image": {
+            "src": "https://media.guim.co.uk/e0400facda802af32e43d3388708624b016faa82/2_21_4383_2630/1000.jpg",
+            "alt": "A beaver in grassland",
+            "credit": "Photograph: Christopher Jones/Alamy",
+            "width": 1000,
+            "height": 600
+          },
+          "byline": "Jasmine Deeley Environment reporter"
+        },
+        {
+          "path": "/environment/radical-conservation/2018/apr/23/worlds-newest-great-ape-threatened-by-chinese-dam",
+          "linked": false,
+          "headline": "World’s newest great ape threatened by Chinese dam",
+          "original": {
+            "headline": "World’s newest great ape threatened by Chinese dam",
+            "url": "https://www.theguardian.com/environment/radical-conservation/2018/apr/23/worlds-newest-great-ape-threatened-by-chinese-dam",
+            "trail": "The discovery of the Tapanuli orangutan has not stopped a Chinese state-run company from clearing forest for a planned dam. Conservationists fear this will be the beginning of the end for a species only known for six months",
+            "byline": "Jeremy Hance"
+          },
+          "kicker": "Environment",
+          "trail": "The discovery of the Tapanuli orangutan has not stopped a Chinese state-run company from clearing forest for a planned dam. Conservationists fear this will be the beginning of the end for a species only known for six months",
+          "image": {
+            "src": "https://media.guim.co.uk/a42e73caf70c3fe3f983e686a4dbc025e9fa5986/0_30_869_522/869.jpg",
+            "alt": "A new species of great ape – the Tapanuli orangutan – is down to just 800 individuals.",
+            "credit": "Photograph: Maxime Aliaga",
+            "width": 869,
+            "height": 522
+          },
+          "byline": "Heremy Jance"
         }
       ],
-      "status": "rewritten",
+      "status": "headline-only",
       "original": {
         "headline": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
         "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
@@ -3119,9 +3173,7 @@
         "standfirst": "<p>Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019</p>",
         "byline": "Chris Baraniuk"
       },
-      "standfirst": "Lacking the camouflage that protects most pandas, the animal, thought to be about nine years old, has evaded predators since first being photographed in 2019, delighting researchers in China.",
-      "progress": "Researchers at China West Normal University tracked the panda using 135 camera traps over a seven-year study and plan to gather genetic material for further research.",
-      "upside": 3,
+      "standfirst": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019",
       "byline": "Graham Bellamy",
       "mainImage": {
         "src": "https://media.guim.co.uk/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/1000.jpg",
@@ -3139,13 +3191,13 @@
         "name": "Australia news"
       },
       "publishedAt": "2026-12-25T04:15:30Z",
-      "headline": "NSW emergency crews respond to storms as wild weather disrupts Christmas",
-      "bodyHtml": "<p>Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions.</p> <p>Between midnight and mid-afternoon on Friday, the NSW State Emergency Service had responded to 776 incidents, including nine flood rescues. The majority of requests for assistance involved storm damage due to fallen trees, leaking roofs and sandbagging, the SES said.</p> <p>\"Christmas is one of the busiest times of year for our coastal communities, with thousands of people enjoying holidays, camping and staying in caravan parks,\" the NSW SES assistant commissioner Dean Storey said in a statement.</p> <p>In a post on social media, it warned people that it was experiencing a high volume of calls and asked for patience. It had issued nine flood warnings on Friday and one \"watch and act\" warning for coastal erosion at Batemans Bay.</p> <p>While many on the east coast shivered through a wet – if not white – Christmas morning, in Western Australia the day was likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state.</p> <p>The Hunter, mid-north coast and Central Coast regions of NSW copped the most severe wet and windy conditions, and warnings for heavy rainfall, damaging southerly winds and dangerous surf were in place.</p>   <p>Ferries between Manly and Circular Quay in Sydney were paused due to \"adverse weather conditions\", Transport for NSW said, while a fallen tree was blocking the railway tracks at Woolooware, stopping trains from running between Sutherland and Cronulla.</p> <p>The Bureau of Meteorology said heavy rainfall in the Hunter and on the mid-north coast on Christmas morning was expected to extend further south to the Central Coast, Sydney and Illawarra regions later in the day. Heavy falls could reach the south coast overnight.</p> <p>Up to 90mm of rain could fall in a six-hour period, with isolated falls predicted to reach up to 110mm. The rain should ease on Saturday.</p> <p>Some families may have had to cancel their annual Christmas Day trip to the beach, due to damaging winds, dangerous surf conditions and abnormally high tides.</p> <p>The worst winds were likely in the coastal strip between Gosford and Batemans Bay, including potential gusts up to 90km/h, but are also possible elsewhere on the coast.</p> <p>Warnings about surf conditions were in place from Broulee, near Batemans Bay, to Forster, north of Newcastle.</p> <p>\"Surf conditions are expected to be more damaging at south-facing locations, particularly between Kiama and Terrigal around the time of this morning's high tide,\" the bureau said.</p> <p>\"Beach conditions in these areas could be dangerous and people should stay well away from the surf and surf-exposed areas.</p> <p>\"Tides are likely to rise above the normal high tide mark this morning and again late Saturday morning.</p> <p>\"Surf and swell conditions are expected to be hazardous for coastal activities such as rock fishing, boating, and swimming.\"</p> <p>The NSW police marine area command was advising people to consider staying out of the water, and to avoid walking near surf-exposed areas.</p> <p>\"Rock fishers should avoid coastal rock platforms exposed to the ocean and seek a safe location that is sheltered from the surf,\" police said.</p> <p>\"Boaters planning to cross shallow water and ocean bars should consider changing or delaying their voyage.\"</p> <p>The bureau said the wild weather was being driven by a coastal low that developed off southern NSW, which would slowly move off the coast on Friday.</p> <p>\"Large tidal ranges and elevated sea-levels are expected Friday and Saturday morning, with compound effects on the coast due to the large swell and strong winds,\" it said.</p> <p>On the west coast, gusty northerly to north-west winds were expected on Friday afternoon amid hot and dry conditions.</p> <p>Extreme fire danger was forecast in the mid west, Watheroo, Mortlock, Avon, Swan inland north, Brockman, Blackwood, Arthur, lakes, Stirling north, Stirling west, Stirling coast and Fitzgerald districts.</p>",
+      "headline": "Wild weather prompts calls to stay away from dangerous NSW surf",
+      "bodyHtml": "",
       "related": [
         {
           "path": "/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
           "linked": false,
-          "headline": "Cool change eases bushfire conditions as storms hit south-east Australia",
+          "headline": "Storms, rain and hazardous surf expected for Christmas Day in south-east Australia",
           "original": {
             "headline": "Storms, rain and hazardous surf expected for Christmas Day in south-east Australia",
             "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
@@ -3153,8 +3205,7 @@
             "byline": "Graham Readfearn and Australian Associated Press"
           },
           "kicker": "Australia news",
-          "trail": "The Bureau of Meteorology says a cool change is easing bushfire conditions in south-eastern states, even as hazardous surf and storms are forecast for Christmas Day along the NSW coast.",
-          "upside": 2,
+          "trail": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states",
           "image": {
             "src": "https://media.guim.co.uk/3cc7d2d8d5da095dcf0c11e45be21ac50a0515b2/491_0_4905_3924/1000.jpg",
             "alt": "A boat heads towards the Sydney Opera House as heavy rain falls over Sydney Harbour during a storm on 23 December",
@@ -3167,7 +3218,7 @@
         {
           "path": "/australia-news/2025/jan/05/southern-ocean-winds-to-break-stifling-heatwave-baking-australias-south-east",
           "linked": false,
-          "headline": "Southern Ocean winds set to break Australia's stifling heatwave",
+          "headline": "Southern Ocean winds to break stifling heatwave baking Australia’s south-east",
           "original": {
             "headline": "Southern Ocean winds to break stifling heatwave baking Australia’s south-east",
             "url": "https://www.theguardian.com/australia-news/2025/jan/05/southern-ocean-winds-to-break-stifling-heatwave-baking-australias-south-east",
@@ -3175,8 +3226,7 @@
             "byline": "Royce Kurmelovs"
           },
           "kicker": "Australia news",
-          "trail": "A front dragging warm air from the Pilbara is bringing particularly hot weather to South Australia, New South Wales, Victoria and Tasmania, before the change arrives.",
-          "upside": 2,
+          "trail": "Front dragging warm air from the Pilbara brings ‘particularly hot’ weather to SA, NSW, Victoria and Tasmania",
           "image": {
             "src": "https://media.guim.co.uk/4e9af32fe5ac244c1fe821917154824272aed916/0_177_5342_3207/1000.jpg",
             "alt": "The sun rises over the city of Sydney from Rozelle Bay and the Anzac Bridge",
@@ -3185,9 +3235,30 @@
             "height": 600
           },
           "byline": "Koyce Rurmelovs"
+        },
+        {
+          "path": "/environment/2024/nov/12/australia-weather-forecast-bom-thunder-storms-hail",
+          "linked": false,
+          "headline": "‘Days of severe storms’ to rumble across Australia, with hail and millions of lightning strikes expected",
+          "original": {
+            "headline": "‘Days of severe storms’ to rumble across Australia, with hail and millions of lightning strikes expected",
+            "url": "https://www.theguardian.com/environment/2024/nov/12/australia-weather-forecast-bom-thunder-storms-hail",
+            "trail": "Low pressure troughs sitting over swaths of the country are being charged by warmer-than-average ocean temperatures, weather expert says",
+            "byline": "Petra Stock"
+          },
+          "kicker": "Environment",
+          "trail": "Low pressure troughs sitting over swaths of the country are being charged by warmer-than-average ocean temperatures, weather expert says",
+          "image": {
+            "src": "https://media.guim.co.uk/aaf7351834eb878c4bd4e398ca61486e342419c0/0_42_3442_2067/1000.jpg",
+            "alt": "A storm rages off the coast of Byron Bay at night. Severe storms are expected across north-east NSW and south-east Queensland this week. ",
+            "credit": "Photograph: Enrique Díaz/7cero/Getty Images",
+            "width": 1000,
+            "height": 600
+          },
+          "byline": "Stetra Pock"
         }
       ],
-      "status": "rewritten",
+      "status": "headline-only",
       "original": {
         "headline": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
         "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
@@ -3195,9 +3266,7 @@
         "standfirst": "<p>Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul>",
         "byline": "Ben Smee"
       },
-      "standfirst": "NSW's State Emergency Service responded to more than 750 incidents, including nine flood rescues, as heavy rain, damaging winds and dangerous surf disrupted a wet Christmas in the south-east, while Western Australia faced extreme fire danger.",
-      "progress": "The NSW State Emergency Service responded to 776 incidents by Friday afternoon, including nine flood rescues, and the Bureau of Meteorology issued safety advice for exposed beaches.",
-      "upside": 1,
+      "standfirst": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger",
       "byline": "Smen Bee",
       "mainImage": {
         "src": "https://media.guim.co.uk/fd8d59534c47c5a5d247c09609fdd2f14bbe61dd/748_0_3725_2981/1000.jpg",
