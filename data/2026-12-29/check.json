@@ -1,0 +1,1947 @@
+[
+  {
+    "path": "/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The progress line ('De Souza is urging parents to start family activities now and to listen to children's worries as the ban approaches') almost exactly duplicates the standfirst's content rather than naming a distinct action, leaving three consecutive lines (headline, standfirst, progress) saying the same thing."
+      ]
+    }
+  },
+  {
+    "path": "/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+    "kind": "article",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline keeps the original's subject and angle (bakers struggling to meet AI-inspired cake demands) and merely swaps 'bemoan impossible' for 'test bakers' skills, industry says' — a cosmetic reframing, since the copy contains no genuine response, improvement or actor to justify the more upbeat verb."
+      ]
+    }
+  },
+  {
+    "path": "/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/28/the-relationship-that-made-me-mr-seddon-my-english-teacher-who-refused-to-give-up-on-me",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/28/the-resolution-i-kept-i-decided-to-call-my-dad-once-a-week-and-our-connection-deepened",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "'Flashbacks to 1962: ... Cuban missile crisis' becomes 'the 1962 Cuban stand-off', replacing the specific historical name of the event with a vaguer term.",
+      "'After a year of economic strangulation' is weakened to 'followed a year of economic pressure', softening the severity the original attributes to the embargo."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/us-news/2026/dec/28/sticky-toffee-pudding-california",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/28/the-party-that-went-wrong-the-birthday-so-embarrassing-it-took-me-20-years-to-recover",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/28/pre-loved-apps-charity-shops-cost-of-living-crisis-vinted-ebay",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/28/trump-cuba-war",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/28/europe-left-down-out-defeat-revival-pedro-sanchez-denmark-nativist",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/28/christmas-new-year-limbo-festive-tradition-teens-screens",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/28/1979-music-eras-revelatory-punk-funk-synth",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/commentisfree/2026/dec/28/the-guardian-view-on-50-years-of-punk-never-mind-the-bollocks-its-influence-still-plays-out",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/28/online-alcohol-detox-programme-is-flawed",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/28/new-immigration-rules-are-a-threat-to-britains-economy",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/science/2026/dec/28/starry-stories-to-steer-by",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/28/occupational-hazard-for-a-former-prince",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The rewrite is word-for-word identical to the original Guardian copy; no Optimist rewrite has been attempted."
+      ]
+    }
+  },
+  {
+    "path": "/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/sport/live/2026/dec/28/welsh-grand-national-chepstow-leopardstown-latest-horse-racing-live",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "'a leaked US offer of direct talks' asserts the talks were 'direct', a detail the given original ('leaked US talks proposal') does not state."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/28/reader-donations-guardian-charity-appeal",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "'communities devastated by climate crisis and extreme weather' is weakened to 'communities hit hard by the climate crisis and extreme weather', softening the severity of harm stated in the original."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline 'Cooler change set to ease Victoria and SA's ‘catastrophic’ fire danger' claims the cooler change will ease the fire danger itself, but the original only says Melbourne is waiting for the intense heat to ease; it does not say the fire danger will ease, and this is not a safe inference since cool changes in Australian bushfire conditions can also worsen danger via wind shifts."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/us-news/2026/dec/28/super-el-nino-california-climate",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/dec/27/eurostar-virgin-share-london-depot",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The added sentence 'Democrats look poised to introduce tighter tech regulation, though no law has passed yet' states that no law has passed, a detail not present in the given original and not verifiable from it."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/artanddesign/2026/dec/24/the-best-art-photography-and-architecture-of-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/tv-and-radio/ng-interactive/2026/dec/23/20-best-podcasts-of-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/28/in-bed-with-michelle-de-swarte-and-jordan-stephens-best-podcasts-of-the-week",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/games/2026/dec/22/hidden-gems-and-unexpected-favourites-the-best-games-of-2026-according-to-you",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/stage/2026/dec/23/old-wrecks-in-specs-still-like-to-have-lots-of-sex-fascinating-aida-fabulously-funny-bawdacious",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline and standfirst are left almost word-for-word identical to the original (only 'Bawdacious!' is dropped and 'never rest on their laurels' becomes 'still haven't rested on their laurels'); this is a cosmetic edit, not the fresh, warm treatment the brief requires for a no-setback feature."
+      ]
+    }
+  },
+  {
+    "path": "/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/stage/2026/dec/22/the-animals-come-to-the-table-wanamaker-playhouse-timberlake-wertenbaker",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/us-news/2026/dec/28/michelle-obama-history-genealogy",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The trail changes 'personal tragedy' to 'personal hardship', a real weakening into vagueness of what the original reports Dickens faced."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Downgrading 'personal tragedy' to 'personal hardship' softens a loss in the standfirst, which the brief's rule against minimising a loss does not allow."
+      ]
+    }
+  },
+  {
+    "path": "/recipes-from-feed/2026/aug/21/jimi-famurewas-leek-bacon-and-focaccia-breakfast-bake",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/recipes-from-feed/2026/aug/28/jimi-famurewas-spice-bag-traybake-recipe",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/recipes-from-feed/2026/jul/31/jimi-famurewas-banana-date-tahini-muffins-recipe",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/recipes-from-feed/2026/aug/14/jimi-famurewas-sausage-egg-and-shiitake-mazesoba-recipe",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/thefilter/2026/dec/27/best-picky-bits-snacks-twixmas-feast",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/thefilter/2026/dec/23/best-sad-light-lamp-therapy-lamp-tested-uk",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/money/2026/dec/28/anna-tims-dishonours-list-awards-worst-customer-service",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The added line 'The column has run for years, giving readers a public outlet for complaints companies often ignore' is not supported by the given original teaser, which says nothing about the column's history or purpose."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The added progress-style sentence credits the column with giving readers 'a public outlet for complaints companies often ignore', a response/achievement the given copy does not report; for a humour feature with no real setback the brief calls for this to be null, not invented."
+      ]
+    }
+  },
+  {
+    "path": "/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/food/2026/dec/28/chocolate-ice-box-tiramisu-cake-helen-goh-recipe",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/food/2026/dec/30/lemongrass-poussin-celeriac-som-tam-and-passion-fruit-creme-brulee-recipes-ravinder-bhogal",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline changes 'attempting a healthy makeover' to 'getting a healthy protein makeover', turning the original's hedged claim (snacks are only trying, and experts doubt it's needed) into a stated accomplishment the original does not support.",
+      "The added line 'Protein has become the hottest ingredient in snack aisles' is not stated in the given original."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/28/the-party-that-went-wrong-why-did-this-grown-man-keep-challenging-me-to-a-race",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/27/dining-across-the-divide-neil-kai",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/27/my-libido-is-high-but-my-wife-sees-sex-as-something-to-cross-off-her-to-do-list",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline and standfirst are nearly identical to the original (only 'cross off her to-do list' is swapped for 'a chore to tick off'); this is a cosmetic edit with no fresh treatment."
+      ]
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/27/the-moment-i-knew-new-years-eve-circus",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/money/2026/dec/23/tax-returns-kfc-cash-christmas-day",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/money/2026/dec/22/energy-firms-british-gas-eon",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/26/what-guardian-journalists-learned-in-2026",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/wellness/2026/dec/22/herbal-tea-healthy",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/fashion/2026/dec/23/jess-cartner-morley-on-fashion-low-slung-jeans-are-back-but-dont-panic",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/fashion/2026/dec/23/sali-hughes-on-beauty-eyeliners-stay-put-all-day",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/28/south-africa-spinning-motorsport",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/travel/2026/dec/28/england-winter-wassail-ceremonies-cider-smoke-morris-dancing",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/travel/2026/dec/21/10-great-uk-winter-walks-with-cosy-pub",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/travel/2026/dec/23/oslo-norway-saunas-art-fjord-cruise",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/28/walking-crotch-first-into-a-bollard-wasnt-the-worst-part",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/27/this-is-how-we-do-it-he-is-my-plaything",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline and standfirst are completely unchanged from the original, word for word, so no rewrite has been made at all."
+      ]
+    }
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/27/nostalgia-is-in-but-constantly-hankering-for-the-past-has-made-me-miserable",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/us-news/2026/dec/28/gavin-newsom-california-politics-democrats",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/money/2026/dec/22/great-britain-january-ofgem-jump-in-energy-bills",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/money/2026/nov/25/share-your-most-outrageous-experience-when-trying-to-rent-a-room-in-the-uk",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/culture/2026/dec/18/parents-have-you-shown-your-favourite-childhood-tv-or-film-to-your-child",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2025/mar/21/lords-watchdog-investigating-labour-peer-iain-mcnicol-treasury-crypto",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2023/may/07/labour-criticised-for-giving-global-banks-access-to-parliament-hsbc-natwest",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline changes 'Labour criticised for giving global banks access to parliament' to 'Labour faces questions over banks' access to parliament', weakening an accomplished criticism into vaguer, unresolved questioning — a different claim from what the original reports."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/technology/2023/feb/23/phoenix-community-capital-case-shines-light-on-uks-lobbying-problem",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The headline changes 'shines light on UK's lobbying problem' to 'raises questions about UK lobbying rules', softening the original's claim that the case exposes an established problem into a vaguer claim that it merely raises questions, and narrowing 'problem' to 'rules'."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2025/nov/24/house-of-lords-peers-richard-dannatt-david-evans-suspended-breaking-lobbying-rules",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The added line 'The Lords' standards watchdog suspended both peers following the investigation's findings' names a specific suspending body not stated in the given original."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2023/jul/20/lobbying-rules-to-be-tightened-in-long-awaited-response-to-greensill-scandal",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/dec/10/ofcom-teenagers-verify-age-uk-social-media-ban",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline 'Ofcom sets out how teenagers can verify their age under the social media ban' is a cosmetic edit of 'Ofcom lays out how teenagers can verify age when UK social media ban begins' - same subject, near-identical wording, no reframing."
+      ]
+    }
+  },
+  {
+    "path": "/media/2026/mar/22/study-children-social-media-anxiety-depression",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/nov/10/uk-social-media-ban-expansion-for-under-16s-could-cover-youtube-kids",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/media/2026/apr/21/social-media-executives-deny-addictive-children-roblox-tiktok-meta",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/media/2026/jan/20/uk-study-examine-effects-restricting-social-media-children",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/uk-news/2026/mar/01/uk-teenagers-pilot-social-media-ban-smartphone-restrictions",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2025/aug/13/claires-appoint-administrator-uk-ireland-jobs-risk",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "'affecting 2,150 jobs' weakens the original's 'putting 2,150 jobs at risk' into vague wording, losing the specific claim that the jobs are at risk of being lost."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Softening 'putting 2,150 jobs at risk' to 'affecting 2,150 jobs' minimises the one bad figure in a story with no upside, rather than stating it plainly as the brief requires."
+      ]
+    }
+  },
+  {
+    "path": "/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/oct/24/more-than-third-of-post-offices-in-tg-jones-stores-to-shut-by-early-2027",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/oct/29/poundland-brink-administration-12000-jobs-at-risk",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/oct/28/business-secretary-jonathan-reynolds-poundland-owner-gordon-brothers-administration-fears",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "'amid growing uncertainty about the retailer's future' replaces the original's specific 'as administration fears build' with vaguer wording, dropping the claim that the fear is specifically of administration/insolvency."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Turning 'administration fears build' into 'growing uncertainty about the retailer's future' minimises the setback instead of stating it plainly in the standfirst as the brief requires."
+      ]
+    }
+  },
+  {
+    "path": "/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "'OECD examines what an AI-driven market crash could mean for the world economy' turns the original's 'OECD warns' of a 'threat' into neutral examination, dropping the warning the OECD actually issued."
+    ],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "Changing 'warns' to 'examines' softens an explicit warning into a neutral study rather than stating the threat plainly and calmly, as the brief requires for a story with no upside - this misrepresents the piece rather than reframing it."
+      ]
+    }
+  },
+  {
+    "path": "/business/2025/jan/13/uk-low-middle-income-families-poorer-oecd-counterparts-study-western-europe",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2025/mar/17/donald-trump-trade-wars-global-growth-inflation-oecd-uk-tariffs",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/oct/16/brexit-economic-damage-andy-burnham-uk-business-eu-trading-relationship",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2025/jun/03/uk-slump-growth-2026-trump-tariffs-oecd-us-mexico-canada",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2017/mar/07/budget-2017-philip-hammond-oecd-upgrades-uk-growth",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/science/article/2024/aug/31/weight-loss-drugs-ozempic-slow-down-ageing-process-study",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2025/dec/01/who-says-weight-loss-drugs-are-new-chapter-in-fight-against-obesity",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/science/2026/jul/25/weight-loss-drug-side-effects-evidence-nausea-ozempic-face",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/science/2026/sep/07/glp1s-weight-loss-drugs-cravings-non-responders",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/science/2026/nov/14/children-iengland-prescribed-weight-loss-jabs",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "'Doctors call for specialist oversight of children prescribed GLP-1 jabs' builds the whole headline on a mere 'call for' action, which the brief explicitly says is too weak to carry a headline that leaves the reader feeling the world is being made better; the story (children under 12 prescribed jabs) should be scored 0/1 and the call for supervision kept in the standfirst, not stretched into the headline."
+      ]
+    }
+  },
+  {
+    "path": "/science/2026/apr/08/dna-could-help-explain-why-weight-loss-jabs-may-not-work",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/nov/22/ukraine-war-briefing-russian-cargo-ship-hit-by-drone-in-baltic-sea-as-finland-pm-says-conflict-spilling-over",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2025/may/22/ukraine-war-briefing-drones-blast-russian-plant-for-missile-and-fighter-jet-chips",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "'domestically made missiles behind Russia strike' drops the original's 'only Ukrainian-made missiles', losing the claim that no other country's missiles were used in the strike.",
+      "'11 people were killed elsewhere in Ukraine' narrows the original's '11 killed across Ukraine' (deaths spread across the country) to a single other place."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2025/aug/27/ukraine-war-briefing-russian-troops-inside-dnipropetrovsk-region-ukraine-says",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/world/2026/aug/16/ukraine-war-briefing-kyiv-faces-missile-barrage-after-zelenskyy-targets-russian-satellite-network",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2023/oct/09/businesses-turning-to-labour-says-darren-jones-shadow-treasury",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+    "kind": "preview",
+    "ok": false,
+    "issues": [
+      "The trail's 'after telling him he has a very good bullshit detector' asserts Narayan said this directly to Burnham in a specific telling moment; the given text only attributes the quote as a description, not that it was delivered to him this way."
+    ],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "'Mind calls for campaign to highlight AI chatbot dangers' builds the whole headline on a 'call for' campaign, which the brief treats as too weak a response to carry an optimistic headline; the underlying story (vulnerable people's 'existential' reliance on chatbots) should be scored 0/1, not headlined as if the call for a campaign were itself the news."
+      ]
+    }
+  },
+  {
+    "path": "/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/food/2026/nov/03/bakers-and-cake-lovers-have-you-used-ai-for-inspiration",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/politics/2026/sep/15/politicians-play-catchup-tech-bros-agree-decade-left-ai",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": false,
+      "issues": [
+        "The headline 'OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption' is lifted almost verbatim from the original (only the leading quote 'No longer a drill:' is dropped) - a cosmetic edit that keeps the same subject and wording rather than reframing around an upside."
+      ]
+    }
+  },
+  {
+    "path": "/technology/2026/oct/19/ai-tool-predict-cancer-survival-patient-selfie",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  },
+  {
+    "path": "/technology/2026/sep/15/syd-barrett-ai-chat-language-poetic-tech-bro-jargon-oversight",
+    "kind": "preview",
+    "ok": true,
+    "issues": [],
+    "tone": {
+      "ok": true,
+      "issues": []
+    }
+  }
+]
