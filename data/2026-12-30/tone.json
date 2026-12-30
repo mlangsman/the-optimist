@@ -1,0 +1,541 @@
+[
+  {
+    "path": "/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+    "kind": "article",
+    "field": "opening",
+    "severity": "warning",
+    "issue": "opening paragraph leans on \"warning\""
+  },
+  {
+    "path": "/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"UK population could shrink in 2027 for first time in more than 40 years, says thinktank\""
+  },
+  {
+    "path": "/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (91 per cent of the words are the same): \"Man arrested on suspicion of murder of tennis club chair\""
+  },
+  {
+    "path": "/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (92 per cent of the words are the same): \"China nears completion of new military runway in disputed South China Sea\""
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/29/the-resolution-i-kept-i-dedicated-a-year-to-fun-and-discovered-something-important",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"The resolution I kept: I dedicated a year to fun – and discovered something important\""
+  },
+  {
+    "path": "/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Aaron Sorkin's The Newsroom was deeply romantic about journalism – and would be 'impossible to do now'\""
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/29/the-party-that-went-wrong-i-turned-23-and-vodka-jelly-dripped-down-my-parents-windows",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"The party that went wrong: I turned 23 – and vodka jelly dripped down my parents' windows\""
+  },
+  {
+    "path": "/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"The spellbinding soprano who changed the world: Leontyne Price at 100\""
+  },
+  {
+    "path": "/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"panic\": \"As Britain edges towards a prewar footing, Guardian columnist Gaby Hinsliff says we may brace ourselves for hysteria and panic, but it's the loneliness and monotony we really need to prepare for.\""
+  },
+  {
+    "path": "/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour\""
+  },
+  {
+    "path": "/education/2026/dec/29/labour-must-take-action-to-save-our-universities",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"crisis\": \"Letters: Prof William Gaver, Dr Paul Greatrix and Prof Roger Brown respond to an editorial on the financial crisis in higher education.\""
+  },
+  {
+    "path": "/sport/2026/dec/29/the-sport-where-cheating-is-never-par-for-the-course",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"The sport where cheating is never par for the course\""
+  },
+  {
+    "path": "/us-news/2026/dec/29/in-the-wider-world-beyond-the-uk-1975-was-also-a-landmark-year",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"In the wider world beyond the UK, 1975 was also a landmark year\""
+  },
+  {
+    "path": "/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Australia v New Zealand: third men's Test, day five – live\""
+  },
+  {
+    "path": "/sport/live/2026/dec/29/horse-racing-updates-newbury-leopardstown-latest-news",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Lossiemouth storms to victory and Smokehouse continues dream season – as it happened\""
+  },
+  {
+    "path": "/society/2026/dec/29/child-on-parent-violence-police-figures-england",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (94 per cent of the words are the same): \"Police recorded more than 18,000 cases of children attacking parents in England last year\""
+  },
+  {
+    "path": "/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Elizabeth Holmes's lawyers ask judge to throw out fraud conviction\""
+  },
+  {
+    "path": "/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Suspension of refugee family reunions cost my girl her life, says UK-based father\""
+  },
+  {
+    "path": "/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Woman fatally shot by Oregon police officer was unarmed, authorities say\""
+  },
+  {
+    "path": "/business/2026/dec/29/us-economy-in-charts-2026",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Record-high gas prices, AI and inflation: the 2026 US economy in six charts\""
+  },
+  {
+    "path": "/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (93 per cent of the words are the same): \"Grid operator to spend almost £5bn to keep Britain's lights on in 2026\""
+  },
+  {
+    "path": "/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027\""
+  },
+  {
+    "path": "/us-news/2026/dec/29/venezuelan-new-years-eve-rituals",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Eating 12 grapes for good luck in 2027? Inside New Year's Eve rituals tied to Venezuelan culture\""
+  },
+  {
+    "path": "/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"The 50 best TV shows of 2026\""
+  },
+  {
+    "path": "/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"The 50 best albums of 2026\""
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Low-budget vagina! Richard E Grant's gaffe! It's the most jaw-dropping TV moments of 2026\""
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"TV tonight: Rhys Ifans and Laura Linney star in a deeply touching Parkinson's story\""
+  },
+  {
+    "path": "/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"'I carry with me an immortal erection!' The best TV you never watched in 2026\""
+  },
+  {
+    "path": "/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"'Hasn't been off my turntable': readers' best albums of the year\""
+  },
+  {
+    "path": "/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"'Madrid, you're boring me to death': the gloriously strange soundtrack of Spain's post-Franco underground\""
+  },
+  {
+    "path": "/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Shoegaze rippers, raw gay anthems – and is this Dexys' last stand? Five-star albums you may have missed this year\""
+  },
+  {
+    "path": "/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Frank Ocean's first song in six years stunningly evokes Christmas heartache – and new year's resolve\""
+  },
+  {
+    "path": "/books/2026/dec/29/the-phantom-mind-by-baland-jalal-review-the-science-of-nightmares",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"The Phantom Mind by Baland Jalal review – the science of nightmares\""
+  },
+  {
+    "path": "/books/2026/dec/29/compensation-by-augustine-cerf-review-a-savagely-funny-debut-about-surrogacy",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Compensation by Augustine Cerf review – a savagely funny debut about surrogacy\""
+  },
+  {
+    "path": "/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"collapse\", \"threat\": \"Dominik and family run down their year in video games, weighing the fun against the imminent threat of AI-accelerated creative collapse.\""
+  },
+  {
+    "path": "/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Massive missions and family play-alongs: 15 great games to binge on into next year\""
+  },
+  {
+    "path": "/games/2026/dec/22/20-best-video-games-of-2026",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"The 20 best video games of 2026\""
+  },
+  {
+    "path": "/stage/2026/dec/23/old-wrecks-in-specs-still-like-to-have-lots-of-sex-fascinating-aida-fabulously-funny-bawdacious",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"'Old wrecks in specs still like to have lots of sex': Fascinating Aïda's fabulously funny Bawdacious!\""
+  },
+  {
+    "path": "/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (88 per cent of the words are the same): \"Private Jones review: a star sniper sets his sights on Nurse Gwenolyn in a stirring, BSL-bolstered musical\""
+  },
+  {
+    "path": "/artanddesign/2026/dec/29/micha-bar-am-obituary",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Micha Bar-Am obituary\""
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/30/amanda-seyfried-jesse-eisenberg-match-celebrity-quotes-2026",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"From Amanda Seyfried to Jesse Eisenberg: match the celebrity to the quote they gave in 2026\""
+  },
+  {
+    "path": "/global-development/2026/dec/28/vehicle-art-nigeria-streets-commuters-canvas-decoration-trucks-buses-tricycles-nigerian-life",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Politics, prayers and pin-ups: a celebration of Nigeria's vibrant truck art\""
+  },
+  {
+    "path": "/monzo-money-diaries-international-edition/2026/dec/01/how-multi-currency-accounts-help-you-manage-money-abroad",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Your money, where you need it: how a multi-currency account can help when you live across borders\""
+  },
+  {
+    "path": "/following-firsts-from-puppy-to-guide-dog/2026/nov/02/sponsor-a-guide-dog-puppy-and-help-change-someones-life",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Unleash life: how sponsoring a guide dog puppy this Christmas could change someone's world\""
+  },
+  {
+    "path": "/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Outrageously good, ludicrously cheap: De'Longhi Stilosa EC230 coffee machine review\""
+  },
+  {
+    "path": "/thefilter/2026/dec/27/best-picky-bits-snacks-twixmas-feast",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"'Don't knock it until you've tried it': the best picky bits for a lazy but chic Twixmas feast\""
+  },
+  {
+    "path": "/thefilter/2024/dec/27/best-electric-blankets-heated-throws",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"'Like cuddling an oversized fluffy teddy bear': the best electric blankets and heated throws in the UK – tested\""
+  },
+  {
+    "path": "/food/2026/dec/29/baked-eggs-recipe-chorizo-judion-butter-beans-piquillo-peppers-jose-pizarro",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"José Pizarro's recipe for baked eggs with chorizo, judión butter beans and piquillo peppers\""
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/28/the-party-that-went-wrong-why-did-this-grown-man-keep-challenging-me-to-a-race",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"The party that went wrong: why did this grown man keep challenging me to a race?\""
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/26/what-guardian-journalists-learned-in-2026",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"From sugar swaps to patient parenting: 13 wellness hacks that changed our lives in 2026\""
+  },
+  {
+    "path": "/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (88 per cent of the words are the same): \"GLP-1 drugs could slow ageing process, say scientists\""
+  },
+  {
+    "path": "/wellness/2026/dec/22/herbal-tea-healthy",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (90 per cent of the words are the same): \"Are herbal teas good for you? Experts weigh in\""
+  },
+  {
+    "path": "/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"The silver dollar: why 50-plus influencers are fashion and beauty's hottest ticket\""
+  },
+  {
+    "path": "/fashion/2026/dec/23/sali-hughes-on-beauty-eyeliners-stay-put-all-day",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Sali Hughes on beauty: the eyeliners that stay put all day long\""
+  },
+  {
+    "path": "/lifeandstyle/2026/dec/29/the-party-that-went-wrong-i-turned-50-dancing-alone-crying-dressed-as-geri-halliwell",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"alarm\": \"My first mistake was telling everyone to dress as a 90s icon. Then I set off the fire alarm, forgot to pre-pay for the pizzas and teared up at the sound of my own name.\""
+  },
+  {
+    "path": "/uk-news/2026/dec/29/left-south-england-moved-house-scotland-heat-climate-change",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Tell us: have you left the south of England and moved to Scotland to escape the heat?\""
+  },
+  {
+    "path": "/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"NHS patients in England to be offered AI test that can predict heart attacks a decade in advance\""
+  },
+  {
+    "path": "/technology/2025/aug/30/doctors-ai-stethoscope-heart-disease-london",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Doctors develop AI stethoscope that can detect major heart conditions in 15 seconds\""
+  },
+  {
+    "path": "/society/2022/jun/08/gel-repairs-heart-attack-damage-improve-health-millions",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Gel that repairs heart attack damage could improve health of millions\""
+  },
+  {
+    "path": "/technology/2026/aug/31/superhuman-ai-tool-spots-heart-disease",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"'Superhuman' AI tool spots heart disease in less than 2 seconds\""
+  },
+  {
+    "path": "/commentisfree/2012/oct/01/population-future-caring-ageing-good-news",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"panic\": \"Danny Dorling: Don't panic. An ageing population is good news for the environment, for growth and for childcare.\""
+  },
+  {
+    "path": "/world/article/2024/jul/14/palestinians-killed-latest-attack-on-gaza-city-say-officials",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Dozens of Palestinians killed in latest attacks on Gaza City, officials say\""
+  },
+  {
+    "path": "/world/2026/nov/12/israeli-airstrike-nasser-hospital-gaza-kills-surgeon",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Israeli airstrike on Nasser hospital in Gaza kills surgeon and five others\""
+  },
+  {
+    "path": "/world/2024/sep/22/israeli-airstrike-gaza-city-school-beach-camp",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (91 per cent of the words are the same): \"Seven killed in Israeli airstrike on Gaza City school shelter\""
+  },
+  {
+    "path": "/world/2023/aug/17/china-building-airstrip-on-disputed-island-satellite-images-suggest",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"China building airstrip on disputed island, satellite images suggest\""
+  },
+  {
+    "path": "/world/2016/feb/17/china-places-missiles-woody-south-china-sea-islands",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Beijing places missile launchers on disputed South China Sea island\""
+  },
+  {
+    "path": "/world/2024/oct/26/china-building-counter-stealth-radar-on-disputed-south-china-sea-reef-satellite-pictures-suggest",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"China building 'counter-stealth' radar on disputed South China Sea reef, satellite pictures suggest\""
+  },
+  {
+    "path": "/world/2016/apr/04/vietnam-seizes-chinese-vessel-detains-crew",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Vietnam seizes Chinese vessel in South China Sea\""
+  },
+  {
+    "path": "/world/2016/jul/13/china-damns-international-court-after-south-china-sea-slapdown",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"warn\": \"The UN tribunal overwhelmingly rejected Beijing's claims to ownership of the strategic waterway, prompting China to warn of possible military escalation.\""
+  },
+  {
+    "path": "/world/2016/aug/10/vietnam-sends-rocket-launchers-to-the-south-china-sea",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Vietnam sends rocket launchers to the South China Sea\""
+  },
+  {
+    "path": "/film/2013/nov/28/philomena-lee-letter-defending-movie-catholics",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Philomena Lee issues letter defending film against anti-Catholic charge\""
+  },
+  {
+    "path": "/uk-news/2015/mar/09/latvia-complains-to-uk-parliament-over-forced-adoptions",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Latvia complains to UK parliament over forced adoptions\""
+  },
+  {
+    "path": "/world/2026/sep/18/ukraine-war-briefing-poland-warns-russian-strikes-kyiv-allies",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"warning\": \"Tusk travelled to Kyiv after warning that Russia would target Ukraine's allies; he says Moscow will not enter peace talks without Ukraine's 'total capitulation' and will try to inflict a 'tragically critical' winter. Day 1,668\""
+  },
+  {
+    "path": "/uk/2010/jan/05/snow-and-deep-freeze-continues",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"More travel disruption as heavy snow moves south\""
+  },
+  {
+    "path": "/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is unchanged from the original: \"Ukraine on track to connect most renewable energy in almost five years\""
+  },
+  {
+    "path": "/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+    "kind": "preview",
+    "field": "headline",
+    "severity": "warning",
+    "issue": "headline is a cosmetic edit of the original (100 per cent of the words are the same): \"Seven pieces of good US environment news that defied Trump's rollbacks\""
+  },
+  {
+    "path": "/society/2026/dec/28/reader-donations-guardian-charity-appeal",
+    "kind": "preview",
+    "field": "trail",
+    "severity": "warning",
+    "issue": "trail leans on \"devastated\": \"Donated funds from the 2026 appeal will support communities devastated by the climate crisis and extreme weather.\""
+  }
+]
