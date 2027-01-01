@@ -1,19 +1,5 @@
 [
   {
-    "path": "/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
-    "kind": "preview",
-    "field": "trail",
-    "severity": "warning",
-    "issue": "trail leans on \"catastrophic\": \"Trump's catastrophic actions in Iran and Cuba continue to blight the world, writes Guardian commentator Simon Tisdall – and Democrats must force a truce before it is too late.\""
-  },
-  {
-    "path": "/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril",
-    "kind": "preview",
-    "field": "headline",
-    "severity": "warning",
-    "issue": "headline is a cosmetic edit of the original (87 per cent of the words are the same): \"The Guardian view on loneliness: why we must not ignore our need for social connection\""
-  },
-  {
     "path": "/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
     "kind": "preview",
     "field": "headline",
@@ -42,25 +28,11 @@
     "issue": "headline is a cosmetic edit of the original (92 per cent of the words are the same): \"South Africa learn lessons and leave England searching for answers before decider\""
   },
   {
-    "path": "/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-    "kind": "preview",
-    "field": "headline",
-    "severity": "warning",
-    "issue": "headline is a cosmetic edit of the original (89 per cent of the words are the same): \"Fleetwood Town end Harrison Neal's contract over 'non-football incident'\""
-  },
-  {
     "path": "/football/2026/dec/31/five-great-premier-league-free-signings",
     "kind": "preview",
     "field": "headline",
     "severity": "warning",
     "issue": "headline is unchanged from the original: \"Five great Premier League free transfers, from Gullit to Okocha\""
-  },
-  {
-    "path": "/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-    "kind": "preview",
-    "field": "trail",
-    "severity": "warning",
-    "issue": "trail leans on \"crackdown\", \"fears\": \"Manuel Cuesta Morúa was detained shortly after the US attack on the naval base in Havana; his detention had raised fears of a crackdown on dissidents, and he remains under house arrest.\""
   },
   {
     "path": "/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
@@ -70,18 +42,18 @@
     "issue": "headline is unchanged from the original: \"Wildcats breed in English countryside for first time in more than a century\""
   },
   {
-    "path": "/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
+    "path": "/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
     "kind": "preview",
-    "field": "headline",
+    "field": "trail",
     "severity": "warning",
-    "issue": "headline is a cosmetic edit of the original (92 per cent of the words are the same): \"Rock dust trials could remove millions of tonnes of UK CO2 every year\""
+    "issue": "trail leans on \"warns\": \"The thinktank warns Burnham's 'growth in every postcode' goal will fail unless regional investment changes.\""
   },
   {
     "path": "/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
     "kind": "preview",
     "field": "trail",
     "severity": "warning",
-    "issue": "trail leans on \"feared\": \"Rescue teams in Indian-administered Kashmir have recovered 28 bodies so far, with dozens feared dead in total, amid the region's most severe winter storm in decades.\""
+    "issue": "trail leans on \"feared\": \"Rescue teams in Indian-administered Kashmir have recovered 28 bodies so far, with dozens more feared dead, amid the region's most severe winter storm in decades.\""
   },
   {
     "path": "/books/2026/dec/31/what-were-reading-writers-and-readers-on-the-books-they-enjoyed-in-december",
@@ -140,13 +112,6 @@
     "issue": "headline is a cosmetic edit of the original (88 per cent of the words are the same): \"From GTA to retro C64s: our most popular gaming articles of the year\""
   },
   {
-    "path": "/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
-    "kind": "preview",
-    "field": "trail",
-    "severity": "warning",
-    "issue": "trail leans on \"collapse\", \"threat\": \"Dominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent threat of AI-accelerated creative collapse.\""
-  },
-  {
     "path": "/music/2026/dec/31/mitch-murray-obituary",
     "kind": "preview",
     "field": "headline",
@@ -201,13 +166,6 @@
     "field": "headline",
     "severity": "warning",
     "issue": "headline is unchanged from the original: \"Lemongrass poussin, celeriac som tam and passion fruit creme brulee: Ravinder Bhogal’s New Year’s Eve recipes\""
-  },
-  {
-    "path": "/lifeandstyle/2026/dec/31/the-relationship-that-made-me-my-mother-who-almost-died-then-ran-54-marathons",
-    "kind": "preview",
-    "field": "headline",
-    "severity": "warning",
-    "issue": "headline is unchanged from the original: \"The relationship that made me: my mother, who almost died – then ran 54 marathons\""
   },
   {
     "path": "/lifeandstyle/2027/jan/01/my-mother-got-us-ill-at-christmas-should-i-tell-her-how-disappointed-i-am",
@@ -287,59 +245,10 @@
     "issue": "headline is unchanged from the original: \"Monkey see, monkey tee: how internet memes become merch ‘within minutes’\""
   },
   {
-    "path": "/lifeandstyle/2026/dec/30/the-resolution-i-kept-i-quit-reading-celebrity-gossip-and-learned-some-hard-truths",
-    "kind": "preview",
-    "field": "trail",
-    "severity": "warning",
-    "issue": "trail leans on \"spiralling\": \"A spiralling habit of gawking at pop stars' cellulite and actors' breakups was surprisingly hard to give up, one writer found, once they decided to quit.\""
-  },
-  {
     "path": "/lifeandstyle/2016/dec/29/new-years-eve-world-15-drinks",
     "kind": "preview",
     "field": "headline",
     "severity": "warning",
     "issue": "headline is a cosmetic edit of the original (90 per cent of the words are the same): \"Around the world in 15 New Year's Eve drinks\""
-  },
-  {
-    "path": "/uk-news/2021/jan/11/police-in-england-and-wales-face-targets-in-return-for-20000-new-officers",
-    "kind": "preview",
-    "field": "trail",
-    "severity": "warning",
-    "issue": "trail leans on \"fear\": \"The Home Office is seeking cuts of up to 20% in a range of crimes, but police fear a return to a target-driven approach.\""
-  },
-  {
-    "path": "/uk-news/2026/jan/26/labour-announces-policing-overhaul-critics-fear-centralise-power",
-    "kind": "preview",
-    "field": "trail",
-    "severity": "warning",
-    "issue": "trail leans on \"fear\": \"The home secretary will regain the authority to sack chief constables and set crime-fighting targets in England and Wales, though critics fear the changes will centralise power.\""
-  },
-  {
-    "path": "/world/2026/jul/23/trump-says-he-is-close-to-decision-on-largest-yet-attack-on-iran",
-    "kind": "preview",
-    "field": "headline",
-    "severity": "warning",
-    "issue": "headline is a cosmetic edit of the original (91 per cent of the words are the same): \"Trump says decision on 'massive attack' against Iran is close\""
-  },
-  {
-    "path": "/world/2026/apr/07/israel-warns-iran-lives-at-risk-if-they-use-trains-trump-deadline",
-    "kind": "preview",
-    "field": "headline",
-    "severity": "warning",
-    "issue": "headline is a cosmetic edit of the original (92 per cent of the words are the same): \"Trump says 'a whole civilisation will die' if Iran ignores demands\""
-  },
-  {
-    "path": "/business/2012/feb/14/landline-mobile-phone-costs-fall",
-    "kind": "preview",
-    "field": "trail",
-    "severity": "warning",
-    "issue": "trail leans on \"warns\": \"The regulator has confirmed landline-to-mobile call charges will fall by 85% from April 2015, though Vodafone warns some fixed-line companies are not passing the savings on to customers.\""
-  },
-  {
-    "path": "/lifeandstyle/2018/jul/14/kiefer-sutherland-my-greatest-fear-is-of-being-humiliated",
-    "kind": "preview",
-    "field": "trail",
-    "severity": "warning",
-    "issue": "trail leans on \"fear\": \"The actor and singer-songwriter, 51, talks about being a twin, playing his first gig, growing up in a political family – and his greatest fear, of being humiliated.\""
   }
 ]

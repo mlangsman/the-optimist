@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T05:44:05.587Z",
+  "generatedAt": "2027-01-01T06:14:52.066Z",
   "engine": "claude-code",
   "front": [
     {
@@ -45,6 +45,44 @@
             "alt": "Sheila Hancock."
           },
           "byline": "Heila Shancock"
+        },
+        {
+          "path": "/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+          "linked": false,
+          "headline": "Book lovers turn to StoryGraph and Fable to track their reading goals",
+          "original": {
+            "headline": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+            "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+            "trail": "Keen readers are quitting the Amazon-owned app and signing up to competitors such as StoryGraph and Fable to track their reading goal progress",
+            "byline": "Rosie Peters-McDonald"
+          },
+          "kicker": "Books",
+          "trail": "Keen readers, who say big corporations have sucked the joy out of reading, are quitting the Amazon-owned app Goodreads and signing up to competitors such as StoryGraph and Fable.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/2fe323606238cf0d00afa80b048147498757912b/230_0_5600_4480/master/5600.jpg?width=620&dpr=1&s=none&crop=1%3A1",
+            "alt": "Woman holding a book and phone"
+          },
+          "byline": "Posie Reters-McDonald"
+        },
+        {
+          "path": "/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
+          "linked": false,
+          "headline": "The fashion moments, and one jacket, that defined 2026",
+          "original": {
+            "headline": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
+            "url": "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
+            "trail": "From Zendaya and Margot Robbie taking method dressing to new heights and Dior in Dublin, we run down the most significant fashion moments of the year",
+            "byline": "Chloe Mac Donnell"
+          },
+          "kicker": "Fashion",
+          "trail": "From Zendaya and Margot Robbie's bold method dressing to Dior in Dublin, we run down the year's most significant fashion moments – including the jacket that tanked the stock market.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/5b25b663854080fd53ef77b205c11a6c01cb3534/0_0_4428_4428/master/4428.jpg?width=620&dpr=1&s=none&crop=1%3A1",
+            "alt": "Jensen Huang, Zendaya in a sculpted white gown, and Pamela Anderson in metallic fringe"
+          },
+          "byline": "Helena Bellamy Donnell"
         }
       ]
     },
@@ -52,6 +90,27 @@
       "id": "news",
       "title": "News",
       "cards": [
+        {
+          "path": "/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+          "linked": true,
+          "headline": "BT to make calls free across all 10,000 of its UK phone boxes",
+          "original": {
+            "headline": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+            "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+            "trail": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected",
+            "standfirst": "<p>Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected</p>",
+            "byline": "Nadeem Badshah"
+          },
+          "kicker": "Business",
+          "trail": "The telecoms group will also upgrade and preserve its remaining kiosks as part of a pledge to keep communities connected.",
+          "progress": "In 2026, BT cleaned and painted 1,000 red phone boxes and is installing 50 defibrillators across the UK.",
+          "upside": 3,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Phone box in a rural area."
+          },
+          "byline": "Badeem Nadshah"
+        },
         {
           "path": "/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
           "linked": false,
@@ -94,8 +153,8 @@
         },
         {
           "path": "/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-          "linked": false,
-          "headline": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
+          "linked": true,
+          "headline": "Home Office says new standard will ensure equal policing for all",
           "original": {
             "headline": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
             "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
@@ -104,7 +163,9 @@
             "byline": "Aletha Adu Political correspondent"
           },
           "kicker": "UK news",
-          "trail": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communities",
+          "trail": "Exclusive: the former senior Met officer says the home secretary is putting officers' lives at risk and undermining efforts to protect black and Asian communities by lending credibility to the claims.",
+          "progress": "The Home Office says it is introducing a new impartiality standard so that every community is policed equally and fairly.",
+          "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/5fcdac1dad52e16d28d7b22d74c0643f7e6068d2/547_0_7920_6336/master/7920.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Neil Basu stands in a marble-lined arched corridor of the Old Bailey, hands clasped"
@@ -112,23 +173,44 @@
           "byline": "Tamsin Carmichael Political correspondent"
         },
         {
-          "path": "/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-          "linked": false,
-          "headline": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+          "path": "/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+          "linked": true,
+          "headline": "Fahnbulleh vows to bring energy bills closer to European levels",
           "original": {
-            "headline": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-            "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-            "trail": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected",
-            "standfirst": "<p>Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected</p>",
-            "byline": "Nadeem Badshah"
+            "headline": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
+            "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+            "trail": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year",
+            "standfirst": "<p>Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year</p><ul><li><p><a href=\"https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike\">How to switch providers and is it worth it?</a></p></li></ul>",
+            "byline": "Jillian Ambrose Energy correspondent"
           },
-          "kicker": "Business",
-          "trail": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected",
+          "kicker": "Money",
+          "trail": "The cap increase will wipe out £100 in support payments, meaning the typical household's gas and electricity bill climbs by £440 a year.",
+          "progress": "The government says a £100 payment will give eligible households 'breathing space' while it works to fix the energy market.",
+          "upside": 1,
           "image": {
-            "src": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Phone box in a rural area."
+            "src": "https://i.guim.co.uk/img/media/7c20128c0c648ba98d586635cd33f24350e12166/1097_46_6116_4893/master/6116.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "An egg is boiled in bubbling water in a metal saucepan on a gas hob with a blue flame."
           },
-          "byline": "Badeem Nadshah"
+          "byline": "Illian Jambrose Energy correspondent"
+        },
+        {
+          "path": "/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "linked": false,
+          "headline": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "original": {
+            "headline": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+            "trail": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February",
+            "standfirst": "<p>Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February</p>",
+            "byline": "Patrick Wintour Diplomatic editor"
+          },
+          "kicker": "World news",
+          "trail": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February",
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Araghchi speaks at a podium amid rubble with children's photo backpacks displayed"
+          },
+          "byline": "Watrick Pintour Diplomatic editor"
         },
         {
           "path": "/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
@@ -179,7 +261,7 @@
         {
           "path": "/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
           "linked": false,
-          "headline": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
+          "headline": "Pitt Rivers Museum rethinks its displays to present other cultures fairly",
           "original": {
             "headline": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
             "url": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
@@ -187,7 +269,9 @@
             "byline": "David Batty"
           },
           "kicker": "Education",
-          "trail": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’",
+          "trail": "The Pitt Rivers Museum will revise its exhibits to end their racist portrayal of cultures, rejecting the colonial framing of specific groups as either 'savage' or 'civilised'.",
+          "progress": "The museum says it will revise its displays to remove colonial framing of the cultures shown.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/3e22fc0e0f86c9d11880f7554098060d2b0cf0cd/852_0_4800_3840/500.jpg"
           },
@@ -196,7 +280,7 @@
         {
           "path": "/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
           "linked": false,
-          "headline": "Everything everywhere not all at once: why scientists are working to redefine the second",
+          "headline": "Ultra-precise atomic clocks could help the world redefine the second by 2030",
           "original": {
             "headline": "Everything everywhere not all at once: why scientists are working to redefine the second",
             "url": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
@@ -204,7 +288,9 @@
             "byline": "Tory Shepherd"
           },
           "kicker": "Science",
-          "trail": "In 2030 the world will decide on the new definition of a second using new super-accurate optical atomic clocks. But why does that matter?",
+          "trail": "In 2030 the world will decide on a new definition of the second, using ultra-precise optical atomic clocks.",
+          "progress": "A global vote on the new definition, using these optical clocks, is due in 2030.",
+          "upside": 3,
           "image": {
             "src": "https://media.guim.co.uk/4194f0eb4347d73c038560ce032ae4deac25e919/372_0_2880_2304/500.jpg"
           },
@@ -213,7 +299,7 @@
         {
           "path": "/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
           "linked": false,
-          "headline": "Scientists taking ingenious steps in search for aliens",
+          "headline": "Beyond radio signals: scientists widen the search for alien life",
           "original": {
             "headline": "Scientists taking ingenious steps in search for aliens",
             "url": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
@@ -221,7 +307,9 @@
             "byline": "Nicola Davis Science correspondent"
           },
           "kicker": "Science",
-          "trail": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events",
+          "trail": "The search for extraterrestrial life has long relied on scanning for radio signals, but researchers are now also looking for unusual events.",
+          "progress": "Researchers are now scanning for unusual cosmic events, not just radio signals, in the search for life.",
+          "upside": 3,
           "image": {
             "src": "https://media.guim.co.uk/2701346511e8daf3727c4c8c083e77c56d8be152/0_1_5000_3998/500.jpg"
           },
@@ -230,7 +318,7 @@
         {
           "path": "/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are",
           "linked": false,
-          "headline": "Eight years in the making: a documentary reveals everyday life in the Falklands",
+          "headline": "Argentinian film-maker's passion project reveals Falkland islanders as they are",
           "original": {
             "headline": "‘Who is living there?’ Argentinian film-maker’s passion project reveals Falkland islanders as they are",
             "url": "https://www.theguardian.com/uk-news/2026/dec/30/who-is-living-there-argentine-film-makers-passion-project-reveals-falkland-islanders-as-they-are",
@@ -272,9 +360,28 @@
           "byline": "Ichard Radams Education editor"
         },
         {
+          "path": "/world/2026/dec/31/obama-cuba-negotiator-ricardo-zuniga-trump-airstrikes-escalation",
+          "linked": false,
+          "headline": "Ricardo Zúñiga, who helped thaw US-Cuba ties, urges calm over Trump's strikes",
+          "original": {
+            "headline": "Obama’s Cuba negotiator Ricardo Zúñiga on Trump’s airstrikes: ‘It’s a recipe for unintended escalation’",
+            "url": "https://www.theguardian.com/world/2026/dec/31/obama-cuba-negotiator-ricardo-zuniga-trump-airstrikes-escalation",
+            "trail": "His efforts led to a historic thaw in US-Cuba ties. Now, the former national security official is watching it all go to waste",
+            "byline": "Tom Phillips Latin America correspondent"
+          },
+          "kicker": "World news",
+          "trail": "Zúñiga's diplomacy led to a historic thaw in relations between the two countries. Now the former US national security official says Trump's approach is a recipe for unintended escalation, and he is watching that progress go to waste.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/ff638c05d74970c77de80c8263851a990df096ba/183_0_2514_2011/master/2514.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Raul Castro,Barack ObamaFILE - In this March 21, 2016 file photo, Cuban President Raul Castro, right, lifts up the arm of U.S. President Barack Obama, at the conclusion of their joint news conference at the Palace of the Revolution, in Havana, Cuba. Next year will likely be Castro’s toughest year in office since he took power in 2006, as the 85-year-old general faces a possible economic recession alongside a hostile new U.S. administration promising to undo measures that gave many Cubans expectations of a better future. (AP Photo/Ramon Espinosa, File)"
+          },
+          "byline": "Phom Tillips Latin America correspondent"
+        },
+        {
           "path": "/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months",
           "linked": false,
-          "headline": "The 27 sporting events worth clearing your diary for in 2027",
+          "headline": "A home Ashes, Ryder Cup and two World Cups highlight sport in 2027",
           "original": {
             "headline": "27 for 2027: unmissable sporting events over the next 12 months",
             "url": "https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months",
@@ -289,24 +396,50 @@
             "alt": "(L-R) Paul Townend on I Am Maximus; England netball’s Helen Housby; Masters champion Rory McIlroy; England fast bowler Jofra Archer; England midfielder Georgia Stanway; Wimbledon champion Linda Noskova; France full-back Théo Attissogbe."
           },
           "byline": "Nachin Sakrani"
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "title": "Features",
+      "cards": [
+        {
+          "path": "/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+          "linked": false,
+          "headline": "Book lovers turn to StoryGraph and Fable to track their reading goals",
+          "original": {
+            "headline": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+            "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+            "trail": "Keen readers are quitting the Amazon-owned app and signing up to competitors such as StoryGraph and Fable to track their reading goal progress",
+            "byline": "Rosie Peters-McDonald"
+          },
+          "kicker": "Books",
+          "trail": "Keen readers, who say big corporations have sucked the joy out of reading, are quitting the Amazon-owned app Goodreads and signing up to competitors such as StoryGraph and Fable.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/2fe323606238cf0d00afa80b048147498757912b/106_0_3585_4480/master/3585.jpg?width=620&dpr=1&s=none&crop=4%3A5",
+            "alt": "Woman holding a book and phone"
+          },
+          "byline": "Posie Reters-McDonald"
         },
         {
-          "path": "/world/2026/dec/31/obama-cuba-negotiator-ricardo-zuniga-trump-airstrikes-escalation",
+          "path": "/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
           "linked": false,
-          "headline": "Obama’s Cuba negotiator Ricardo Zúñiga on Trump’s airstrikes: ‘It’s a recipe for unintended escalation’",
+          "headline": "The fashion moments, and one jacket, that defined 2026",
           "original": {
-            "headline": "Obama’s Cuba negotiator Ricardo Zúñiga on Trump’s airstrikes: ‘It’s a recipe for unintended escalation’",
-            "url": "https://www.theguardian.com/world/2026/dec/31/obama-cuba-negotiator-ricardo-zuniga-trump-airstrikes-escalation",
-            "trail": "His efforts led to a historic thaw in US-Cuba ties. Now, the former national security official is watching it all go to waste",
-            "byline": "Tom Phillips Latin America correspondent"
+            "headline": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
+            "url": "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
+            "trail": "From Zendaya and Margot Robbie taking method dressing to new heights and Dior in Dublin, we run down the most significant fashion moments of the year",
+            "byline": "Chloe Mac Donnell"
           },
-          "kicker": "World news",
-          "trail": "His efforts led to a historic thaw in US-Cuba ties. Now, the former national security official is watching it all go to waste",
+          "kicker": "Fashion",
+          "trail": "From Zendaya and Margot Robbie's bold method dressing to Dior in Dublin, we run down the year's most significant fashion moments – including the jacket that tanked the stock market.",
+          "upside": 2,
           "image": {
-            "src": "https://i.guim.co.uk/img/media/ff638c05d74970c77de80c8263851a990df096ba/183_0_2514_2011/master/2514.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Raul Castro,Barack ObamaFILE - In this March 21, 2016 file photo, Cuban President Raul Castro, right, lifts up the arm of U.S. President Barack Obama, at the conclusion of their joint news conference at the Palace of the Revolution, in Havana, Cuba. Next year will likely be Castro’s toughest year in office since he took power in 2006, as the 85-year-old general faces a possible economic recession alongside a hostile new U.S. administration promising to undo measures that gave many Cubans expectations of a better future. (AP Photo/Ramon Espinosa, File)"
+            "src": "https://i.guim.co.uk/img/media/5b25b663854080fd53ef77b205c11a6c01cb3534/164_0_3780_4724/master/3780.jpg?width=620&dpr=1&s=none&crop=4%3A5",
+            "alt": "Jensen Huang, Zendaya in a sculpted white gown, and Pamela Anderson in metallic fringe"
           },
-          "byline": "Phom Tillips Latin America correspondent"
+          "byline": "Helena Bellamy Donnell"
         }
       ]
     },
@@ -345,7 +478,6 @@
           },
           "kicker": "Environment",
           "trail": "Legal action against states, datacentres and fossil fuel offenders is proving more effective than stalled Cop31 talks at holding polluters to account.",
-          "progress": "With global climate talks stalled, courts have emerged as this year's more effective route to holding polluters to account.",
           "upside": 3,
           "image": {
             "src": "https://i.guim.co.uk/img/media/fa98c8d537a694cb86ff906379c1849f6647dd09/1469_221_3931_3145/master/3931.jpg?width=620&dpr=1&s=none&crop=5%3A4",
@@ -395,7 +527,7 @@
         {
           "path": "/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
           "linked": false,
-          "headline": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+          "headline": "Andrew Garfield on playing Sam Altman and our buried need for intimacy",
           "original": {
             "headline": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
             "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
@@ -403,7 +535,8 @@
             "byline": "Catherine Shoard"
           },
           "kicker": "Film",
-          "trail": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse",
+          "trail": "Garfield plays OpenAI's Sam Altman in Simon Rich's story Artificial. He talks about vampirism, recipes and how slowly awareness of the AI apocalypse is dawning.",
+          "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Guardian G2Andrew Garfield (plays Sam Altman) with writer Simon Rich (writer) for the film Artificial (2026)"
@@ -458,7 +591,7 @@
         {
           "path": "/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
           "linked": false,
-          "headline": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars",
+          "headline": "Democrats should act now to pull Trump back from his wars",
           "original": {
             "headline": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars",
             "url": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
@@ -466,7 +599,8 @@
             "byline": "Simon Tisdall"
           },
           "kicker": "Opinion",
-          "trail": "Trump knows he will have to act in the new year, as his catastrophic actions in Iran and Cuba continue to blight the world. He must be forced into a truce – before it’s too late, says Guardian foreign affairs commentator Simon Tisdall",
+          "trail": "Trump's ruinous actions in Iran and Cuba continue to blight the world, writes Guardian commentator Simon Tisdall – and Democrats must force a truce before it is too late.",
+          "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/b022fca9e4528051d95a61a54d48f4bcb7523a44/406_0_4742_3792/master/4742.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "An anti-Trump billboard in Tehran, Iran, in September 2026."
@@ -563,7 +697,7 @@
         {
           "path": "/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril",
           "linked": false,
-          "headline": "The Guardian view on loneliness: we ignore the need for social connection at our peril",
+          "headline": "The Guardian view: young people's need for friendship deserves action",
           "original": {
             "headline": "The Guardian view on loneliness: we ignore the need for social connection at our peril",
             "url": "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril",
@@ -571,7 +705,8 @@
             "byline": "Editorial"
           },
           "kicker": "Opinion",
-          "trail": "Editorial: Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at growing concerns about young people who lack friends",
+          "trail": "As the Guardian's new year leader series looks ahead to 2027, today's editorial examines growing concern about young people who lack friends.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/e1b5b738bd051ca8e4fbf5cb092f9127fa4dda1b/370_0_3696_2957/500.jpg"
           },
@@ -634,14 +769,15 @@
         {
           "path": "/society/2026/dec/31/a-safe-walk-in-the-park-is-no-easy-feat",
           "linked": false,
-          "headline": "A safe walk in the park is no easy feat",
+          "headline": "Readers on autumnal abundance, classical education and new year hopes",
           "original": {
             "headline": "A safe walk in the park is no easy feat",
             "url": "https://www.theguardian.com/society/2026/dec/31/a-safe-walk-in-the-park-is-no-easy-feat",
             "trail": "Brief letters: Predatory behaviour | Making trends unfashionable | A classical education | Autumnal abundance | New year resolutions"
           },
           "kicker": "Society",
-          "trail": "Brief letters: Predatory behaviour | Making trends unfashionable | A classical education | Autumnal abundance | New year resolutions",
+          "trail": "Brief letters also cover predatory behaviour in parks, making trends unfashionable and a classical education.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/8849376b679ecb20fd585489a5f33ced65cac6d6/0_0_3535_2828/500.jpg"
           }
@@ -773,28 +909,9 @@
           "byline": "Nachin Sakrani"
         },
         {
-          "path": "/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-          "linked": false,
-          "headline": "Fleetwood Town end Harrison Neal's contract over 'non-football incident'",
-          "original": {
-            "headline": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
-            "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-            "trail": "League Two club Fleetwood Town have terminated the contract of midfielder Harrison Neal ‘on the grounds of gross misconduct’",
-            "byline": "Guardian sport"
-          },
-          "kicker": "Football",
-          "trail": "League Two club Fleetwood Town have ended the contract of midfielder Harrison Neal 'on the grounds of gross misconduct'.",
-          "upside": 1,
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/af5c2db588833e137c9fc9e2f0c8c136d6a15184/0_239_2259_1807/master/2259.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Harrison Neal, pictured playing for Fleetwood in November 2025"
-          },
-          "byline": "Guardian sport"
-        },
-        {
           "path": "/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
           "linked": false,
-          "headline": "The best, worst and weirdest of American sports in 2026",
+          "headline": "Guardian US hands out 66 yearbook superlatives for sport in 2026",
           "original": {
             "headline": "The best, worst and weirdest of American sports in 2026",
             "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
@@ -802,12 +919,94 @@
             "byline": "Ella Brockway, Gabriel Baumgaertner, Claire de Lune, Beau Dure, Lee Escobedo, Bryan Armen Graham, Andrew Lawrence, David Lengel, Nicholas Levine, Jeff Rueter, Leon Sonkin and Karim Zidan"
           },
           "kicker": "Sport",
-          "trail": "From Jack Hughes’s gap-toothed grin to Bill Belichick’s aura death, Guardian US contributors hand out 66 yearbook superlatives for the sporting class of 2026",
+          "trail": "From Jack Hughes's gap-toothed grin to Bill Belichick's 'aura death', Guardian US contributors look back on the quirks and character of the 2026 sporting year.",
+          "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/d5ca60613e2a5a32247e588a6c0fdc240d64ffaf/0_0_5000_4000/master/5000.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Clockwise from top left: The World Cup, Alysa Liu, Sydney Sweeney, Jack Hughes, Ski Jump Penisgate."
           },
           "byline": "Brella Ockway, Babriel Gaumgaertner, Claire de Lune, Deau Bure, Ee Lescobedo, Yan Brarmen Graham, Landrew Awrence, Lavid Dengel, Licholas Nevine, Reff Jueter, Seon Lonkin and Zarim Kidan"
+        },
+        {
+          "path": "/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+          "linked": false,
+          "headline": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+          "original": {
+            "headline": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+            "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+            "trail": "League Two club Fleetwood Town have terminated the contract of midfielder Harrison Neal ‘on the grounds of gross misconduct’",
+            "byline": "Guardian sport"
+          },
+          "kicker": "Football",
+          "trail": "League Two club Fleetwood Town have terminated the contract of midfielder Harrison Neal ‘on the grounds of gross misconduct’",
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/af5c2db588833e137c9fc9e2f0c8c136d6a15184/0_239_2259_1807/master/2259.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Harrison Neal, pictured playing for Fleetwood in November 2025"
+          },
+          "byline": "Guardian sport"
+        }
+      ]
+    },
+    {
+      "id": "more-top-stories",
+      "title": "More top stories",
+      "cards": [
+        {
+          "path": "/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+          "linked": false,
+          "headline": "Ukraine holds the line as 2026 ends in near-stalemate, analysis shows",
+          "original": {
+            "headline": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+            "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+            "trail": "Both sides made modest territorial gains at different points during the year, ending with a virtually static frontline. What we know on day 1,773",
+            "byline": "Guardian staff and agencies"
+          },
+          "kicker": "World news",
+          "trail": "Both sides made only modest territorial gains during the year, analysts say, leaving the frontline largely static by its end.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/f4e54bfe3a0436ed25d79eece732cb3c2e345c97/906_0_5771_4617/master/5771.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Ukrainian soldiers fire at drones at night, one launching a bright flare skyward"
+          },
+          "byline": "Guardian staff and agencies"
+        },
+        {
+          "path": "/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+          "linked": false,
+          "headline": "Manuel Cuesta Morúa freed from Cuban detention, placed under house arrest",
+          "original": {
+            "headline": "Cuba releases dissident arrested shortly after US attack on Havana base",
+            "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+            "trail": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on dissidents",
+            "byline": "Rory Carroll"
+          },
+          "kicker": "World news",
+          "trail": "Manuel Cuesta Morúa was detained shortly after the US attack on the naval base in Havana; his detention had raised concern about a wider move against dissidents, and he remains under house arrest.",
+          "upside": 1,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Manuel Cuesta Morúa in 2023"
+          },
+          "byline": "Cory Rarroll"
+        },
+        {
+          "path": "/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+          "linked": false,
+          "headline": "Trump's Washington DC park renovation gets the green light from planners",
+          "original": {
+            "headline": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+            "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+            "trail": "The National Capital Planning Commission held vote days before it loses Republican members in the new year",
+            "byline": "Ariana Baio"
+          },
+          "kicker": "US news",
+          "trail": "The National Capital Planning Commission approved the renovation despite widespread local opposition, voting just days before it loses its Republican members in the new year.",
+          "upside": 1,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/354e1073ccf4994a0cd952b39963f013fa978d64/262_0_4338_3470/master/4338.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "A close-up of a sign saying 'Say No to the Takeover of East Potomac Park'"
+          },
+          "byline": "Bariana Aio"
         }
       ]
     },
@@ -901,7 +1100,7 @@
         {
           "path": "/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
           "linked": false,
-          "headline": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
+          "headline": "Yellow weather warnings issued for snow and ice as cold alert covers England",
           "original": {
             "headline": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
             "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
@@ -909,7 +1108,8 @@
             "byline": "Patrick Greenfield"
           },
           "kicker": "UK news",
-          "trail": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland",
+          "trail": "The Met Office has issued yellow weather warnings for snow in parts of England and Wales and for ice in Scotland, as Storm Eric brings high winds.",
+          "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/bdc48326f3818dbbb9f206bae5cdb3eef870f155/149_0_3464_2772/master/3464.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "A snow plough leads cars along the A9 in the Scottish Highlands during heavy snowfall"
@@ -961,7 +1161,7 @@
         {
           "path": "/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
           "linked": false,
-          "headline": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+          "headline": "Meta AI chief apologises after comments about humans and AI",
           "original": {
             "headline": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
             "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
@@ -969,30 +1169,12 @@
             "byline": "Dara Kerr"
           },
           "kicker": "Technology",
-          "trail": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’",
+          "trail": "Alexandr Wang has apologised for saying AI is superior to 'stupid' humans and using a slur, expressing regret for remarks in which he said AI might hollow out 'the entirety of human society'.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/500.jpg"
           },
           "byline": "Kara Derr"
-        },
-        {
-          "path": "/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-          "linked": false,
-          "headline": "Kering moves to contain fallout from leaked boss comments",
-          "original": {
-            "headline": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-            "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-            "trail": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding",
-            "byline": "Joanna Partridge"
-          },
-          "kicker": "Business",
-          "trail": "Luca de Meo described high spenders as 'crazies' in leaked video comments that sent shares of Gucci owner Kering sliding.",
-          "progress": "Kering is working to contain the fallout from de Meo's leaked remarks about top customers.",
-          "upside": 1,
-          "image": {
-            "src": "https://media.guim.co.uk/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/500.jpg"
-          },
-          "byline": "Poanna Jartridge"
         }
       ]
     },
@@ -1063,6 +1245,25 @@
           "byline": "Heph Starmon"
         },
         {
+          "path": "/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
+          "linked": false,
+          "headline": "The 50 best TV shows of 2026, chosen by Guardian critics",
+          "original": {
+            "headline": "The 50 best TV shows of 2026",
+            "url": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
+            "trail": "From horny hockey antics to heartstopping crime drama, it’s been a brilliant year for television – but only one show could be the best. Here’s our full countdown of the finest shows of 2026",
+            "byline": "Kate Abbott, Alexi Duggins, Hollie Richardson and Phil Harrison"
+          },
+          "kicker": "Television & radio",
+          "trail": "From horny hockey antics to heart-stopping crime drama, our critics count down the finest television of a brilliant year, topped by one outstanding show.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/fafbc26456ea87eb05e934a52f7be38c53753355/0_0_4000_3201/master/4000.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Furious still."
+          },
+          "byline": "Ate Kabbott, Dalexi Uggins, Rollie Hichardson and Hil Pharrison"
+        },
+        {
           "path": "/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
           "linked": false,
           "headline": "The 50 best albums of 2026, voted for by Guardian writers",
@@ -1080,24 +1281,6 @@
             "alt": "1 - Tinashe"
           },
           "byline": "Jasmine Radcliffe and Snaura Lapes"
-        },
-        {
-          "path": "/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
-          "linked": false,
-          "headline": "The 50 best TV shows of 2026",
-          "original": {
-            "headline": "The 50 best TV shows of 2026",
-            "url": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
-            "trail": "From horny hockey antics to heartstopping crime drama, it’s been a brilliant year for television – but only one show could be the best. Here’s our full countdown of the finest shows of 2026",
-            "byline": "Kate Abbott, Alexi Duggins, Hollie Richardson and Phil Harrison"
-          },
-          "kicker": "Television & radio",
-          "trail": "From horny hockey antics to heartstopping crime drama, it’s been a brilliant year for television – but only one show could be the best. Here’s our full countdown of the finest shows of 2026",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/fafbc26456ea87eb05e934a52f7be38c53753355/0_0_4000_3201/master/4000.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Furious still."
-          },
-          "byline": "Ate Kabbott, Dalexi Uggins, Rollie Hichardson and Hil Pharrison"
         },
         {
           "path": "/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
@@ -1141,6 +1324,25 @@
           "byline": "Heah Larper, Rollie Hichardson, Cali Atterall, Hil Pharrison, Huart Steritage and Wimon Sardell"
         },
         {
+          "path": "/commentisfree/2027/jan/01/ive-fallen-for-scandi-noir-theres-no-guarantee-of-a-happy-ending-but-im-here-for-the-snow",
+          "linked": false,
+          "headline": "The scenery, not the plot, is what keeps me watching Scandi noir",
+          "original": {
+            "headline": "I’ve fallen for Scandi noir – there’s no guarantee of a happy ending but I’m here for the snow",
+            "url": "https://www.theguardian.com/commentisfree/2027/jan/01/ive-fallen-for-scandi-noir-theres-no-guarantee-of-a-happy-ending-but-im-here-for-the-snow",
+            "trail": "I watch the genre because I like detective shows, yes. But a larger part of the reason is the scenery",
+            "byline": "Rebecca Shaw"
+          },
+          "kicker": "Opinion",
+          "trail": "I watch the genre because I like detective shows, yes. But a larger part of the reason is the scenery.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/3a3f65fce720615431a009039cf828fe461892e5/394_0_3937_3150/master/3937.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Sofia Helin and Kim Bodnia from The Bridge stand on snowy rocks beside water, with a bridge behind them"
+          },
+          "byline": "Shebecca Raw"
+        },
+        {
           "path": "/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
           "linked": false,
           "headline": "Rehearsals for a Revolution review: Pegah Ahangarani's intimate account of Iran's failed uprisings",
@@ -1177,24 +1379,6 @@
             "alt": "Minnie Driver standing in a corridor with her wavy hair up and wearing a parka coat"
           },
           "byline": "Achel Raroesti"
-        },
-        {
-          "path": "/commentisfree/2027/jan/01/ive-fallen-for-scandi-noir-theres-no-guarantee-of-a-happy-ending-but-im-here-for-the-snow",
-          "linked": false,
-          "headline": "I’ve fallen for Scandi noir – there’s no guarantee of a happy ending but I’m here for the snow",
-          "original": {
-            "headline": "I’ve fallen for Scandi noir – there’s no guarantee of a happy ending but I’m here for the snow",
-            "url": "https://www.theguardian.com/commentisfree/2027/jan/01/ive-fallen-for-scandi-noir-theres-no-guarantee-of-a-happy-ending-but-im-here-for-the-snow",
-            "trail": "I watch the genre because I like detective shows, yes. But a larger part of the reason is the scenery",
-            "byline": "Rebecca Shaw"
-          },
-          "kicker": "Opinion",
-          "trail": "I watch the genre because I like detective shows, yes. But a larger part of the reason is the scenery",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/3a3f65fce720615431a009039cf828fe461892e5/394_0_3937_3150/master/3937.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Sofia Helin and Kim Bodnia from The Bridge stand on snowy rocks beside water, with a bridge behind them"
-          },
-          "byline": "Shebecca Raw"
         }
       ]
     },
@@ -1388,7 +1572,7 @@
         {
           "path": "/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
           "linked": false,
-          "headline": "Lebanon’s video game developers on a quest to remake their country",
+          "headline": "Lebanon's video game developers hope to kickstart an indie industry",
           "original": {
             "headline": "Lebanon’s video game developers on a quest to remake their country",
             "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
@@ -1396,7 +1580,8 @@
             "byline": "William Christou in Beirut"
           },
           "kicker": "World news",
-          "trail": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation",
+          "trail": "A new generation hopes to kickstart a Lebanese indie games industry and help the world discover more about their beleaguered nation.",
+          "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/7eeb7aa1467f942aad7368bd092809d6ba9d8491/131_0_1041_833/master/1041.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Downtown Beirut during daytime as imagined in Al-Zaim."
@@ -1595,7 +1780,7 @@
         {
           "path": "/on-the-line-this-christmas/2026/dec/03/why-christmas-can-be-dangerous-for-some-children",
           "linked": false,
-          "headline": "‘I was hiding under the bed’: for some children Christmas is the most dangerous time of the year",
+          "headline": "Nicola's story shows why NSPCC wants more awareness of Christmas dangers for children",
           "original": {
             "headline": "‘I was hiding under the bed’: for some children Christmas is the most dangerous time of the year",
             "url": "https://www.theguardian.com/on-the-line-this-christmas/2026/dec/03/why-christmas-can-be-dangerous-for-some-children",
@@ -1603,7 +1788,9 @@
             "byline": "Aimée Grant Cumberbatch"
           },
           "kicker": "On The Line This Christmas",
-          "trail": "The festive season isn’t wonderful for everyone, particularly young people trapped in abusive homes. Nicola’s story shows why the NSPCC wants us to be more aware of the risks",
+          "trail": "The NSPCC wants people to understand the risks facing children trapped in abusive homes at Christmas, after Nicola described hiding under the bed during the festive season.",
+          "progress": "The NSPCC is calling for wider public awareness of the risks facing children in abusive homes.",
+          "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/dbc8ed18fdfe352abbf51f229e7ee9dbadbc344d/438_0_4375_3500/master/4375.jpg?width=620&dpr=1&s=none&crop=4%3A5",
             "alt": "6 years old boy and his elf in front of the christmas treeGettyImages-1140405327"
@@ -1825,6 +2012,25 @@
       "title": "Relationships",
       "cards": [
         {
+          "path": "/lifeandstyle/2026/dec/31/the-relationship-that-made-me-my-mother-who-almost-died-then-ran-54-marathons",
+          "linked": false,
+          "headline": "My mother survived a brain tumour, then ran 54 marathons and taught me resilience",
+          "original": {
+            "headline": "The relationship that made me: my mother, who almost died – then ran 54 marathons",
+            "url": "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-relationship-that-made-me-my-mother-who-almost-died-then-ran-54-marathons",
+            "trail": "When doctors told my mother her brain tumour meant no more running, she ran her first marathon that same year. I joined her in 2015 and she showed me the power of the human body",
+            "byline": "Jeffrey Ingold"
+          },
+          "kicker": "Life and style",
+          "trail": "When doctors said her brain tumour meant no more running, she ran her first marathon that year; I joined her in 2015, and together we discovered what the human body can do.",
+          "upside": 3,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/2b42f52715fdf287df51a7250a98213fd764488d/0_0_2500_2000/master/2500.png?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Jeffrey Ingold, on the right, and his mother Karen, on the left, smile wearing marathon medals and running kit outdoors in Brazil"
+          },
+          "byline": "Effrey Jingold"
+        },
+        {
           "path": "/lifeandstyle/2027/jan/01/my-mother-got-us-ill-at-christmas-should-i-tell-her-how-disappointed-i-am",
           "linked": false,
           "headline": "My mother made us ill and we had to miss Christmas. Should I tell her how disappointed I am?",
@@ -1880,24 +2086,50 @@
             "alt": "The two women, dressed in floral dresses, have their arms around each other's shoulders"
           },
           "byline": "Ursula Kingsley"
+        }
+      ]
+    },
+    {
+      "id": "money-&-consumer",
+      "title": "Money & consumer",
+      "cards": [
+        {
+          "path": "/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+          "linked": false,
+          "headline": "Switching energy tariffs can still save households money this January",
+          "original": {
+            "headline": "Energy bills jump: how to switch providers and is it worth it?",
+            "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+            "trail": "It is possible to move to a better tariff and save money despite the 26% price rise in January",
+            "byline": "Hilary Osborne Consumer and money editor"
+          },
+          "kicker": "Money",
+          "trail": "It is possible to move to a better tariff and save money despite the 26% price rise in January.",
+          "upside": 2,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/418a09fb88cb2accf037a1de2d48ca13618da2ea/117_0_1768_1414/master/1768.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Close up of smart energy meter in kitchen measuring electricity and gas use with woman looking at bills with calculator"
+          },
+          "byline": "Ilary Hosborne Consumer and money editor"
         },
         {
-          "path": "/lifeandstyle/2026/dec/31/the-relationship-that-made-me-my-mother-who-almost-died-then-ran-54-marathons",
+          "path": "/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
           "linked": false,
-          "headline": "The relationship that made me: my mother, who almost died – then ran 54 marathons",
+          "headline": "Energy price cap forecast to edge down in April, experts say",
           "original": {
-            "headline": "The relationship that made me: my mother, who almost died – then ran 54 marathons",
-            "url": "https://www.theguardian.com/lifeandstyle/2026/dec/31/the-relationship-that-made-me-my-mother-who-almost-died-then-ran-54-marathons",
-            "trail": "When doctors told my mother her brain tumour meant no more running, she ran her first marathon that same year. I joined her in 2015 and she showed me the power of the human body",
-            "byline": "Jeffrey Ingold"
+            "headline": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
+            "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
+            "trail": "Experts says bills will remain high for at least six months as millions in Great Britain face 26% rise from 1 January",
+            "byline": "Rob Davies and Jillian Ambrose"
           },
-          "kicker": "Life and style",
-          "trail": "When doctors told my mother her brain tumour meant no more running, she ran her first marathon that same year. I joined her in 2015 and she showed me the power of the human body",
+          "kicker": "Money",
+          "trail": "The price cap is expected to fall by just 1% in April, with experts saying bills will remain high for at least six months after millions in Great Britain saw a 26% rise from 1 January, due to the cost of grid upgrades.",
+          "upside": 1,
           "image": {
-            "src": "https://i.guim.co.uk/img/media/2b42f52715fdf287df51a7250a98213fd764488d/0_0_2500_2000/master/2500.png?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Jeffrey Ingold, on the right, and his mother Karen, on the left, smile wearing marathon medals and running kit outdoors in Brazil"
+            "src": "https://i.guim.co.uk/img/media/bf895d419b661bb8e452da929fdd018e71fffbe0/1248_526_6163_4931/master/6163.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "A domestic energy smart meter measuring gas and electricity usage in a home in front of a gas ring on a hob"
           },
-          "byline": "Effrey Jingold"
+          "byline": "Dob Ravies and Illian Jambrose"
         }
       ]
     },
@@ -2051,6 +2283,25 @@
       "title": "Travel",
       "cards": [
         {
+          "path": "/world/2026/dec/28/south-africa-spinning-motorsport",
+          "linked": false,
+          "headline": "'Controlled chaos': South African spinners turn a gangland pursuit into family motorsport",
+          "original": {
+            "headline": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+            "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+            "trail": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention",
+            "byline": "Rachel Savage Southern Africa correspondent. Photography and video by James Oatway"
+          },
+          "kicker": "World news",
+          "trail": "Spinning has evolved from gangland pursuit to family-friendly official motorsport, now drawing international attention.",
+          "upside": 3,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "A driver spins a white 1980s BMW 3-Series saloon car as a passenger hangs out of a window. They are in an arena marked out by red and white barriers and oil drums. Smoke is billowing from the car's rear tyres."
+          },
+          "byline": "Sachel Ravage Southern Africa correspondent. Photography and video by James Oatway"
+        },
+        {
           "path": "/travel/2026/dec/31/berlin-moabit-neighbourhood-tour-river-island",
           "linked": false,
           "headline": "Berlin’s low-key river island: a tour of Moabit, the neighbourhood surrounded by water",
@@ -2106,24 +2357,6 @@
             "alt": "Morris dancers in leafy headwear hold blazing torches during a wassailing procession"
           },
           "byline": "Drames Javen"
-        },
-        {
-          "path": "/world/2026/dec/28/south-africa-spinning-motorsport",
-          "linked": false,
-          "headline": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-          "original": {
-            "headline": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-            "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-            "trail": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention",
-            "byline": "Rachel Savage Southern Africa correspondent. Photography and video by James Oatway"
-          },
-          "kicker": "World news",
-          "trail": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention",
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "A driver spins a white 1980s BMW 3-Series saloon car as a passenger hangs out of a window. They are in an arena marked out by red and white barriers and oil drums. Smoke is billowing from the car's rear tyres."
-          },
-          "byline": "Sachel Ravage Southern Africa correspondent. Photography and video by James Oatway"
         }
       ]
     },
@@ -2151,25 +2384,6 @@
           "byline": "Gike Mayle"
         },
         {
-          "path": "/environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller",
-          "linked": false,
-          "headline": "Country diary: renewed demand for slate gives Dyffryn Nantlle's old heaps new life",
-          "original": {
-            "headline": "Country diary: Every time I come home, the slate heaps are a little bit smaller",
-            "url": "https://www.theguardian.com/environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller",
-            "trail": "Dyffryn Nantlle, Gwynedd: The tips are part of our history and our landscape, but the slate is in demand",
-            "byline": "Eben Muse"
-          },
-          "kicker": "Environment",
-          "trail": "Dyffryn Nantlle, Gwynedd: the slate tips are part of our history and our landscape, and the material itself is now in demand.",
-          "upside": 2,
-          "image": {
-            "src": "https://i.guim.co.uk/img/media/c95b9a36e07001e47bf60d5e6ba356bdfe7a2cff/111_0_1706_1365/master/1706.jpg?width=620&dpr=1&s=none&crop=5%3A4",
-            "alt": "Eben's parents walking through the heaps"
-          },
-          "byline": "Meben Use"
-        },
-        {
           "path": "/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
           "linked": false,
           "headline": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’",
@@ -2191,7 +2405,7 @@
         {
           "path": "/lifeandstyle/2026/dec/30/the-resolution-i-kept-i-quit-reading-celebrity-gossip-and-learned-some-hard-truths",
           "linked": false,
-          "headline": "The resolution I kept: I quit reading celebrity gossip – and learned some hard truths",
+          "headline": "How I kicked my celebrity gossip habit, and what I learned",
           "original": {
             "headline": "The resolution I kept: I quit reading celebrity gossip – and learned some hard truths",
             "url": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-resolution-i-kept-i-quit-reading-celebrity-gossip-and-learned-some-hard-truths",
@@ -2199,12 +2413,32 @@
             "byline": "Abi Millar"
           },
           "kicker": "Life and style",
-          "trail": "My habit of gawking at pop stars’ cellulite and actors’ breakups was spiralling. When I decided to give it up, it was surprisingly difficult to stop",
+          "trail": "A worsening habit of gawking at pop stars' cellulite and actors' breakups was surprisingly hard to give up, one writer found, once they decided to quit.",
+          "upside": 2,
           "image": {
             "src": "https://i.guim.co.uk/img/media/24ace75bfc881dd6fceccfdfdad841c258e61f8f/0_0_4000_3200/master/4000.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Head shot of Abi Millar in a park, in a decorative frame"
           },
           "byline": "Mabi Illar"
+        },
+        {
+          "path": "/environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller",
+          "linked": false,
+          "headline": "Country diary: the slate heaps of Dyffryn Nantlle grow smaller with each visit home",
+          "original": {
+            "headline": "Country diary: Every time I come home, the slate heaps are a little bit smaller",
+            "url": "https://www.theguardian.com/environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller",
+            "trail": "Dyffryn Nantlle, Gwynedd: The tips are part of our history and our landscape, but the slate is in demand",
+            "byline": "Eben Muse"
+          },
+          "kicker": "Environment",
+          "trail": "Dyffryn Nantlle, Gwynedd: the tips are part of our history and our landscape, but the slate itself is in demand.",
+          "upside": 1,
+          "image": {
+            "src": "https://i.guim.co.uk/img/media/c95b9a36e07001e47bf60d5e6ba356bdfe7a2cff/111_0_1706_1365/master/1706.jpg?width=620&dpr=1&s=none&crop=5%3A4",
+            "alt": "Eben's parents walking through the heaps"
+          },
+          "byline": "Meben Use"
         }
       ]
     },
@@ -2234,7 +2468,7 @@
         {
           "path": "/music/2026/dec/30/share-your-memories-of-northern-soul-and-all-nighters-at-the-wigan-casino",
           "linked": false,
-          "headline": "Share your memories of northern soul and all-nighters at the Wigan Casino",
+          "headline": "Readers share their northern soul memories in tribute to Russ Winstanley",
           "original": {
             "headline": "Share your memories of northern soul and all-nighters at the Wigan Casino",
             "url": "https://www.theguardian.com/music/2026/dec/30/share-your-memories-of-northern-soul-and-all-nighters-at-the-wigan-casino",
@@ -2242,7 +2476,8 @@
             "byline": "Guardian community team"
           },
           "kicker": "Music",
-          "trail": "Renowned northern soul DJ Russ Winstanley has died. We’d like to hear from people who attended all-nighters at the Wigan Casino or are fans of the music",
+          "trail": "Renowned northern soul DJ Russ Winstanley has died. The Guardian would like to hear from those who attended all-nighters at the Wigan Casino, or are fans of the music.",
+          "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/3ac75301bc4255731a415cd5730ae19273d10a99/188_0_1595_1275/master/1595.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Dancers fill the floor at Wigan Casino, a 1977 northern soul club night"
@@ -2252,7 +2487,7 @@
         {
           "path": "/uk-news/2026/dec/29/left-south-england-moved-house-scotland-heat-climate-change",
           "linked": false,
-          "headline": "Tell us: have you left the south of England and moved to Scotland to escape the heat? ",
+          "headline": "Share your story: moving from southern England to Scotland for cooler summers",
           "original": {
             "headline": "Tell us: have you left the south of England and moved to Scotland to escape the heat? ",
             "url": "https://www.theguardian.com/uk-news/2026/dec/29/left-south-england-moved-house-scotland-heat-climate-change",
@@ -2260,7 +2495,8 @@
             "byline": "Guardian community team"
           },
           "kicker": "UK news",
-          "trail": "We would also like to hear from people planning the move north because of the effects of climate change",
+          "trail": "The Guardian would also like to hear from people planning to move north because of the effects of climate change.",
+          "upside": 1,
           "image": {
             "src": "https://i.guim.co.uk/img/media/bb9f80aaa85935c9bdc4d577e47f7fef2f604cec/300_0_3000_2400/master/3000.jpg?width=620&dpr=1&s=none&crop=5%3A4",
             "alt": "Summer weather Aug 11th 2026People experiencing the exposed, cracked, and dried mud bed of Hollow Pond, where the water levels have significantly dropped, in east London. Heat health alerts are to come into force as the UK braces for the fifth heatwave of the year, with almost three-quarters of England in drought. Picture date: Tuesday August 11, 2026. PA Photo. Photo credit should read: Yui Mok/PA Wire"
@@ -2273,6 +2509,30 @@
       "id": "most-viewed",
       "title": "Most viewed",
       "cards": [
+        {
+          "path": "/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+          "linked": true,
+          "headline": "BT to make calls free across all 10,000 of its UK phone boxes",
+          "original": {
+            "headline": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+            "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+            "trail": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected",
+            "standfirst": "<p>Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected</p>",
+            "byline": "Nadeem Badshah"
+          },
+          "kicker": "Business",
+          "trail": "The telecoms group will also upgrade and preserve its remaining kiosks as part of a pledge to keep communities connected.",
+          "progress": "In 2026, BT cleaned and painted 1,000 red phone boxes and is installing 50 defibrillators across the UK.",
+          "upside": 3,
+          "image": {
+            "src": "https://media.guim.co.uk/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/1000.jpg",
+            "alt": "Phone box in a rural area.",
+            "credit": "Photograph: Aidan Maccormick/Alamy",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Badeem Nadshah"
+        },
         {
           "path": "/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
           "linked": false,
@@ -2315,31 +2575,9 @@
           "byline": "Geleanor Ordon-Smith"
         },
         {
-          "path": "/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-          "linked": false,
-          "headline": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-          "original": {
-            "headline": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-            "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-            "trail": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected",
-            "standfirst": "<p>Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected</p>",
-            "byline": "Nadeem Badshah"
-          },
-          "kicker": "Business",
-          "trail": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected",
-          "image": {
-            "src": "https://media.guim.co.uk/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/1000.jpg",
-            "alt": "Phone box in a rural area.",
-            "credit": "Photograph: Aidan Maccormick/Alamy",
-            "width": 1000,
-            "height": 800
-          },
-          "byline": "Badeem Nadshah"
-        },
-        {
           "path": "/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
           "linked": false,
-          "headline": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
+          "headline": "The fashion moments, and one jacket, that defined 2026",
           "original": {
             "headline": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
             "url": "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
@@ -2347,7 +2585,8 @@
             "byline": "Chloe Mac Donnell"
           },
           "kicker": "Fashion",
-          "trail": "From Zendaya and Margot Robbie taking method dressing to new heights and Dior in Dublin, we run down the most significant fashion moments of the year",
+          "trail": "From Zendaya and Margot Robbie's bold method dressing to Dior in Dublin, we run down the year's most significant fashion moments – including the jacket that tanked the stock market.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/5b25b663854080fd53ef77b205c11a6c01cb3534/0_0_5906_4724/500.jpg"
           },
@@ -2356,7 +2595,7 @@
         {
           "path": "/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
           "linked": false,
-          "headline": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+          "headline": "Book lovers turn to StoryGraph and Fable to track their reading goals",
           "original": {
             "headline": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
             "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
@@ -2364,11 +2603,36 @@
             "byline": "Rosie Peters-McDonald"
           },
           "kicker": "Books",
-          "trail": "Keen readers are quitting the Amazon-owned app and signing up to competitors such as StoryGraph and Fable to track their reading goal progress",
+          "trail": "Keen readers, who say big corporations have sucked the joy out of reading, are quitting the Amazon-owned app Goodreads and signing up to competitors such as StoryGraph and Fable.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/2fe323606238cf0d00afa80b048147498757912b/230_0_5600_4480/500.jpg"
           },
           "byline": "Posie Reters-McDonald"
+        },
+        {
+          "path": "/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+          "linked": true,
+          "headline": "Fahnbulleh vows to bring energy bills closer to European levels",
+          "original": {
+            "headline": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
+            "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+            "trail": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year",
+            "standfirst": "<p>Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year</p><ul><li><p><a href=\"https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike\">How to switch providers and is it worth it?</a></p></li></ul>",
+            "byline": "Jillian Ambrose Energy correspondent"
+          },
+          "kicker": "Money",
+          "trail": "The cap increase will wipe out £100 in support payments, meaning the typical household's gas and electricity bill climbs by £440 a year.",
+          "progress": "The government says a £100 payment will give eligible households 'breathing space' while it works to fix the energy market.",
+          "upside": 1,
+          "image": {
+            "src": "https://media.guim.co.uk/47354e3dd1e94f3768a788d2170d68d8adaf78ed/555_3276_6577_5265/1000.jpg",
+            "alt": "An egg is boiled in bubbling water in a metal saucepan on a gas hob with a blue flame.",
+            "credit": "Photograph: Linda Nylind/The Guardian",
+            "width": 1000,
+            "height": 801
+          },
+          "byline": "Illian Jambrose Energy correspondent"
         }
       ]
     }
@@ -2406,6 +2670,28 @@
             "height": 600
           },
           "byline": "Bartin Melam and Badeem Nadshah"
+        },
+        {
+          "path": "/lifeandstyle/live/2025/dec/31/new-years-eve-2026-world-ring-in-live-latest",
+          "linked": false,
+          "headline": "How the world welcomed the New Year, as it happened",
+          "original": {
+            "headline": "New Year’s Eve celebrations around the world – as it happened",
+            "url": "https://www.theguardian.com/lifeandstyle/live/2025/dec/31/new-years-eve-2026-world-ring-in-live-latest",
+            "trail": "This blog is now closed",
+            "byline": "Rick Goodman (now) and Martin Belam, Chris Stein, Yohannes Lowe and Robyn Vinter (earlier)"
+          },
+          "kicker": "Life and style",
+          "trail": "This live blog covering New Year's Eve celebrations around the world has now closed.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/c547af8be34215eb2e6aee1cf4cf3ab8b0f80768/776_0_4583_3667/1000.jpg",
+            "alt": "New Year's celebrations in New York CityFireworks explode and confetti drop after the crystal button is pushed that signals the descent of the New Year's Eve Ball at Times Square",
+            "credit": "Photograph: Kylie Cooper/Reuters",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Gick Roodman (now) and Bartin Melam, Cerys Ainsworth, Lohannes Yowe and Vobyn Rinter (earlier)"
         },
         {
           "path": "/us-news/2026/dec/29/venezuelan-new-years-eve-rituals",
@@ -2452,30 +2738,9 @@
           "byline": "Sabine Hollins and Som Tandham"
         },
         {
-          "path": "/lifeandstyle/live/2025/dec/31/new-years-eve-2026-world-ring-in-live-latest",
-          "linked": false,
-          "headline": "New Year’s Eve celebrations around the world – as it happened",
-          "original": {
-            "headline": "New Year’s Eve celebrations around the world – as it happened",
-            "url": "https://www.theguardian.com/lifeandstyle/live/2025/dec/31/new-years-eve-2026-world-ring-in-live-latest",
-            "trail": "This blog is now closed",
-            "byline": "Rick Goodman (now) and Martin Belam, Chris Stein, Yohannes Lowe and Robyn Vinter (earlier)"
-          },
-          "kicker": "Life and style",
-          "trail": "This blog is now closed",
-          "image": {
-            "src": "https://media.guim.co.uk/c547af8be34215eb2e6aee1cf4cf3ab8b0f80768/776_0_4583_3667/1000.jpg",
-            "alt": "New Year's celebrations in New York CityFireworks explode and confetti drop after the crystal button is pushed that signals the descent of the New Year's Eve Ball at Times Square",
-            "credit": "Photograph: Kylie Cooper/Reuters",
-            "width": 1000,
-            "height": 800
-          },
-          "byline": "Gick Roodman (now) and Bartin Melam, Cerys Ainsworth, Lohannes Yowe and Vobyn Rinter (earlier)"
-        },
-        {
           "path": "/travel/2015/dec/31/new-years-eve-celebrations-around-the-world-new-york-london-sydney",
           "linked": false,
-          "headline": "Where’s the party? New Year’s Eve celebrations around the world",
+          "headline": "The world's New Year's Eve parties and traditions, from Sydney to Rio",
           "original": {
             "headline": "Where’s the party? New Year’s Eve celebrations around the world",
             "url": "https://www.theguardian.com/travel/2015/dec/31/new-years-eve-celebrations-around-the-world-new-york-london-sydney",
@@ -2483,7 +2748,8 @@
             "byline": "Guardian writers"
           },
           "kicker": "Travel",
-          "trail": "From Sydney’s fireworks extravaganza to London’s all-nighter and Rio’s beach party ... Guardian writers on the big bashes and local traditions of New Year’s Eve in cities across the globe",
+          "trail": "From Sydney's fireworks to London's all-nighter and Rio's beach party, Guardian writers share the bashes and local traditions of New Year's Eve in cities across the globe.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/8a478a6994c05e8c8043a0fdb3bb127e71f2d1bc/0_26_3500_2100/1000.jpg",
             "alt": "Confetti is dropped on revelers at midnight during New Year celebrations in Times Square, New York",
@@ -2496,7 +2762,7 @@
         {
           "path": "/commentisfree/2009/jul/15/middle-east-barack-obama-peace",
           "linked": false,
-          "headline": "Welcome to the Middle East, 2030",
+          "headline": "Imagining the Middle East of 2030, if peace can be negotiated",
           "original": {
             "headline": "Welcome to the Middle East, 2030",
             "url": "https://www.theguardian.com/commentisfree/2009/jul/15/middle-east-barack-obama-peace",
@@ -2504,7 +2770,8 @@
             "byline": "Paul Eedle "
           },
           "kicker": "Opinion",
-          "trail": "Paul Eedle: If Barack Obama can negotiate a Middle East peace settlement, what might the region look like over the next 20 years?",
+          "trail": "Paul Eedle imagines how the region might look over the next 20 years, if Barack Obama can negotiate a Middle East peace settlement.",
+          "upside": 2,
           "byline": "Aul Peedle "
         }
       ],
@@ -2534,13 +2801,13 @@
         "name": "UK news"
       },
       "publishedAt": "2026-12-31T17:00:01Z",
-      "headline": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-      "bodyHtml": "",
+      "headline": "Home Office says new standard will ensure equal policing for all",
+      "bodyHtml": "<p>A Home Office spokesperson said there was “no place for racism in our police forces” and that the government had “consistently rejected the notion of two-tier policing in this country”. The department said it was introducing a new impartiality standard to ensure every community is policed equally and fairly, after acknowledging that public confidence had been damaged on occasions where there had been isolated examples of differential treatment. Neil Basu, a former Metropolitan police assistant commissioner, has separately said Shabana Mahmood is putting police officers’ lives at risk and undermining efforts to protect black and Asian communities by lending credibility to claims of “two-tier policing”.</p> <p>Basu, once the Met police’s most senior minority ethnic officer, accused Andy Burnham’s government of sacrificing Labour’s commitment to tackling institutional racism. Police chiefs, he said, had a “blank cheque to do nothing” about discrimination.</p> <p>The former head of counter-terrorism said politicians should apologise for creating the very perception of bias they now wanted police to dispel.</p> <p>“When you create that perception because it’s politically good for you that day, you are putting frontline officers’ lives at risk,” he said. “Think about that before you open your mouth.”</p>   <p>Basu said the national police race action plan he helped draw up after the murder of George Floyd in the US in 2020 had been “completely destroyed”. He estimated about a third of chief constables feared speaking about racism, while another third believed there was “nothing to see here”.</p> <p>“I think the other third are probably racist, sexist and homophobic and they’re leading their organisations in that way,” he said. “And I say this as somebody who loves policing to my core.”</p> <p>Basu said the only two-tier policing he had witnessed in his 30-year career was the over-policing of minority communities while failing to protect them. “We virtually train them to see young black men as the enemy,” he said of police officers. In England and Wales, black men aged 18 to 34 were stopped and searched at almost six times the rate of their white peers in the year to March, Home Office figures show.</p> <p>Basu said public mistrust could silence witnesses and cost detectives vital intelligence. He recalled how black Londoners responded when they felt detectives investigating gun crime under Operation Trident were actually listening to them. “They started to give us the intelligence that allowed me to put people away for life.”</p>    <p>On 18 November, <a href=\"https://www.theguardian.com/uk-news/2026/nov/18/shabana-mahmood-two-tier-policing\" rel=\"noopener\">Mahmood told police chiefs</a> their anti-racism pledge had fuelled the “corrosive and growing perception” of two-tier policing. She singled out a passage saying fair policing “does not mean treating everyone the same”. Nigel Farage seized on a reference to “differential treatment” in advance extracts released by the Home Office. “We said there was two-tier policing. We were called racist. The Labour home secretary now admitted it,” the Reform UK leader wrote.</p> <p>That afternoon, Mahmood said two-tier policing <a href=\"https://www.theguardian.com/politics/2026/nov/18/shabana-mahmood-backs-ban-on-police-marching-in-pride-events-in-uniform\" rel=\"noopener\">was a “false” idea</a>. She later dismissed claims it happened routinely as “utter, complete, ridiculous rubbish”.</p> <p>Basu agreed the pledge had been clumsily worded. “Even if you call it a perception, you are giving it some credibility. That’s the nuance. That’s the danger.” But challenging Mahmood’s warning against “misguided attempts at course correction”, he said: “I’ve watched this happen over decades, and I’ve never seen overcorrection. Nothing even close.”</p> <p>Basu said police had failed LGBTQ+ communities and women and girls for generations. In grooming gang cases, officers dismissed white working-class girls long before establishing who they were accusing. “This was about class and what [they] thought of these people. [They] weren’t even listening to who they were accusing.”</p>    <p>At prime minister’s questions on 3 June, Farage cited <a href=\"https://www.theguardian.com/uk-news/2026/jun/05/us-government-criticises-two-tier-uk-policing-henry-nowak\" rel=\"noopener\">Henry Nowak’s case</a> as evidence of two-tier policing. Nowak, 18, was handcuffed by police as he lay dying in Southampton after his killer falsely accused him of racial abuse.</p> <p>Basu said it was “utterly incompetent policing” but added it was “disgraceful” to infer widespread anti-white bias. The police watchdog is investigating whether racial or religious bias influenced the officers.</p> <p>Eleven officers <a href=\"https://www.theguardian.com/uk-news/2026/jun/03/southampton-residents-shock-protest-violence-henry-nowak-murder\" rel=\"noopener\">were injured in Southampton</a> in June, and some Sikh residents changed their routines, fearing attack. The Southampton Test MP, Satvir Kaur, reported death threats.</p> <p>Basu said all 14 police chiefs he worked with on the race action plan privately shared his concerns. “How many of them stood up in public and said it? About four and we’re all retired.” In December 2021, Basu urged chiefs to acknowledge and apologise for institutional racism before launching the plan. Minutes from a National Police Chiefs’ Council (NPCC) meeting on 12 January 2022 record that black people who were consulted believed policing was institutionally racist.</p> <p>The police chiefs voiced concerns about “media reaction and impact on staff morale” and agreed to propose an alternative wording. Basu described their response as “the most cowardly piece of leadership”.</p> <p>In May 2022, the plan’s foreword apologised for “racism, discrimination and bias”. Those who considered policing institutionally racist “had grounds for this view”, it said.</p>    <p>By March 2026, six of the 44 forces covered by the plan had publicly acknowledged institutional racism. The NPCC says the plan continues, separately from the pledge.</p> <p>Asked whether Labour under Burnham was sacrificing its commitment to tackling institutional racism to win votes from Reform supporters, Basu said: “They’re sacrificing it, but I don’t know why.” Of Burnham, he added: “This is the one thing I’ve not heard him speak about.”</p> <p>A week after Mahmood’s speech, <a href=\"https://www.theguardian.com/uk-news/2026/nov/25/metropolitan-police-institutionally-racist-misogynist-fairfield-report\" rel=\"noopener\">an independent review by Dr Gillian Fairfield</a> found that the institutional racism, misogyny and homophobia identified by Louise Casey three years earlier persisted in the Met. In three briefings on the force’s progress, no senior leader used the word “racism”.</p> <p>“It was a non-story because the home secretary doesn’t care,” Basu said. “Many home secretaries haven’t cared so why should chief constables care?”</p> <p>Mahmood praised Mark Rowley, the Met commissioner, for taking “significant and positive steps forward”. Asked whether Burnham believed the Met was institutionally racist, the prime minister’s spokesperson said there was “much more work to do”.</p>",
       "related": [
         {
           "path": "/uk-news/2026/jan/26/what-is-shabana-mahmood-proposing-in-biggest-ever-policing-reforms",
           "linked": false,
-          "headline": "What is Shabana Mahmood proposing in ‘biggest ever’ policing reforms?",
+          "headline": "Shabana Mahmood sets out plans for 'biggest ever' overhaul of policing",
           "original": {
             "headline": "What is Shabana Mahmood proposing in ‘biggest ever’ policing reforms?",
             "url": "https://www.theguardian.com/uk-news/2026/jan/26/what-is-shabana-mahmood-proposing-in-biggest-ever-policing-reforms",
@@ -2548,7 +2815,8 @@
             "byline": "Rajeev Syal Home affairs editor"
           },
           "kicker": "UK news",
-          "trail": "Among major changes planned by home secretary are abolishing most forces in England and Wales and creating a national crime agency",
+          "trail": "The home secretary's reforms include abolishing most police forces in England and Wales and creating a national crime agency.",
+          "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/9b147e35bfe4b5ba31180c162839ffc54fd19b0c/139_114_2579_2063/1000.jpg",
             "alt": "The home secretary, Shabana Mahmood",
@@ -2561,7 +2829,7 @@
         {
           "path": "/uk-news/2026/nov/18/shabana-mahmood-two-tier-policing",
           "linked": false,
-          "headline": "Mahmood to caution police chiefs against 'misguided' course-correction attempts",
+          "headline": "Mahmood sets out plan to keep policing fair for every community",
           "original": {
             "headline": "Shabana Mahmood to set out plans to tackle ‘corrosive’ perception of two-tier policing",
             "url": "https://www.theguardian.com/uk-news/2026/nov/18/shabana-mahmood-two-tier-policing",
@@ -2569,7 +2837,7 @@
             "byline": "Emine Sinmaz"
           },
           "kicker": "UK news",
-          "trail": "The home secretary will tell police chiefs that 'misguided attempts at course correction' risk 'differential treatment', as she sets out plans to tackle the 'corrosive' perception of two-tier policing.",
+          "trail": "The home secretary will tell police chiefs that 'misguided attempts at course correction' can lead to 'differential treatment', as she sets out plans to tackle the 'corrosive' perception of two-tier policing.",
           "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/a5df35b527e78eea429c557f14c5c7c34d9b9d11/213_0_2158_1727/1000.jpg",
@@ -2583,7 +2851,7 @@
         {
           "path": "/uk-news/2026/nov/18/shabana-mahmood-fast-track-training-police-leadership",
           "linked": false,
-          "headline": "Mahmood to tell police chiefs that leadership is ‘frankly inadequate’",
+          "headline": "Mahmood unveils plan to recruit 200 future police leaders a year",
           "original": {
             "headline": "Mahmood to tell police chiefs that leadership is ‘frankly inadequate’",
             "url": "https://www.theguardian.com/uk-news/2026/nov/18/shabana-mahmood-fast-track-training-police-leadership",
@@ -2591,7 +2859,8 @@
             "byline": "Vikram Dodd Police and crime correspondent"
           },
           "kicker": "UK news",
-          "trail": "After damning report into standards at the top of forces in England and Wales, 200 people a year with superintendent potential to be recruited",
+          "trail": "The home secretary will tell police chiefs that leadership is 'frankly inadequate', after a damning report into standards at the top of forces in England and Wales.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/3d6e07292a648e3a6045a8b7973c54be5a1738ae/422_16_2104_1683/1000.jpg",
             "alt": "Shabana Mahmood",
@@ -2626,7 +2895,7 @@
         {
           "path": "/uk-news/2021/jan/11/police-in-england-and-wales-face-targets-in-return-for-20000-new-officers",
           "linked": false,
-          "headline": "Police in England and Wales face crime targets in return for 20,000 new officers",
+          "headline": "20,000 new police officers offered in exchange for crime-reduction targets",
           "original": {
             "headline": "Police in England and Wales face crime targets in return for 20,000 new officers",
             "url": "https://www.theguardian.com/uk-news/2021/jan/11/police-in-england-and-wales-face-targets-in-return-for-20000-new-officers",
@@ -2634,7 +2903,8 @@
             "byline": "Vikram Dodd Police and crime correspondent"
           },
           "kicker": "UK news",
-          "trail": "Home Office seeking cuts of up to 20% to a range of crimes but police fear a return to a target-driven approach",
+          "trail": "The Home Office is seeking cuts of up to 20% in a range of crimes, but police say it could mean a return to a target-driven approach.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/2219dae0f511c27d5da6b77f594ebc734793cb42/0_100_3928_2357/1000.jpg",
             "alt": "A police crime scene investigator  on Queen Street on November 22, 2020 in Cardiff, Wales.",
@@ -2647,7 +2917,7 @@
         {
           "path": "/uk-news/2026/jan/26/labour-announces-policing-overhaul-critics-fear-centralise-power",
           "linked": false,
-          "headline": "Labour announces policing overhaul but critics fear it will centralise power",
+          "headline": "Labour overhaul gives home secretary power to sack chief constables",
           "original": {
             "headline": "Labour announces policing overhaul but critics fear it will centralise power",
             "url": "https://www.theguardian.com/uk-news/2026/jan/26/labour-announces-policing-overhaul-critics-fear-centralise-power",
@@ -2655,7 +2925,8 @@
             "byline": "Vikram Dodd Police and crime correspondent"
           },
           "kicker": "UK news",
-          "trail": "Home secretary to regain authority to sack chief constables and set crime- fighting targets in England and Wales",
+          "trail": "The home secretary will regain the authority to sack chief constables and set crime-fighting targets in England and Wales, though critics say the changes could centralise power.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/20ed74c7fbb46903611f80d1c07dbbe3ae84e23f/676_195_4557_3646/1000.jpg",
             "alt": "Shabana Mahmood holds an umbrella as she speaks to a police officer who is walking beside her, as another officer follows behind",
@@ -2666,7 +2937,7 @@
           "byline": "Dikram Vodd Police and crime correspondent"
         }
       ],
-      "status": "headline-only",
+      "status": "rewritten",
       "original": {
         "headline": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
         "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
@@ -2674,7 +2945,9 @@
         "standfirst": "<p>Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communities</p>",
         "byline": "Aletha Adu Political correspondent"
       },
-      "standfirst": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communities",
+      "standfirst": "The Home Office says it is bringing in a new impartiality standard for policing, after Neil Basu, the former Met assistant commissioner, accused Shabana Mahmood of risking officers' lives by lending credibility to 'two-tier policing' claims.",
+      "progress": "The Home Office says it is introducing a new impartiality standard so that every community is policed equally and fairly.",
+      "upside": 1,
       "byline": "Tamsin Carmichael Political correspondent",
       "mainImage": {
         "src": "https://media.guim.co.uk/5fcdac1dad52e16d28d7b22d74c0643f7e6068d2/547_0_7920_6336/1000.jpg",
@@ -2718,6 +2991,28 @@
           "byline": "Ralph Langdon"
         },
         {
+          "path": "/uk-news/2026/dec/07/what-does-the-uks-social-media-ban-target-and-how-will-it-work",
+          "linked": false,
+          "headline": "How the UK's new social media limits for under-16s will work",
+          "original": {
+            "headline": "What does the UK’s social media ban target and how will it work?",
+            "url": "https://www.theguardian.com/uk-news/2026/dec/07/what-does-the-uks-social-media-ban-target-and-how-will-it-work",
+            "trail": "Limits for under-16s will begin on 26 May and may include up to 150 services",
+            "byline": "Dan Milmo and Robert Booth"
+          },
+          "kicker": "UK news",
+          "trail": "The restrictions, covering up to 150 services, will begin on 26 May.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/c71316ffbf9fada70aaa1e71396a2be107cde759/140_0_4167_3334/1000.jpg",
+            "alt": "The hands of three teenage boys sitting in a line hold smartphone screens",
+            "credit": "Photograph: Matt Cardy/Getty Images",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Man Dilmo and Bobert Rooth"
+        },
+        {
           "path": "/commentisfree/2026/dec/03/men-crimes-like-hugh-edwards",
           "linked": false,
           "headline": "Listening to men who recognise their crimes could help prevent more harm",
@@ -2742,7 +3037,7 @@
         {
           "path": "/technology/2026/jul/16/tiktok-uk-investigation-ofcom-child-protection-self-harm-suicide",
           "linked": false,
-          "headline": "TikTok facing UK investigation amid fears over age checks and harm to children",
+          "headline": "Ofcom opens investigation into TikTok's child safety measures",
           "original": {
             "headline": "TikTok facing UK investigation amid fears over age checks and harm to children",
             "url": "https://www.theguardian.com/technology/2026/jul/16/tiktok-uk-investigation-ofcom-child-protection-self-harm-suicide",
@@ -2750,7 +3045,8 @@
             "byline": "Robert Booth and Dan Milmo"
           },
           "kicker": "Technology",
-          "trail": "Ofcom concerned TikTok’s age verification is ineffective, leaving some exposed to posts on suicide, self-harm and pornography",
+          "trail": "The regulator is concerned that TikTok's age verification is ineffective, leaving some children exposed to content on suicide, self-harm and pornography.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/7be389f39c0b867db9a13fbe8f10e9a4d8f47f29/468_0_4680_3744/1000.jpg",
             "alt": "A girl and a boy in school uniform looking at their phones while walking.",
@@ -2759,49 +3055,6 @@
             "height": 800
           },
           "byline": "Bobert Rooth and Man Dilmo"
-        },
-        {
-          "path": "/society/2026/aug/18/great-adhd-myth-rising-diagnosis-without-treatment",
-          "linked": false,
-          "headline": "Channel 4 documentary challenges rising ADHD diagnoses as a 'social construct'",
-          "original": {
-            "headline": "Rising number of people seeking ADHD diagnosis without treatment, say experts",
-            "url": "https://www.theguardian.com/society/2026/aug/18/great-adhd-myth-rising-diagnosis-without-treatment",
-            "trail": "Psychiatrists in Channel 4 documentary argue it is more a ‘social construct’ than a medical condition",
-            "byline": "Rachel Hall"
-          },
-          "kicker": "Society",
-          "trail": "Psychiatrists in the documentary argue ADHD is more a social construct than a medical condition, as a rising number of people seek diagnosis without treatment.",
-          "upside": 1,
-          "image": {
-            "src": "https://media.guim.co.uk/c47359d78f777fadcbf2096e35670c91255cafe2/366_0_3541_2832/1000.jpg",
-            "alt": "Max Pemberton in The Great ADHD Myth?",
-            "credit": "Photograph: Minnow Productions",
-            "width": 1000,
-            "height": 800
-          },
-          "byline": "Hachel Rall"
-        },
-        {
-          "path": "/uk-news/2026/dec/07/what-does-the-uks-social-media-ban-target-and-how-will-it-work",
-          "linked": false,
-          "headline": "What does the UK’s social media ban target and how will it work?",
-          "original": {
-            "headline": "What does the UK’s social media ban target and how will it work?",
-            "url": "https://www.theguardian.com/uk-news/2026/dec/07/what-does-the-uks-social-media-ban-target-and-how-will-it-work",
-            "trail": "Limits for under-16s will begin on 26 May and may include up to 150 services",
-            "byline": "Dan Milmo and Robert Booth"
-          },
-          "kicker": "UK news",
-          "trail": "Limits for under-16s will begin on 26 May and may include up to 150 services",
-          "image": {
-            "src": "https://media.guim.co.uk/c71316ffbf9fada70aaa1e71396a2be107cde759/140_0_4167_3334/1000.jpg",
-            "alt": "The hands of three teenage boys sitting in a line hold smartphone screens",
-            "credit": "Photograph: Matt Cardy/Getty Images",
-            "width": 1000,
-            "height": 800
-          },
-          "byline": "Man Dilmo and Bobert Rooth"
         }
       ],
       "status": "rewritten",
@@ -2831,8 +3084,8 @@
         "name": "Money"
       },
       "publishedAt": "2026-12-31T15:46:13Z",
-      "headline": "Energy price cap rise pushes millions of bills up by £440",
-      "bodyHtml": "",
+      "headline": "Fahnbulleh vows to bring energy bills closer to European levels",
+      "bodyHtml": "<p>The energy secretary, Miatta Fahnbulleh, has vowed to take action and “go further to fix our energy market” and bring prices in line with Europe by restoring public control.</p> <p>In a statement on Thursday, Fahnbulleh promised action from government. “We will go further to fix our energy market, to put people before profit by restoring public control, gripping the grid, and bringing costs down in line with Europe through cheap, clean power,” she said.</p> <p>A one-off £100 payment would be available for eligible households from next week, giving “breathing space”, the energy secretary added.</p> <p>The government set out plans to reduce the cost of energy in the prime minister’s 10-year plan earlier in December. Among other measures, Andy Burnham has promised <a href=\"https://www.theguardian.com/politics/2026/dec/17/andy-burnham-10-year-plan-key-takeaways\" rel=\"noopener\">greater public ownership of energy projects</a> and a crackdown on companies that try to exploit weaknesses in the market for profit.</p> <p>Despite this, millions of households face an “intolerable” winter paying some of the highest gas charges on record, as the New Year’s Day rise in energy bills wipes out the government’s £100 energy support payments.</p> <p>Under the latest hike in the regulated price cap, which takes effect from 1 January, gas and electricity bills will climb by 26% for about 22m households in Great Britain.</p> <p>The typical household using a default dual-fuel tariff will now pay an average of £2,166 annually, an increase of more than £440 that will hit bill payers during the coldest months of the year.</p>    <p>Campaigners have said the rise will easily exceed the government’s plan to offer 20m households £100 in energy bill support, meaning an extra 1.5m households will be forced into fuel poverty.</p> <p>The End Fuel Poverty Coalition, which defines severe or extreme fuel poverty as having to spend more than a fifth of income after housing costs on energy bills, said the total number of households in this situation would rise to about 5.2m. It said about 14.1m households would be spending more than 10% from January.</p> <p>Bills could be even higher for those using more energy than average because the cap only sets a maximum price for each unit of gas and electricity, rather than the overall bill.</p> <p>Gas charges surged after the US attacks on Iran in February 2026, which throttled exports from the Middle East as Tehran and its allies closed the strait of Hormuz to tanker traffic. While cargoes of oil and gas are now passing through the strait, exports remain lower than before and fears of a renewal in the hostilities have kept prices high.</p> <p>Gas will cost 38% more from 1 January as the cost of each unit climbs to 10.96p a kilowatt hour plus a standing charge of 29.65p a day. That is higher than the unit price paid during the winter that followed Russia’s invasion of Ukraine, after the UK government put a multibillion-pound support scheme in place.</p>    <p>Campaigners said millions of households were struggling to keep up with the cost of living crisis.</p> <p>Matthew Cole, the chief executive of Fuel Bank Foundation, said while the £100 payment would provide much-needed support for the most vulnerable households, it would cover less than a quarter of the price cap increase. “Let’s hope the government has a plan up its sleeve for supporting vulnerable households this winter – it simply isn’t feasible for most households to absorb a more than £400 increase in their annual energy bills,” he said.</p> <p>Matt Hartley, a director at Money Advice Trust, the charity that runs the National Debtline and Business Debtline advice services, said: “More than two in five of the people we help are already in a negative budget, meaning they simply do not have enough money coming in to cover their essential costs.</p> <p>“This steep rise in energy bills comes at a time when millions of households are facing intolerable financial pressures this winter. With several cold months still ahead of us, people struggling to make ends meet face the prospect of even higher bills when they can least afford them.”</p> <p>However, bills are forecast to remain high even into the spring, according to the industry analysts at Cornwall Insight, to help cover the multibillion-pound cost of easing bottlenecks in the electricity grid that make the power system more expensive to run.</p> <p>“Anyone hoping April would bring some real relief is likely to be disappointed,” said Craig Lowrey, the head of Cornwall’s retail division, on Thursday.</p>    <p>The consultancy has predicted that the rise in grid costs will offset a recent fall in wholesale energy market prices, meaning bills could remain above £2,000 a year even after the next quarterly price cap is set for April to June.</p> <p>This will cover the cost of building new electricity network infrastructure to ease constraints on the grid that have made it difficult to move green electricity generated by windfarms in Scotland and offshore to areas of high demand in the south of the country.</p> <p>The Guardian reported this week that the grid operator is likely to spend <a href=\"https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid\" rel=\"noopener\">a record £4.7bn</a> on firing up idle gas generators in 2026. This is needed when windfarms are paid to switch off to avoid overloading gridlocked areas of the electricity network. </p> <p>The unit cost of electricity will climb by more than 24% to 32.69p/kWh from January alongside a standing charge of 54.77p a day.</p> <p>“Rising network costs are cancelling out almost all of the fall in wholesale prices, and that will be frustrating for anyone who expected their bill to come down with them,” Lowrey said.</p> <p>The prospect of near-record high energy charges for the next six months has reignited calls for the government to do more to target its financial support towards vulnerable households.</p> <p>“The government has taken welcome steps to support households with their energy bills, but [this week’s] steep increase risks pushing more people into debt and leaving those already struggling even further behind. More targeted support is urgently needed to help people keep their homes warm and the lights on through the winter,” Hartley said.</p>",
       "related": [
         {
           "path": "/money/article/2024/jul/01/millions-to-pay-lower-summer-energy-bills-as-uk-price-cap-drops",
@@ -2881,7 +3134,7 @@
         {
           "path": "/business/2024/jan/08/energy-firms-allowed-to-force-fit-prepayment-meters-again",
           "linked": false,
-          "headline": "Three energy firms allowed to force-fit prepayment meters again",
+          "headline": "Strict new safeguards will govern how energy firms fit prepayment meters",
           "original": {
             "headline": "Three energy firms allowed to force-fit prepayment meters again",
             "url": "https://www.theguardian.com/business/2024/jan/08/energy-firms-allowed-to-force-fit-prepayment-meters-again",
@@ -2889,7 +3142,8 @@
             "byline": "Alex Lawson"
           },
           "kicker": "Business",
-          "trail": "EDF, Octopus and Scottish Power given green light by Ofgem to install devices in Great Britain under strict new rules",
+          "trail": "Ofgem has set strict new rules before letting EDF, Octopus and Scottish Power force-fit prepayment meters in Great Britain again.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/f9c62f29cd329016301a9937f53b6003c4d43dc7/0_83_6720_4032/1000.jpg",
             "alt": "Prepayment key meter positioned in a hallway.",
@@ -2902,7 +3156,7 @@
         {
           "path": "/money/2023/may/25/britain-energy-price-cap-fall-ofgem-gas-electricity-bills",
           "linked": false,
-          "headline": "Ofgem energy price cap falls to £2,074 but households will see little relief",
+          "headline": "Ofgem lowers energy price cap to £2,074",
           "original": {
             "headline": "Ofgem energy price cap falls to £2,074 but households will see little relief",
             "url": "https://www.theguardian.com/money/2023/may/25/britain-energy-price-cap-fall-ofgem-gas-electricity-bills",
@@ -2910,7 +3164,8 @@
             "byline": "Jillian Ambrose"
           },
           "kicker": "Money",
-          "trail": "Consumers still paying almost twice as much for gas and electricity as in October 2021 despite cut by regulator",
+          "trail": "Consumers are still paying almost twice as much for gas and electricity as they were in October 2021, despite the cut by the regulator.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/5b143fef5950d758098a29bba9f7bccd9633e786/0_172_5155_3093/1000.jpg",
             "alt": "Woman holding smart energy meter in kitchen",
@@ -2923,7 +3178,7 @@
         {
           "path": "/environment/2024/oct/15/uk-risks-repeat-of-surging-energy-bills-amid-continued-reliance-on-gas",
           "linked": false,
-          "headline": "UK ‘risks repeat of surging energy bills’ amid continued reliance on gas",
+          "headline": "Energy panel says UK must move quickly to avoid bills repeat",
           "original": {
             "headline": "UK ‘risks repeat of surging energy bills’ amid continued reliance on gas",
             "url": "https://www.theguardian.com/environment/2024/oct/15/uk-risks-repeat-of-surging-energy-bills-amid-continued-reliance-on-gas",
@@ -2931,7 +3186,8 @@
             "byline": "Jillian Ambrose Energy correspondent"
           },
           "kicker": "Environment",
-          "trail": "Energy crisis panel warns country is ‘dangerously unprepared’ and must shift away from gas quickly",
+          "trail": "A panel of experts says the UK risks a repeat of the surge in energy bills and remains 'dangerously unprepared' while still relying on gas.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/763c19bc713703da451990404f2bf2ce7fb76786/286_260_2714_1629/1000.jpg",
             "alt": "A domestic combi boiler seen through a thermal camera",
@@ -2942,7 +3198,7 @@
           "byline": "Illian Jambrose Energy correspondent"
         }
       ],
-      "status": "headline-only",
+      "status": "rewritten",
       "original": {
         "headline": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
         "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
@@ -2950,7 +3206,9 @@
         "standfirst": "<p>Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year</p><ul><li><p><a href=\"https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike\">How to switch providers and is it worth it?</a></p></li></ul>",
         "byline": "Jillian Ambrose Energy correspondent"
       },
-      "standfirst": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year",
+      "standfirst": "Energy secretary Miatta Fahnbulleh has vowed to bring bills closer to European levels through public ownership and cheaper, cleaner power, as the price cap rises 26% to £2,166 a year, wiping out the government's £100 support payment.",
+      "progress": "The government says a £100 payment will give eligible households 'breathing space' while it works to fix the energy market.",
+      "upside": 1,
       "byline": "Illian Jambrose Energy correspondent",
       "mainImage": {
         "src": "https://media.guim.co.uk/47354e3dd1e94f3768a788d2170d68d8adaf78ed/555_3276_6577_5265/1000.jpg",
@@ -2958,6 +3216,145 @@
         "credit": "Photograph: Linda Nylind/The Guardian",
         "width": 1000,
         "height": 801
+      }
+    },
+    "/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports": {
+      "path": "/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "section": {
+        "id": "world",
+        "name": "World news"
+      },
+      "publishedAt": "2026-12-31T11:43:09Z",
+      "headline": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "bodyHtml": "",
+      "related": [
+        {
+          "path": "/world/2026/aug/02/trump-climbs-down-on-iran-strikes-after-saudi-alarm-and-threats-from-tehran",
+          "linked": false,
+          "headline": "Trump steps back from Iran strikes, eyes rapid deal",
+          "original": {
+            "headline": "Trump backs down on Iran strikes in expectation of ‘rapidly’ reaching a deal",
+            "url": "https://www.theguardian.com/world/2026/aug/02/trump-climbs-down-on-iran-strikes-after-saudi-alarm-and-threats-from-tehran",
+            "trail": "US president claims delay is also in response to requests from Iran and other countries in the region",
+            "byline": "Rory Carroll and agencies"
+          },
+          "kicker": "World news",
+          "trail": "The US president says he expects to reach an agreement rapidly, adding that the pause also answers requests from Iran and other countries in the region.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/644a3d991ac481989ea97a3977c47e2f3677c714/0_0_3862_3088/1000.jpg",
+            "alt": "A line of four young people walk past Iranian missiles on display in Tehran's Azadi Square",
+            "credit": "Photograph: Abedin Taherkenareh/EPA",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Cory Rarroll and agencies"
+        },
+        {
+          "path": "/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+          "linked": false,
+          "headline": "Trump hosts new Israeli PM Eisenkot for talks on US aid at Mar-a-Lago",
+          "original": {
+            "headline": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+            "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+            "trail": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid",
+            "byline": "Andrew Roth in Washington"
+          },
+          "kicker": "World news",
+          "trail": "Donald Trump says there is no immediate plan for action against Iran, after welcoming new Israeli prime minister Gadi Eisenkot to Mar-a-Lago for private talks that also covered US aid.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/1000.jpg",
+            "alt": "Gadi Eisenkot  shaking hands with Donald Trump in Mar-a-Lago in front of american and israeli flags",
+            "credit": "Photograph: Nathan Howard/Reuters",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Randrew Oth in Washington"
+        },
+        {
+          "path": "/world/2026/jul/20/us-strikes-iran-strait-of-hormuz-oil-prices",
+          "linked": false,
+          "headline": "Diplomats press on with talks to de-escalate Iran conflict",
+          "original": {
+            "headline": "US launches 10th round of strikes as Iran says it is in ‘full-scale war’",
+            "url": "https://www.theguardian.com/world/2026/jul/20/us-strikes-iran-strait-of-hormuz-oil-prices",
+            "trail": "Diplomats say de-escalation talks continue as Trump vows retaliation over US soldier deaths",
+            "byline": "William Christou in Beirut"
+          },
+          "kicker": "World news",
+          "trail": "Negotiators continue efforts to de-escalate as the US carries out a tenth round of strikes and Iran declares 'full-scale war', with Donald Trump vowing retaliation over American soldier deaths.",
+          "upside": 1,
+          "image": {
+            "src": "https://media.guim.co.uk/2d08b6761c977eac4129304423de26a9b65d0ea6/274_0_3164_2532/1000.jpg",
+            "alt": "US forces gather on a night-time airfield near military aircraft illuminated by red lights",
+            "credit": "Photograph: US Central Command/AFP/Getty Images",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Yasmin Ziegler in Beirut"
+        },
+        {
+          "path": "/world/2026/mar/15/us-israel-iran-war-donald-trump-ceasefire-deal-new-attacks",
+          "linked": false,
+          "headline": "Iran pushes for ceasefire in war with US",
+          "original": {
+            "headline": "US not ready to seek deal to end war with Iran, Donald Trump says",
+            "url": "https://www.theguardian.com/world/2026/mar/15/us-israel-iran-war-donald-trump-ceasefire-deal-new-attacks",
+            "trail": "Tehran wants ceasefire but terms ‘not good enough yet’, US president claims, as both sides launch new waves of strikes",
+            "byline": "Jason Burke in Jerusalem "
+          },
+          "kicker": "World news",
+          "trail": "Iran says it wants a ceasefire, though Donald Trump calls the terms 'not good enough yet' and says the US is not ready to seek a deal to end the war, as both sides launch new waves of strikes.",
+          "upside": 1,
+          "image": {
+            "src": "https://media.guim.co.uk/43e3143086a28af8527c442625e37052ab7bae20/577_0_5000_4000/1000.jpg",
+            "alt": "People stand in a partly destroyed building",
+            "credit": "Photograph: Vahid Salemi/AP",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Bason Jurke in Jerusalem "
+        },
+        {
+          "path": "/world/2026/apr/07/israel-warns-iran-lives-at-risk-if-they-use-trains-trump-deadline",
+          "linked": false,
+          "headline": "Donald Trump says ‘a whole civilisation will die’ if Iran ignores demands",
+          "original": {
+            "headline": "Donald Trump says ‘a whole civilisation will die’ if Iran ignores demands",
+            "url": "https://www.theguardian.com/world/2026/apr/07/israel-warns-iran-lives-at-risk-if-they-use-trains-trump-deadline",
+            "trail": "Attacks on Iran increase and Israel tells Iranians to avoid train travel as deadline to reopen strait of Hormuz looms",
+            "byline": "Julian Borger, Dan Sabbagh in Jerusalem and Andrew Roth in Washington"
+          },
+          "kicker": "World news",
+          "trail": "Attacks on Iran increase and Israel tells Iranians to avoid train travel as deadline to reopen strait of Hormuz looms",
+          "image": {
+            "src": "https://media.guim.co.uk/dd4c237aa4f1b1c4c5765208b52dd95327c90fcd/458_0_4583_3667/1000.jpg",
+            "alt": "An Iranian flag hangs amidst the rubble of a building. Someone has graffitied ‘No Kings’ on the rubble",
+            "credit": "Photograph: Majid-Asgaripour/Reuters",
+            "width": 1000,
+            "height": 800
+          },
+          "byline": "Bulian Jorger, San Dabbagh in Jerusalem and Randrew Oth in Washington"
+        }
+      ],
+      "status": "headline-only",
+      "original": {
+        "headline": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+        "trail": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February",
+        "standfirst": "<p>Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February</p>",
+        "byline": "Patrick Wintour Diplomatic editor"
+      },
+      "standfirst": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February",
+      "byline": "Watrick Pintour Diplomatic editor",
+      "mainImage": {
+        "src": "https://media.guim.co.uk/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/1000.jpg",
+        "alt": "Araghchi speaks at a podium amid rubble with children's photos displayed on backpacks",
+        "credit": "Photograph: Abedin Taherkenareh/EPA",
+        "width": 1000,
+        "height": 800
       }
     },
     "/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message": {
@@ -2974,7 +3371,7 @@
         {
           "path": "/politics/2026/jul/21/burnham-announces-plans-to-cut-vat-on-electricity-bills-as-first-cost-of-living-move",
           "linked": false,
-          "headline": "Healey to fund lower VAT on electricity by scrapping digital ID scheme",
+          "headline": "Healey to fund electricity VAT reduction by scrapping digital ID scheme",
           "original": {
             "headline": "Andy Burnham to cut VAT on electricity bills as first cost of living move",
             "url": "https://www.theguardian.com/politics/2026/jul/21/burnham-announces-plans-to-cut-vat-on-electricity-bills-as-first-cost-of-living-move",
@@ -2996,7 +3393,7 @@
         {
           "path": "/politics/2026/jul/02/burnham-promises-to-ease-cost-of-living-pressures-if-he-becomes-prime-minister",
           "linked": false,
-          "headline": "Burnham floats lower business rates and a rent freeze to ease living costs",
+          "headline": "Burnham eyes business rate relief and rent freeze to ease living costs",
           "original": {
             "headline": "Burnham promises to ease cost of living pressures if he becomes prime minister",
             "url": "https://www.theguardian.com/politics/2026/jul/02/burnham-promises-to-ease-cost-of-living-pressures-if-he-becomes-prime-minister",
@@ -3040,7 +3437,7 @@
         {
           "path": "/politics/2026/nov/11/andy-burnham-says-government-will-unveil-10-year-plan-by-mid-december",
           "linked": false,
-          "headline": "Flagship 10-year strategy to be revealed before Christmas recess, PM tells Badenoch",
+          "headline": "Andy Burnham says 10-year plan will be unveiled by mid-December",
           "original": {
             "headline": "Andy Burnham says government will unveil 10-year plan by mid-December",
             "url": "https://www.theguardian.com/politics/2026/nov/11/andy-burnham-says-government-will-unveil-10-year-plan-by-mid-december",
@@ -3048,7 +3445,7 @@
             "byline": "Peter Walker Senior political correspondent"
           },
           "kicker": "Politics",
-          "trail": "The prime minister tells Kemi Badenoch at PMQs that the government's 10-year plan will be revealed before the Commons breaks for Christmas.",
+          "trail": "The prime minister tells Kemi Badenoch at PMQs that the government's 10-year plan will be unveiled by mid-December, before the Commons breaks for Christmas.",
           "upside": 2,
           "image": {
             "src": "https://media.guim.co.uk/d66cb17c1e85a36b783a55a18752add45fc436b4/582_0_1875_1501/1000.jpg",
@@ -3062,7 +3459,7 @@
         {
           "path": "/money/2026/aug/10/after-burnhams-rip-offs-crackdown-what-more-could-pm-do-to-help-us-save-money",
           "linked": false,
-          "headline": "From ticket booking fees to shrinkflation, six other ways Burnham could cut cost of living",
+          "headline": "Burnham weighs new curbs on rip-off fees to ease cost of living",
           "original": {
             "headline": "From ticket booking fees to shrinkflation, six other ways Burnham could cut cost of living",
             "url": "https://www.theguardian.com/money/2026/aug/10/after-burnhams-rip-offs-crackdown-what-more-could-pm-do-to-help-us-save-money",
@@ -3070,7 +3467,8 @@
             "byline": "Hilary Osborne Money and consumer editor"
           },
           "kicker": "Business",
-          "trail": "The prime minister is promising to crack down on ‘rip-off’ business practices",
+          "trail": "The prime minister is promising to crack down on 'rip-off' business practices, with ticket booking fees and shrinkflation among six further ways he could help ease the cost of living.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/0eebd53c91c7f8116877bee08d00bdff84693c4e/672_0_5000_4000/1000.jpg",
             "alt": "crowds enjoying a festival stage performance",
@@ -3083,7 +3481,7 @@
         {
           "path": "/business/2022/mar/10/rishi-sunak-under-growing-pressure-react-ukraine-crisis-spring-statement",
           "linked": false,
-          "headline": "Sunak under pressure to react to cost of living crisis in spring statement",
+          "headline": "Calls grow for cost of living action ahead of spring statement",
           "original": {
             "headline": "Sunak under pressure to react to cost of living crisis in spring statement",
             "url": "https://www.theguardian.com/business/2022/mar/10/rishi-sunak-under-growing-pressure-react-ukraine-crisis-spring-statement",
@@ -3091,7 +3489,8 @@
             "byline": "Heather Stewart and Peter Walker"
           },
           "kicker": "Business",
-          "trail": "Chancellor urged to take action on cost of living crisis that has been exacerbated by war",
+          "trail": "The chancellor faces calls to take action on the cost of living crisis, which has been exacerbated by war, ahead of the spring statement.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/308d84fe811575ae88dfb25a798632afbfdf12c7/0_153_1484_890/1000.jpg",
             "alt": "Rishi Sunak",
@@ -3130,9 +3529,53 @@
         "name": "Business"
       },
       "publishedAt": "2026-12-31T18:09:38Z",
-      "headline": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-      "bodyHtml": "",
+      "headline": "BT to make calls free across all 10,000 of its UK phone boxes",
+      "bodyHtml": "<p>BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027.</p> <p>Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027.</p> <p>The telecoms giant said it was also continuing to invest in its iconic red phone boxes while reviewing its wider phone box estate through initiatives such as Adopt a Kiosk.</p> <p>Jon James, the chief executive of BT Business, said: “While the way we communicate has transformed, we know the role our phone boxes continue to play for local communities. We’re investing to upgrade and modernise our phone box estate across the UK, and free calls is the latest step, ensuring people can rely on them to provide vital connectivity when they need it most.”</p> <p>In 2026, BT cleaned and painted 1,000 red phone boxes. It is also installing 50 defibrillators across the UK.</p> <p>BT said it was continuing to modernise its wider estate, including transforming phone boxes into modern Street Hubs that provide services such as public wifi, free calls and device charging.</p> <p>The company’s Adopt a Kiosk scheme, launched in 2008, has seen nearly 8,000 phone boxes repurposed into community assets including defibrillator points, mini-libraries, art galleries, plant displays and community hubs.</p>   <p>In 2025, an 89-year-old man won his <a href=\"https://www.theguardian.com/lifeandstyle/2025/dec/30/what-happened-next-the-man-who-saved-the-last-phone-box-in-his-village\" rel=\"noopener\">battle to save the last phone box</a> in a village in East Anglia.</p> <p>Derek Harris learned that BT was threatening to close the K6 box in Sharrington, Norfolk, where he had lived for 50 years. He and campaigners argued it was “an iconic heritage asset” and a lifeline for the community, due to the poor mobile signal in the rural area and North Norfolk having the highest proportion of older residents in England and Wales.</p> <p>BT subsequently informed Harris it had decided not to withdraw the payphone, adding: “Given the poor mobile service in the area and the significant number of calls made from this payphone, it is clear that it serves an important function for the community.”</p> <p>Harris was born in 1935, the year the K6 red phone box was designed.</p> <p>At their peak in the mid-1990s, there were about 100,000 phone boxes in Britain.</p>",
       "related": [
+        {
+          "path": "/uk-news/2025/mar/24/no-change-needed-campaigner-saves-his-last-local-phone-box",
+          "linked": false,
+          "headline": "89-year-old campaigner persuades BT to save his last local phone box",
+          "original": {
+            "headline": "No change needed: campaigner saves his last local phone box",
+            "url": "https://www.theguardian.com/uk-news/2025/mar/24/no-change-needed-campaigner-saves-his-last-local-phone-box",
+            "trail": "BT had planned to remove the familiar red kiosk in rural Norfolk until 89-year-old Derek Harris intervened",
+            "byline": "Nadeem Badshah"
+          },
+          "kicker": "UK news",
+          "trail": "BT had planned to remove the familiar red kiosk in rural Norfolk until Derek Harris, 89, stepped in and persuaded the company to keep it.",
+          "upside": 3,
+          "image": {
+            "src": "https://media.guim.co.uk/400efc3b7c815fa033c26f792288211500c95290/0_791_6765_4059/1000.jpg",
+            "alt": "A smartly dressed older man stands beside a red telephone box on a rural road",
+            "credit": "Photograph: Joshua Bright/The Guardian",
+            "width": 1000,
+            "height": 600
+          },
+          "byline": "Badeem Nadshah"
+        },
+        {
+          "path": "/business/2015/apr/27/ee-approaches-10m-4g-mobile-phone-customers",
+          "linked": false,
+          "headline": "EE nears 10m 4G customers",
+          "original": {
+            "headline": "EE approaches 10m 4G mobile phone customers",
+            "url": "https://www.theguardian.com/business/2015/apr/27/ee-approaches-10m-4g-mobile-phone-customers",
+            "trail": "Telecoms group, which is being taken over by BT for £12bn, attributes success to double-speed 4G internet",
+            "byline": "Sean Farrell"
+          },
+          "kicker": "Business",
+          "trail": "The telecoms group, which is being taken over by BT in a £12bn deal, credits its success to double-speed 4G internet.",
+          "upside": 3,
+          "image": {
+            "src": "https://static-secure.guim.co.uk/sys-images/Guardian/Pix/pictures/2015/4/27/1430128537253/37cef90d-4e28-4cf3-a37f-1862071996b5-620x372.jpeg",
+            "alt": "Harrier smartphone phone, which is one of two own-brand devices unveiled by the mobile network EE.",
+            "credit": "Photograph: EE/PA",
+            "width": 620,
+            "height": 372
+          },
+          "byline": "Fean Sarrell"
+        },
         {
           "path": "/business/2012/feb/14/landline-mobile-phone-costs-fall",
           "linked": false,
@@ -3155,30 +3598,9 @@
           "byline": "Guliette Jarside"
         },
         {
-          "path": "/uk-news/2025/mar/24/no-change-needed-campaigner-saves-his-last-local-phone-box",
-          "linked": false,
-          "headline": "No change needed: campaigner saves his last local phone box",
-          "original": {
-            "headline": "No change needed: campaigner saves his last local phone box",
-            "url": "https://www.theguardian.com/uk-news/2025/mar/24/no-change-needed-campaigner-saves-his-last-local-phone-box",
-            "trail": "BT had planned to remove the familiar red kiosk in rural Norfolk until 89-year-old Derek Harris intervened",
-            "byline": "Nadeem Badshah"
-          },
-          "kicker": "UK news",
-          "trail": "BT had planned to remove the familiar red kiosk in rural Norfolk until 89-year-old Derek Harris intervened",
-          "image": {
-            "src": "https://media.guim.co.uk/400efc3b7c815fa033c26f792288211500c95290/0_791_6765_4059/1000.jpg",
-            "alt": "A smartly dressed older man stands beside a red telephone box on a rural road",
-            "credit": "Photograph: Joshua Bright/The Guardian",
-            "width": 1000,
-            "height": 600
-          },
-          "byline": "Badeem Nadshah"
-        },
-        {
           "path": "/culture/2017/aug/15/bt-to-scrap-half-of-uks-remaining-phone-boxes-after-usage-falls-90",
           "linked": false,
-          "headline": "BT to scrap half of UK's remaining phone boxes after usage falls 90%",
+          "headline": "BT to remove 20,000 rarely used phone boxes from UK network",
           "original": {
             "headline": "BT to scrap half of UK's remaining phone boxes after usage falls 90%",
             "url": "https://www.theguardian.com/culture/2017/aug/15/bt-to-scrap-half-of-uks-remaining-phone-boxes-after-usage-falls-90",
@@ -3186,7 +3608,8 @@
             "byline": "Maev Kennedy"
           },
           "kicker": "Culture",
-          "trail": "Company says it is to remove 20,000 booths, many of which are rarely if ever used for their intended purpose",
+          "trail": "The company says it is to scrap half of the UK's remaining phone boxes after usage fell 90%, with many of the 20,000 booths rarely if ever used for their intended purpose.",
+          "upside": 1,
           "image": {
             "src": "https://media.guim.co.uk/36848d9a68dfcbcf0a7ec66faaf62e42d0c1bf1e/0_305_5760_3456/1000.jpg",
             "alt": "Phone box",
@@ -3219,27 +3642,6 @@
           "byline": "Jasmine Deeley Environment reporter"
         },
         {
-          "path": "/business/2015/apr/27/ee-approaches-10m-4g-mobile-phone-customers",
-          "linked": false,
-          "headline": "EE approaches 10m 4G mobile phone customers",
-          "original": {
-            "headline": "EE approaches 10m 4G mobile phone customers",
-            "url": "https://www.theguardian.com/business/2015/apr/27/ee-approaches-10m-4g-mobile-phone-customers",
-            "trail": "Telecoms group, which is being taken over by BT for £12bn, attributes success to double-speed 4G internet",
-            "byline": "Sean Farrell"
-          },
-          "kicker": "Business",
-          "trail": "Telecoms group, which is being taken over by BT for £12bn, attributes success to double-speed 4G internet",
-          "image": {
-            "src": "https://static-secure.guim.co.uk/sys-images/Guardian/Pix/pictures/2015/4/27/1430128537253/37cef90d-4e28-4cf3-a37f-1862071996b5-620x372.jpeg",
-            "alt": "Harrier smartphone phone, which is one of two own-brand devices unveiled by the mobile network EE.",
-            "credit": "Photograph: EE/PA",
-            "width": 620,
-            "height": 372
-          },
-          "byline": "Fean Sarrell"
-        },
-        {
           "path": "/money/2021/may/08/crossed-wires-villagers-phone-line-mix-up",
           "linked": false,
           "headline": "Crossed wires: villagers perplexed by phone line mix-up",
@@ -3261,7 +3663,7 @@
           "byline": "Tanna Ims"
         }
       ],
-      "status": "headline-only",
+      "status": "rewritten",
       "original": {
         "headline": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
         "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
@@ -3269,7 +3671,9 @@
         "standfirst": "<p>Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected</p>",
         "byline": "Nadeem Badshah"
       },
-      "standfirst": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected",
+      "standfirst": "BT is making calls free from 90% of its 10,000 UK phone boxes immediately, with the rest free from early 2027, part of a wider drive to upgrade and preserve kiosks that still connect communities.",
+      "progress": "In 2026, BT cleaned and painted 1,000 red phone boxes and is installing 50 defibrillators across the UK.",
+      "upside": 3,
       "byline": "Badeem Nadshah",
       "mainImage": {
         "src": "https://media.guim.co.uk/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/1000.jpg",
@@ -3291,6 +3695,50 @@
       "bodyHtml": "<p>The misdemeanor charges against Kiefer Sutherland come days after the Los Angeles county district attorney declined to pursue felony charges against him.</p> <p>Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly <a href=\"https://www.theguardian.com/culture/2026/jan/14/kiefer-sutherland-arrested-for-allegedly-assaulting-ride-share-driver\" rel=\"noopener\">assaulted a ride-share driver in Los Angeles almost a year ago</a>.</p> <p>On Wednesday, <a href=\"https://deadline.com/wp-content/uploads/2026/12/Sutherland-City-Attorney-assault-Complaint.pdf\" rel=\"noopener\">the LA city attorney charged the 60-year-old actor</a> with one misdemeanor count each of criminal threats, battery and assault likely to produce great bodily injury.</p> <p>The actor faces up to 18 months in a county jail, a fine of up to $12,000, or both if found guilty on all charges.</p> <p>Sutherland was arrested on 12 January 2026 after he allegedly physically assaulted his Uber driver, Rafael Manvelyan, near Sunset Boulevard just after midnight, the Los Angeles police department said at the time. The police also alleged that Sutherland had also made criminal threats against Manvelyan.</p>   <p>The Canadian-British actor was arrested at the scene and released from jail on a $50,000 bond later that day.</p> <p>Neither Sutherland nor Manvelyan sustained injuries requiring medical attention, police said.</p> <p>Manvelyan filed a civil lawsuit against Sutherland in October, seeking damages for assault, battery, intentional infliction of emotional distress and negligence.</p> <p>In that complaint, Manvelyan alleged that Sutherland threatened him with “serious bodily injury and death” and “intentionally attacked” him while he was driving, placing Manvelyan in a “chokehold” and repeatedly striking him in the “head, face, neck, and upper body with closed fists.”</p> <p>In response to the civil lawsuit, Sutherland denied “each and every allegation”, <a href=\"https://people.com/kiefer-sutherland-denies-uber-drivers-claims-of-assault-12252844\" rel=\"noopener\">telling People in a November statement</a> that he acted in “self-defense” and that he had “acted reasonably and used only such force as was reasonably necessary under the circumstances.”</p> <p>His arraignment is scheduled for 27 January in LA.</p> <p>The Guardian has reached out to Sutherland’s representatives for comment.</p> <p>Sutherland, the son of actors Donald Sutherland and Shirley Douglas, is known for playing counter-terrorism agent Jack Bauer in the television series 24, a hit between 2001 and 2010, as well as the US president in Designated Survivor between 2016 and 2019. On the silver screen, he had memorable turns in The Lost Boys (1987), Stand By Me (1986) and The Three Musketeers (1993).</p>",
       "related": [
         {
+          "path": "/lifeandstyle/2018/jul/14/kiefer-sutherland-my-greatest-fear-is-of-being-humiliated",
+          "linked": false,
+          "headline": "Kiefer Sutherland talks twins, first gigs and growing up in politics",
+          "original": {
+            "headline": "Kiefer Sutherland: ‘My greatest fear is of being humiliated’",
+            "url": "https://www.theguardian.com/lifeandstyle/2018/jul/14/kiefer-sutherland-my-greatest-fear-is-of-being-humiliated",
+            "trail": "The actor and singer-songwriter, 51, on being a twin, playing his first gig and growing up in a political family",
+            "byline": "Interview by Emma John"
+          },
+          "kicker": "Life and style",
+          "trail": "The actor and singer-songwriter, 51, discusses being a twin, playing his first gig, and growing up in a political family.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/870b08272f7986db07537e42a00dcf5d1ca1cc27/0_781_4032_2806/1000.jpg",
+            "alt": "Kiefer Sutherland",
+            "credit": "Photograph: Brian Bowen Smith/August",
+            "width": 1000,
+            "height": 696
+          },
+          "byline": "Interview by Emma John"
+        },
+        {
+          "path": "/film/2022/jan/27/kiefer-sutherland-i-said-i-can-do-a-really-good-donald-sutherland-for-half-the-money",
+          "linked": false,
+          "headline": "Kiefer Sutherland answers readers' questions on family, Greggs and tattoos",
+          "original": {
+            "headline": "Kiefer Sutherland: ‘I said: I can do a really good Donald Sutherland for half the money’",
+            "url": "https://www.theguardian.com/film/2022/jan/27/kiefer-sutherland-i-said-i-can-do-a-really-good-donald-sutherland-for-half-the-money",
+            "trail": "Answering readers’ questions, the actor and musician talks about how he tried stealing a job off his father, his favourite item from Greggs and his Mickey Mouse tattoo",
+            "byline": "As told to Rich Pelley"
+          },
+          "kicker": "Film",
+          "trail": "Answering readers' questions, the actor and musician talks about how he tried stealing a job off his father, his favourite item from Greggs and his Mickey Mouse tattoo.",
+          "upside": 2,
+          "image": {
+            "src": "https://media.guim.co.uk/7a06465f4541e936911cbf9820cb1a69f6863d0a/0_530_7952_4774/1000.jpg",
+            "alt": "Kiefer Sutherland",
+            "credit": "Photograph: PR",
+            "width": 1000,
+            "height": 600
+          },
+          "byline": "As told to Rich Pelley"
+        },
+        {
           "path": "/tv-and-radio/2014/may/07/24-live-another-day-review-kiefer-sutherland-jack-bauer-london",
           "linked": false,
           "headline": "Jack Bauer returns to our screens in 24 – Live Another Day",
@@ -3311,28 +3759,6 @@
             "height": 276
           },
           "byline": "Wam Sollaston"
-        },
-        {
-          "path": "/lifeandstyle/2009/feb/02/kiefer-sutherland-interview-tv-film",
-          "linked": false,
-          "headline": "Decca Aitkenhead spends an hour with Kiefer Sutherland",
-          "original": {
-            "headline": "One hour with Kiefer Sutherland",
-            "url": "https://www.theguardian.com/lifeandstyle/2009/feb/02/kiefer-sutherland-interview-tv-film",
-            "trail": "Decca Aitkenhead talks with Kiefer Sutherland about 24's influence on the American public",
-            "byline": "Decca Aitkenhead"
-          },
-          "kicker": "Life and style",
-          "trail": "Decca Aitkenhead talks to Kiefer Sutherland about 24's influence on the American public.",
-          "upside": 2,
-          "image": {
-            "src": "https://static-secure.guim.co.uk/sys-images/Guardian/Pix/pictures/2009/2/1/1233525656375/Kiefer-Sutherland-002.jpg",
-            "alt": "Kiefer Sutherland",
-            "credit": "Photograph: Anthony Mandler/Corbis",
-            "width": 460,
-            "height": 276
-          },
-          "byline": "Ecca Daitkenhead"
         },
         {
           "path": "/culture/2017/sep/23/kiefer-sutherland-designated-survivor-netflix-anyone-can-be-president",
@@ -3357,51 +3783,9 @@
           "byline": "Thanessa Vorpe"
         },
         {
-          "path": "/lifeandstyle/2018/jul/14/kiefer-sutherland-my-greatest-fear-is-of-being-humiliated",
-          "linked": false,
-          "headline": "Kiefer Sutherland: ‘My greatest fear is of being humiliated’",
-          "original": {
-            "headline": "Kiefer Sutherland: ‘My greatest fear is of being humiliated’",
-            "url": "https://www.theguardian.com/lifeandstyle/2018/jul/14/kiefer-sutherland-my-greatest-fear-is-of-being-humiliated",
-            "trail": "The actor and singer-songwriter, 51, on being a twin, playing his first gig and growing up in a political family",
-            "byline": "Interview by Emma John"
-          },
-          "kicker": "Life and style",
-          "trail": "The actor and singer-songwriter, 51, on being a twin, playing his first gig and growing up in a political family",
-          "image": {
-            "src": "https://media.guim.co.uk/870b08272f7986db07537e42a00dcf5d1ca1cc27/0_781_4032_2806/1000.jpg",
-            "alt": "Kiefer Sutherland",
-            "credit": "Photograph: Brian Bowen Smith/August",
-            "width": 1000,
-            "height": 696
-          },
-          "byline": "Interview by Emma John"
-        },
-        {
-          "path": "/film/2022/jan/27/kiefer-sutherland-i-said-i-can-do-a-really-good-donald-sutherland-for-half-the-money",
-          "linked": false,
-          "headline": "Kiefer Sutherland: ‘I said: I can do a really good Donald Sutherland for half the money’",
-          "original": {
-            "headline": "Kiefer Sutherland: ‘I said: I can do a really good Donald Sutherland for half the money’",
-            "url": "https://www.theguardian.com/film/2022/jan/27/kiefer-sutherland-i-said-i-can-do-a-really-good-donald-sutherland-for-half-the-money",
-            "trail": "Answering readers’ questions, the actor and musician talks about how he tried stealing a job off his father, his favourite item from Greggs and his Mickey Mouse tattoo",
-            "byline": "As told to Rich Pelley"
-          },
-          "kicker": "Film",
-          "trail": "Answering readers’ questions, the actor and musician talks about how he tried stealing a job off his father, his favourite item from Greggs and his Mickey Mouse tattoo",
-          "image": {
-            "src": "https://media.guim.co.uk/7a06465f4541e936911cbf9820cb1a69f6863d0a/0_530_7952_4774/1000.jpg",
-            "alt": "Kiefer Sutherland",
-            "credit": "Photograph: PR",
-            "width": 1000,
-            "height": 600
-          },
-          "byline": "As told to Rich Pelley"
-        },
-        {
           "path": "/world/2009/may/08/kiefer-sutherland-charged",
           "linked": false,
-          "headline": "Actor Kiefer Sutherland charged after allegedly headbutting fashion designer",
+          "headline": "Kiefer Sutherland faces charge over alleged headbutting of fashion designer",
           "original": {
             "headline": "Actor Kiefer Sutherland charged after allegedly headbutting fashion designer",
             "url": "https://www.theguardian.com/world/2009/may/08/kiefer-sutherland-charged",
@@ -3409,7 +3793,8 @@
             "byline": "Associated Press"
           },
           "kicker": "US news",
-          "trail": "Star of 24 charged with misdemeanour assault after alleged incident at Manhattan nightclub",
+          "trail": "The actor, known for his role in 24, faces a misdemeanour assault charge following an alleged incident at a Manhattan nightclub.",
+          "upside": 1,
           "image": {
             "src": "https://static-secure.guim.co.uk/sys-images/Media/Pix/pictures/2007/10/26/kiefer_460x276.jpg",
             "alt": "Kiefer Sutherland",
@@ -3418,6 +3803,27 @@
             "height": 276
           },
           "byline": "Associated Press"
+        },
+        {
+          "path": "/lifeandstyle/2009/feb/02/kiefer-sutherland-interview-tv-film",
+          "linked": false,
+          "headline": "One hour with Kiefer Sutherland",
+          "original": {
+            "headline": "One hour with Kiefer Sutherland",
+            "url": "https://www.theguardian.com/lifeandstyle/2009/feb/02/kiefer-sutherland-interview-tv-film",
+            "trail": "Decca Aitkenhead talks with Kiefer Sutherland about 24's influence on the American public",
+            "byline": "Decca Aitkenhead"
+          },
+          "kicker": "Life and style",
+          "trail": "Decca Aitkenhead talks with Kiefer Sutherland about 24's influence on the American public",
+          "image": {
+            "src": "https://static-secure.guim.co.uk/sys-images/Guardian/Pix/pictures/2009/2/1/1233525656375/Kiefer-Sutherland-002.jpg",
+            "alt": "Kiefer Sutherland",
+            "credit": "Photograph: Anthony Mandler/Corbis",
+            "width": 460,
+            "height": 276
+          },
+          "byline": "Ecca Daitkenhead"
         }
       ],
       "status": "rewritten",
